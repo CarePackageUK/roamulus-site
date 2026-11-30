@@ -1,5 +1,9 @@
-# roamulus.com (launch pages)
+# roamulus.com (fresh, Nov 2026)
 
-Static site for roamulus.com: the homepage, the privacy
-policy (`/privacy/`) and support (`/support/`). Served by GitHub Pages with the custom domain in `CNAME`.
-App screenshots in `assets/app/` are real dark-mode captures from the iOS simulator. The App Store buttons in `index.html` link to https://apps.apple.com/gb/app/id6836801511.
+Static site for GitHub Pages. Started from a blank folder on 30 Nov 2026, inspired by igloo.inc, landonorris.com and persepolis.getty.edu.
+
+- `index.html`: 3D opening (assets/world.js, three.js r171 vendored in assets/vendor), moving type, floating gallery, pricing, finale. `assets/site.js` drives it from the scroll; reduced motion or no WebGL gets a still version.
+- `support/`, `privacy/`, `terms/`: same wording as before, new look (assets/page.css).
+- `links/`: link-in-bio page.
+
+Preview: `python3 -m http.server 8750`
