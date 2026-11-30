@@ -1,6 +1,7 @@
 // Roamulus: the 3D opening. A lone campervan on a hillside, night turning to dawn as you scroll.
 // Everything is drawn in code: no models or textures to download.
 import * as THREE from './vendor/three.module.min.js';
+import { buildCamp } from './van.js';
 
 // ---------- small helpers ----------
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -118,31 +119,10 @@ export function createWorld(canvas, { onProgressLoad } = {}) {
     trees.count = n; scene.add(trees);
   }
 
-  // the van: simple shapes, warm windows
-  const van = new THREE.Group();
-  {
-    const body = new THREE.MeshStandardMaterial({ color: 0xe9e3d6, roughness: .55, metalness: .1 });
-    const lower = new THREE.MeshStandardMaterial({ color: 0x1d4a50, roughness: .5, metalness: .15 });
-    const dark = new THREE.MeshStandardMaterial({ color: 0x15191a, roughness: .7 });
-    const glow = new THREE.MeshStandardMaterial({ color: 0xffc46b, emissive: 0xffa23c, emissiveIntensity: 2.2 });
-    const add = (geo, mat, x, y, z) => { const o = new THREE.Mesh(geo, mat); o.position.set(x, y, z); van.add(o); return o; };
-    add(new THREE.BoxGeometry(6.2, 2.5, 2.3), body, 0, 2.15, 0);
-    add(new THREE.BoxGeometry(6.22, .8, 2.32), lower, 0, 1.1, 0);
-    add(new THREE.BoxGeometry(1.5, 1.4, 2.2), body, 3.75, 1.45, 0).geometry.translate(0, 0, 0);
-    const nose = add(new THREE.BoxGeometry(1.2, 1.1, 2.18), body, 3.6, 2.55, 0); nose.rotation.z = -.55;
-    add(new THREE.BoxGeometry(4.4, .25, 1.9), dark, -.4, 3.5, 0); // roof rack
-    add(new THREE.BoxGeometry(1.4, .8, .05), glow, -1.9, 2.55, 1.17); add(new THREE.BoxGeometry(1.8, .8, .05), glow, .2, 2.55, 1.17);
-    add(new THREE.BoxGeometry(.9, 1.8, .05), glow, 1.9, 2.1, 1.17); // open sliding door
-    add(new THREE.BoxGeometry(1.4, .8, .05), glow, -1.9, 2.55, -1.17); add(new THREE.BoxGeometry(1.8, .8, .05), glow, .2, 2.55, -1.17);
-    add(new THREE.BoxGeometry(.05, .9, 1.9), dark, 4.1, 2.45, 0).rotation.z = -.55; // windscreen
-    for (const [x, z] of [[-2, 1.05], [2.6, 1.05], [-2, -1.05], [2.6, -1.05]]) { const w = add(new THREE.CylinderGeometry(.55, .55, .4, 18), dark, x, .55, z); w.rotation.x = Math.PI / 2; }
-    const lamp = new THREE.PointLight(0xffa64a, 18, 26, 1.6); lamp.position.set(1, 2.4, 3); van.add(lamp);
-    // a lantern and a string of lights to the tree line
-    add(new THREE.BoxGeometry(.25, .4, .25), glow, 2.4, .3, 3.4);
-    for (let i = 0; i < 9; i++) { const t = i / 8; add(new THREE.SphereGeometry(.09, 6, 6), glow, 3 + t * 5, 3.2 - Math.sin(t * Math.PI) * .8 - t * .6, 1.4 + t * 2.4); }
-    van.position.set(VAN.x, height.camp, VAN.z); van.rotation.y = .5;
-    scene.add(van);
-  }
+  // the van and its camp
+  const van = buildCamp(renderer);
+  van.position.set(VAN.x, height.camp, VAN.z); van.rotation.y = .5;
+  scene.add(van);
 
   // drifting mist: soft sprites
   const mist = new THREE.Group();
