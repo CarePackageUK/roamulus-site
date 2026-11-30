@@ -17,20 +17,20 @@ function tickLoader() {
 }
 
 let world = null;
+const FILM = { count: 120, src: i => `/assets/film/${innerWidth / innerHeight < .9 ? 'm' : 'd'}/${String(i + 1).padStart(3, '0')}.webp` };
 async function start() {
-  if (still || !webglOK()) { root.classList.add('still-mode'); return; }
+  if (still) { root.classList.add('still-mode'); return; }
   requestAnimationFrame(tickLoader);
-  goal = 35; // the page is here; now the world
-  const fake = setInterval(() => { if (goal < 85) goal += 4; }, 120);
+  goal = 20;
   try {
-    const { createWorld } = await import('./world.js');
-    goal = 90;
-    world = createWorld($('#world'));
+    const { createFilm } = await import('./film.js');
+    world = createFilm($('#world'), { ...FILM, onProgress: f => { goal = 20 + f * 80; } });
+    await world.ready;
   } catch (e) {
-    console.warn('3D opening unavailable', e); root.classList.add('still-mode');
+    console.warn('Opening film unavailable', e); root.classList.add('still-mode');
   }
-  clearInterval(fake); goal = 100; loaded = true;
-  setTimeout(() => loader.classList.add('done'), 2600); // never hold anyone at the door
+  goal = 100; loaded = true;
+  setTimeout(() => loader.classList.add('done'), 6000); // never hold anyone at the door
   onScroll();
 }
 

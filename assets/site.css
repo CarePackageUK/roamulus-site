@@ -50,7 +50,7 @@ em{font-style:normal;color:var(--gold)}
 .journey{position:relative;height:620vh}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 80% at 50% 100%,#3c4146 0,#141d24 55%,var(--night) 100%)}
 .stage canvas{display:block;width:100%;height:100%}
-.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(130% 90% at 50% 45%,transparent 55%,rgba(5,9,11,.55) 100%)}
+.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,9,11,.45) 0,rgba(5,9,11,0) 22%,rgba(5,9,11,0) 50%,rgba(5,9,11,.7) 100%),radial-gradient(130% 90% at 50% 45%,transparent 55%,rgba(5,9,11,.45) 100%)}
 .still{display:none}
 .beats{position:absolute;inset:0;pointer-events:none}
 .beat{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;display:grid;align-content:end;justify-content:center;justify-items:center;gap:30px;padding:0 var(--pad) 15vh;text-align:center;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease,visibility 0s .9s}
@@ -162,8 +162,10 @@ em{font-style:normal;color:var(--gold)}
 
 /* ---------- still mode: reduced motion or no WebGL ---------- */
 .still-mode .journey{height:auto}
-.still-mode .stage{position:relative;height:auto;min-height:100svh;background:radial-gradient(110% 70% at 50% 100%,#c99a73 0,#5a5157 35%,#16212b 70%,var(--night) 100%)}
+.still-mode .stage{position:relative;height:auto;min-height:100svh;background:var(--night) url(/assets/film/d/120.webp) 50% 50%/cover no-repeat}
+@media (max-aspect-ratio:9/10){.still-mode .stage{background-image:url(/assets/film/m/120.webp)}}
 .still-mode .stage canvas{display:none}
+.still-mode .stage .beats{background:rgba(5,9,11,.55)}
 .still-mode .beats{position:relative;padding:140px 0 100px;display:grid;gap:70px}
 .still-mode .beat{position:static;height:auto;opacity:1;visibility:visible;transform:none}
 .still-mode .scroll-hint,.still-mode .frame-mile{display:none}
