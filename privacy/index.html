@@ -28,7 +28,7 @@
     <div class="wrap">
       <h1>Privacy policy</h1>
       <p class="lead">Lewis Gale is the controller for personal information Roamulus handles when you use the iPhone app and roamulus.com. For privacy requests or complaints, email <a href="mailto:hello@roamulus.com">hello@roamulus.com</a>.</p>
-      <p>Updated 3 December 2026</p>
+      <p>Updated 4 December 2026</p>
     </div>
   </section>
   <div class="wrap doc-grid">
@@ -74,18 +74,21 @@
       <section id="spots">
         <h2>Suggesting, reporting or removing a spot</h2>
         <p>Suggesting or reporting requires iCloud sign-in. Roamulus sends the pin, name, type, price, stay limits, facilities and notes you submit to the app’s community database hosted by Apple. CloudKit associates a submission or report with a pseudonymous creator identifier. The moderator can review submissions and reports. Approval makes the spot’s details and exact pin available to other travellers. A report records the spot and the reason you select.</p>
-        <p>Only submit places where overnight stays are allowed. Keep private addresses, personal contact details and information about other people out of your notes. Use <strong>Report a problem</strong> on a published spot or email the spot’s name and approximate location to request correction or removal. Hiding a spot on your phone affects only your own view.</p>
+        <p>From version 1.4, each approved spot also carries a short code made from the suggester’s pseudonymous iCloud identifier by a one-way calculation. The code can’t be turned back into that identifier or into your Apple Account. It is the same on every spot you suggest, so another traveller who chooses <strong>Block this traveller</strong> stops seeing all of your spots on their phone.</p>
+        <p>Only submit places where overnight stays are allowed. Keep private addresses, personal contact details and information about other people out of your notes. Use <strong>Report a problem</strong> on a published spot or email the spot’s name and approximate location to request correction or removal. Hiding a spot or blocking a traveller on your phone affects only your own view.</p>
       </section>
 
       <section id="ratings">
         <h2>Star ratings and place photos</h2>
         <p><strong>Google star ratings (Pro).</strong> From version 1.3, when you look at campsites and places with Pro, Roamulus sends each place’s name and map position to the Roamulus service at relay.roamulus.com, which runs on Cloudflare. It doesn’t send your own location or anything about you. Our service asks Google for the place’s star rating and number of reviews and passes them straight back to your phone. We don’t store ratings and we don’t keep a record of who asked. So that it doesn’t ask Google twice, the service keeps the place’s name, rounded position and Google’s ID for that place. Your IP address reaches Cloudflare with each connection, as it does for any website. Tapping a rating opens the place in Google Maps, where <a href="https://policies.google.com/privacy">Google’s privacy policy</a> applies.</p>
         <p><strong>Place photos.</strong> From version 1.3, to show a picture of a place, the app asks Wikipedia and Wikimedia Commons for free-to-use photos taken at or near it, sending the place’s position. Wikimedia receives your IP address and the app’s name and version. Many UK campsite photos were taken by Geograph contributors. Each photo shows who took it and its licence. See <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia’s privacy policy</a>.</p>
+        <p><strong>Header and trip cover photos.</strong> From version 1.4, the app shows photos from Unsplash at the top of its pages and on trip covers. To find them it sends search words to our service at relay.roamulus.com, which asks Unsplash. The words are either a fixed theme, like “campervan sunset”, or the region and country your trip passes through, worked out on your phone from the stops’ positions. The app never sends your trip’s name, notes or anything you wrote. If you search for a cover photo yourself, the words you type are sent. Unsplash sees our service’s connection for searches, not yours. Loading a photo connects your phone to Unsplash’s image service, which receives your IP address. See <a href="https://unsplash.com/privacy">Unsplash’s privacy policy</a>.</p>
       </section>
 
       <section id="photos">
         <h2>Photos and camera</h2>
         <p>The trip diary stores references to photos you select from your library. With your permission, it groups them in a trip album in Photos. Taking a diary photo saves the image in your library. Removing an item from the diary leaves the library original in place. Use Photos to manage originals and iCloud Photos to control Apple’s separate photo sync. Diary image files are not included in the trip record sent to a partner.</p>
+        <p>A backup file you save includes diary text and references to diary photos, not the photo files. On another phone, those photos show as saved on another device unless that phone has the same Photos library. Trip cover photos you chose yourself aren’t included in backups.</p>
         <p>You can change camera and Photos permissions in iOS Settings.</p>
       </section>
 
