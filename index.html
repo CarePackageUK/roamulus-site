@@ -18,8 +18,10 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/motion.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){window.__rm||document.documentElement.classList.add('no-motion')},3000)</script>
 <script type="module" src="/assets/site.js"></script>
+<script type="module" src="/assets/motion.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Roamulus: Van Trip Planner","url":"https://roamulus.com/","operatingSystem":"iOS 17 or later","applicationCategory":"TravelApplication","downloadUrl":"https://apps.apple.com/gb/app/id6836801511","offers":{"@type":"Offer","price":0,"priceCurrency":"GBP"},"sameAs":["https://www.instagram.com/roamulusapp/","https://www.threads.com/@roamulusapp","https://www.tiktok.com/@roamulusapp","https://www.facebook.com/RoamulusApp","https://www.pinterest.com/roamulusapp/"]}</script>
 </head>
 <body>
@@ -64,36 +66,36 @@
 
 <!-- 2. the manifesto: big moving type -->
 <section class="manifesto" id="manifesto" aria-label="What Roamulus does">
-  <p class="kicker">What it does</p>
+  <p class="kicker" data-rv>What it does</p>
   <h2 class="big">
-    <span class="row" data-drift="-1">Plans the <em>drive.</em></span>
-    <span class="row" data-drift="1">Finds the <em>stop.</em></span>
-    <span class="row" data-drift="-1">Keeps the van <em>ready.</em></span>
+    <span class="row" data-rise data-drift="-1">Plans the <em>drive.</em></span>
+    <span class="row" data-rise data-drift="1">Finds the <em>stop.</em></span>
+    <span class="row" data-rise data-drift="-1">Keeps the van <em>ready.</em></span>
   </h2>
-  <p class="manifesto-copy">Say where you’re going and how long you like to drive. Roamulus plans every day of your campervan or motorhome trip, adds a proper campsite for every night and works around your ferry. You just turn the key.</p>
+  <p class="manifesto-copy" data-rv>Say where you’re going and how long you like to drive. Roamulus plans every day of your campervan or motorhome trip, adds a proper campsite for every night and works around your ferry. You just turn the key.</p>
 </section>
 
 <!-- 3. the gallery: real screens, drifting -->
 <section class="gallery" id="features" aria-label="Inside the app">
   <div class="gallery-head">
-    <p class="kicker">Inside the app</p>
-    <h2 class="h2">Everything for the road.<br><em>Nothing you don’t need.</em></h2>
+    <p class="kicker" data-rv>Inside the app</p>
+    <h2 class="h2" data-rv>Everything for the road.<br><em>Nothing you don’t need.</em></h2>
   </div>
   <ul class="shots">
-    <li class="shot" style="--x:4%;--y:0;--s:.9" data-speed=".12"><figure><img src="/assets/app/lupa.webp" alt="Lupa’s summary of a spoken request: two weeks in Brittany with the dog, Portsmouth to Caen" width="660" height="1434" loading="lazy"></figure><p><b>Just tell Lupa</b>Say it or type it. She picks out the place, the days, the ferry and the dog.</p></li>
-    <li class="shot" style="--x:38%;--y:160px;--s:1" data-speed="-.08"><figure><img src="/assets/app/plan.webp" alt="A trip planned day by day with a campsite every night" width="660" height="1434" loading="lazy"></figure><p><b>A campsite every night</b>Days you’ll enjoy, and places to see on the way. <i>Pro</i></p></li>
-    <li class="shot" style="--x:70%;--y:20px;--s:.88" data-speed=".16"><figure><img src="/assets/app/crossings.webp" alt="A trip starting with the Portsmouth to Caen ferry" width="660" height="1434" loading="lazy"></figure><p><b>Built round your ferry</b>Sailing or Le Shuttle, worked into every day.</p></li>
-    <li class="shot" style="--x:10%;--y:620px;--s:.95" data-speed="-.1"><figure><img src="/assets/app/explore.webp" alt="A map of campsites around Saumur" width="660" height="1434" loading="lazy"></figure><p><b>Water, waste, showers</b>All on one map. Low barriers flagged for your van.</p></li>
-    <li class="shot" style="--x:44%;--y:820px;--s:.86" data-speed=".14"><figure><img src="/assets/app/van.webp" alt="My Van with MOT and insurance dates" width="660" height="1434" loading="lazy"></figure><p><b>Lupa keeps watch</b>MOT, insurance and tax, nudged before they’re due.</p></li>
-    <li class="shot" style="--x:74%;--y:640px;--s:.92" data-speed="-.12"><figure><img src="/assets/app/eu-days.webp" alt="EU days left: 56 days in the Schengen area" width="660" height="1434" loading="lazy"></figure><p><b>EU days left</b>Your 90 in 180, counted from your trips.</p></li>
+    <li class="shot" data-rv style="--x:4%;--y:0;--s:.9" data-speed=".12"><figure><img src="/assets/app/lupa.webp" alt="Lupa’s summary of a spoken request: two weeks in Brittany with the dog, Portsmouth to Caen" width="660" height="1434" loading="lazy"></figure><p><b>Just tell Lupa</b>Say it or type it. She picks out the place, the days, the ferry and the dog.</p></li>
+    <li class="shot" data-rv style="--x:38%;--y:160px;--s:1" data-speed="-.08"><figure><img src="/assets/app/plan.webp" alt="A trip planned day by day with a campsite every night" width="660" height="1434" loading="lazy"></figure><p><b>A campsite every night</b>Days you’ll enjoy, and places to see on the way. <i>Pro</i></p></li>
+    <li class="shot" data-rv style="--x:70%;--y:20px;--s:.88" data-speed=".16"><figure><img src="/assets/app/crossings.webp" alt="A trip starting with the Portsmouth to Caen ferry" width="660" height="1434" loading="lazy"></figure><p><b>Built round your ferry</b>Sailing or Le Shuttle, worked into every day.</p></li>
+    <li class="shot" data-rv style="--x:10%;--y:620px;--s:.95" data-speed="-.1"><figure><img src="/assets/app/explore.webp" alt="A map of campsites around Saumur" width="660" height="1434" loading="lazy"></figure><p><b>Water, waste, showers</b>All on one map. Low barriers flagged for your van.</p></li>
+    <li class="shot" data-rv style="--x:44%;--y:820px;--s:.86" data-speed=".14"><figure><img src="/assets/app/van.webp" alt="My Van with MOT and insurance dates" width="660" height="1434" loading="lazy"></figure><p><b>Lupa keeps watch</b>MOT, insurance and tax, nudged before they’re due.</p></li>
+    <li class="shot" data-rv style="--x:74%;--y:640px;--s:.92" data-speed="-.12"><figure><img src="/assets/app/eu-days.webp" alt="EU days left: 56 days in the Schengen area" width="660" height="1434" loading="lazy"></figure><p><b>EU days left</b>Your 90 in 180, counted from your trips.</p></li>
   </ul>
 </section>
 
 <!-- 4. Free and Pro -->
 <section class="plans" id="pricing" aria-label="Pricing">
-  <h2 class="big big-sm"><span class="row" data-drift="1">Free to <em>roam.</em></span></h2>
+  <h2 class="big big-sm"><span class="row" data-rise data-drift="1">Free to <em>roam.</em></span></h2>
   <div class="plan-grid">
-    <article class="plan">
+    <article class="plan" data-rv>
       <p class="plan-name">Free</p>
       <p class="plan-price">£0</p>
       <ul>
@@ -104,7 +106,7 @@
       </ul>
       <p class="plan-small">No account. No ads.</p>
     </article>
-    <article class="plan plan-pro">
+    <article class="plan plan-pro" data-rv>
       <p class="plan-name">Pro</p>
       <p class="plan-price">£24.99<small>a year</small></p>
       <p class="plan-alt">7 days free · or £3.99 a month · or £59.99 once</p>
@@ -123,10 +125,10 @@
 
 <!-- 5. the end of the march -->
 <section class="finale" aria-label="Download">
-  <img class="finale-icon" src="/assets/icon-192.png" alt="" width="120" height="120" loading="lazy">
-  <h2 class="big big-center"><span class="row">All roads lead</span><span class="row">to <em>Roamulus.</em></span></h2>
-  <a class="btn btn-gold btn-xl" href="https://apps.apple.com/gb/app/id6836801511"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.7c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>Download on the App Store</a>
-  <p class="finale-note">Free on iPhone · Android coming soon</p>
+  <img class="finale-icon" data-rv="pop" src="/assets/icon-192.png" alt="" width="120" height="120" loading="lazy">
+  <h2 class="big big-center"><span class="row" data-rise>All roads lead</span><span class="row" data-rise>to <em>Roamulus.</em></span></h2>
+  <a class="btn btn-gold btn-xl" data-rv href="https://apps.apple.com/gb/app/id6836801511"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.7c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>Download on the App Store</a>
+  <p class="finale-note" data-rv>Free on iPhone · Android coming soon</p>
 </section>
 
 </main>

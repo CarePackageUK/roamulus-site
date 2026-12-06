@@ -14,6 +14,9 @@
 <link rel="icon" href="/assets/roamulus-logo-mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/page.css">
+<link rel="stylesheet" href="/assets/motion.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){window.__rm||document.documentElement.classList.add('no-motion')},3000)</script>
+<script type="module" src="/assets/motion.js"></script>
 <style>
 body{background:var(--night);color:var(--cream)}
 .bio{min-height:100vh;display:grid;place-items:center;padding:56px 22px}
@@ -38,15 +41,15 @@ body{background:var(--night);color:var(--cream)}
 <body>
 <main class="bio">
   <div class="bio-in">
-    <img class="bio-icon" src="/assets/icon-192.png" alt="" width="96" height="96">
-    <img class="bio-word" src="/assets/roamulus-wordmark-cream.svg" alt="Roamulus" width="193" height="46">
-    <h1>Less planning. <em>More roaming.</em></h1>
-    <p class="bio-lead">The van trip planner for iPhone. A proper campsite every night, planned around your ferry.</p>
-    <a class="big-link primary" href="https://apps.apple.com/gb/app/id6836801511">Download on the App Store<small>Free on iPhone · Android coming soon</small></a>
-    <a class="big-link" href="/">See what it does<small>roamulus.com</small></a>
-    <a class="big-link" href="/support/">Help and support<small>hello@roamulus.com</small></a>
-    <nav class="bio-soc" aria-label="Roamulus on social media"><a href="https://www.instagram.com/roamulusapp/" rel="me noopener">Instagram</a><a href="https://www.threads.com/@roamulusapp" rel="me noopener">Threads</a><a href="https://www.tiktok.com/@roamulusapp" rel="me noopener">TikTok</a><a href="https://www.facebook.com/RoamulusApp" rel="me noopener">Facebook</a><a href="https://www.pinterest.com/roamulusapp/" rel="me noopener">Pinterest</a></nav>
-    <p class="bio-note">Made in Britain · <a href="/privacy/">Privacy</a> · No cookies or tracking</p>
+    <img class="bio-icon" data-rv="pop" src="/assets/icon-192.png" alt="" width="96" height="96">
+    <img class="bio-word" data-rv src="/assets/roamulus-wordmark-cream.svg" alt="Roamulus" width="193" height="46">
+    <h1 data-rise>Less planning. <em>More roaming.</em></h1>
+    <p class="bio-lead" data-rv>The van trip planner for iPhone. A proper campsite every night, planned around your ferry.</p>
+    <a data-rv class="big-link primary" href="https://apps.apple.com/gb/app/id6836801511">Download on the App Store<small>Free on iPhone · Android coming soon</small></a>
+    <a data-rv class="big-link" href="/">See what it does<small>roamulus.com</small></a>
+    <a data-rv class="big-link" href="/support/">Help and support<small>hello@roamulus.com</small></a>
+    <nav data-rv class="bio-soc" aria-label="Roamulus on social media"><a href="https://www.instagram.com/roamulusapp/" rel="me noopener">Instagram</a><a href="https://www.threads.com/@roamulusapp" rel="me noopener">Threads</a><a href="https://www.tiktok.com/@roamulusapp" rel="me noopener">TikTok</a><a href="https://www.facebook.com/RoamulusApp" rel="me noopener">Facebook</a><a href="https://www.pinterest.com/roamulusapp/" rel="me noopener">Pinterest</a></nav>
+    <p class="bio-note" data-rv>Made in Britain · <a href="/privacy/">Privacy</a> · No cookies or tracking</p>
   </div>
 </main>
 </body>
