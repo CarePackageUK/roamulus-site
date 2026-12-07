@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Great van trips · Roamulus</title>
+<meta name="description" content="Eight classic van routes with the stops worth making, from the North Coast 500 and Skye to Northumberland, Cornwall, Wales, the Causeway Coast, Normandy and northern Spain.">
+<link rel="canonical" href="https://roamulus.com/trips/">
+<meta name="theme-color" content="#0b1114">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roamulus.com/trips/">
+<meta property="og:title" content="Great van trips · Roamulus">
+<meta property="og:description" content="Eight classic van routes with the stops worth making, from the North Coast 500 and Skye to Northumberland, Cornwall, Wales, the Causeway Coast, Normandy and northern Spain.">
+<meta property="og:image" content="https://roamulus.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/roamulus-logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/redesign.css">
+<script src="/assets/redesign.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="page">
+<main id="main">
+<section aria-label="Great trips" style="position: relative; min-height: 640px; display: flex; flex-direction: column; overflow: hidden">
+<img class="kb" src="/assets/photos/van-dawn.jpg" alt="A campervan at dawn above a misty Highland glen" width="1600" height="900" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,17,20,.55) 0%, rgba(11,17,20,.15) 40%, #0b1114 100%)"></div>
+<header class="top" id="top">
+<a class="brand" href="/" aria-label="Roamulus home">
+<img class="mark" src="/assets/roamulus-logo-mark.svg" alt="" width="44" height="44">
+<img class="word" src="/assets/roamulus-wordmark-cream.svg" alt="Roamulus" height="30">
+</a>
+<div class="top-right">
+<a class="mini-cta gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get the app</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-lines" aria-hidden="true"></span><span class="menu-word">Menu</span></button>
+</div>
+<nav class="nav" id="nav" aria-label="Main">
+<a href="/features/">Features</a>
+<a href="/trips/" aria-current="page">Trips</a>
+<a href="/#pricing">Pricing</a>
+<a href="/support/">Help</a>
+<a class="gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get the app</a>
+</nav>
+</header>
+<div style="position: relative; margin-top: auto; max-width: 1340px; width: 100%; margin-left: auto; margin-right: auto; box-sizing: border-box; padding: 0 clamp(20px, 4vw, 48px) 56px; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #f0b859">Great trips</p>
+<h1 style="margin: 0; font-size: clamp(3.2rem, 8.6vw, 8rem); line-height: .92; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase">Roads worth <span style="font-weight: 200; color: #f0b859">taking.</span></h1>
+<p style="margin: 0; max-width: 36em; font-size: clamp(1.15rem, 1.7vw, 1.35rem); color: #f6f1e7">Eight classic van routes on real maps, with the stops we would make. Pick one, press play to drive it, then let Lupa turn it into days you can drive.</p>
+</div>
+</section>
+
+<section aria-label="Choose a trip" style="padding: 40px clamp(20px, 4vw, 48px) 0">
+<div id="trip-filter" class="tfilter" role="group" aria-label="Filter trips"></div>
+<div id="trip-cards" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px"></div>
+</section>
+
+<section aria-label="Route and stops" style="padding: 56px clamp(20px, 4vw, 48px) clamp(100px, 12vw, 160px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div id="trip-map" style="position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 34px; background: #0e1a1d; box-shadow: inset 0 0 0 1px #2f3b3e, 0 40px 80px rgba(0,0,0,.45); overflow: hidden">
+<div id="map-cam">
+<svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<defs><pattern id="hatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="1.6" stroke="#f6f1e7" stroke-opacity=".035" stroke-width=".5"></line></pattern><radialGradient id="landlight" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#1d2e33"></stop><stop offset="1" stop-color="#15242a"></stop></radialGradient></defs>
+<rect width="100" height="100" fill="url(#hatch)"></rect>
+<path id="land-glow" d="" fill="none" stroke="#f0b859" stroke-opacity=".08" stroke-width="1.6" stroke-linejoin="round"></path>
+<path id="land" d="" fill="url(#landlight)" stroke="#f0b859" stroke-opacity=".35" stroke-width=".25" stroke-linejoin="round"></path>
+<text id="sea" x="0" y="0" fill="#8e9a97" fill-opacity=".7" font-size="2.6" font-style="italic" letter-spacing=".4" font-family="Outfit, sans-serif"></text>
+<path id="route-glow" d="" fill="none" stroke="#f0b859" stroke-opacity=".22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+<path id="route-line" class="march" d="" fill="none" stroke="#f0b859" stroke-width=".8" stroke-dasharray="3 3" stroke-linecap="round"></path>
+</svg>
+<div id="trip-pins"></div>
+<div id="van" aria-hidden="true"><svg viewBox="0 0 64 36" width="46" height="26"><ellipse cx="32" cy="33" rx="26" ry="2.6" fill="#000" opacity=".35"/><path d="M6 27V11c0-3 2-5 5-5h30c3 0 5 1 7 4l7 9c1 1 2 3 2 5v3c0 1-1 2-2 2H8c-1 0-2-1-2-2z" fill="#f6f1e7"/><path d="M6 20h51v7c0 1-1 2-2 2H8c-1 0-2-1-2-2z" fill="#1f5a5c"/><path d="M43 9h-5v9h14z" fill="#9fc3c8"/><rect x="12" y="10" width="9" height="6" rx="1.5" fill="#f0b859"/><rect x="24" y="10" width="9" height="6" rx="1.5" fill="#f0b859"/><circle cx="17" cy="29" r="5" fill="#0b1114"/><circle cx="17" cy="29" r="2" fill="#c9cfcc"/><circle cx="47" cy="29" r="5" fill="#0b1114"/><circle cx="47" cy="29" r="2" fill="#c9cfcc"/><circle cx="57" cy="23" r="1.6" fill="#f6c876"/></svg></div>
+</div>
+<svg class="locator" aria-hidden="true" viewBox="0 0 60 100"><path id="loc-land" d=""></path><rect id="loc-box" x="0" y="0" width="0" height="0" rx="1"></rect></svg>
+<div class="mscale" aria-hidden="true"><span id="scale-lbl"></span><i id="scale-bar"></i></div>
+<p class="mcredit">Route is a rough guide · Map data: Natural Earth</p>
+</div>
+<div class="mctl">
+<button id="t-play" class="mbtn gold" type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg><span>Play the route</span></button>
+<button id="t-whole" class="mbtn" type="button"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Whole route</span></button>
+<button id="t-share" class="mbtn" type="button"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M6.5 9.5l3-3M7 4.5l1.5-1.5a2.8 2.8 0 014 4L11 8.5M9 11.5L7.5 13a2.8 2.8 0 01-4-4L5 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Copy link</span></button>
+</div>
+<div class="stats" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div style="border: 1px solid #2f3b3e; border-radius: 22px; padding: 18px 20px"><p style="margin: 0; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8e9a97">Distance</p><p id="t-distance" style="margin: 4px 0 0; font-size: 22px; font-weight: 600"></p></div>
+<div style="border: 1px solid #2f3b3e; border-radius: 22px; padding: 18px 20px"><p style="margin: 0; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8e9a97">Take</p><p id="t-days" style="margin: 4px 0 0; font-size: 22px; font-weight: 600"></p></div>
+<div style="border: 1px solid #2f3b3e; border-radius: 22px; padding: 18px 20px"><p style="margin: 0; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8e9a97">Best in</p><p id="t-season" style="margin: 4px 0 0; font-size: 22px; font-weight: 600"></p></div>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p id="t-count" class="tcount"></p>
+<p id="t-region" style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #f0b859"></p>
+<h2 id="t-name" style="margin: 0; font-size: clamp(2.2rem, 4.4vw, 3.6rem); line-height: 1.04; letter-spacing: -.03em; font-weight: 600"></h2>
+<p id="t-intro" style="margin: 0; font-size: clamp(1.15rem, 1.6vw, 1.3rem); color: #c9cfcc"></p>
+<ol id="trip-stops" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px"></ol>
+<div style="background: rgba(240,184,89,.1); border: 1.5px solid rgba(240,184,89,.45); border-radius: 22px; padding: 20px 24px; display: flex; gap: 14px">
+<span aria-hidden="true" style="flex: none; width: 9px; height: 9px; margin-top: 10px; border-radius: 50%; background: #f0b859"></span>
+<p style="margin: 0; font-size: 17px"><strong style="color: #f0b859">Van tip.</strong> <span id="t-tip"></span></p>
+</div>
+<a class="gbtn" href="https://apps.apple.com/gb/app/id6836801511" style="align-self: flex-start; background: #f0b859; color: #012f38; text-decoration: none; font-weight: 600; font-size: 19px; min-height: 62px; padding: 0 30px; border-radius: 999px; display: inline-flex; align-items: center; box-shadow: 0 10px 40px rgba(240,184,89,.35)">Plan this trip in Roamulus</a>
+<noscript><p style="margin:0;color:#c9cfcc">Turn on JavaScript to explore the routes and their stops.</p></noscript>
+</div>
+</div>
+</section>
+
+<section aria-label="Your own route" style="background: #e9e3d6; color: #0e1a1d; padding: clamp(100px, 12vw, 160px) clamp(20px, 4vw, 48px)">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: end">
+<h2 style="margin: 0; font-size: clamp(3rem, 7vw, 6.6rem); line-height: .92; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase">Or tell Lupa <span style="font-weight: 200; color: #8f5d06">your own.</span></h2>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.5">"Two weeks round the Pyrenees in September, no more than three hours a day, dog-friendly sites." She will do the rest.</p>
+<a href="/features/#lupa" style="color: #8f5d06; font-weight: 600">How Tell Lupa works →</a>
+</div>
+</div>
+</section>
+</main>
+
+<a class="dock gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get Roamulus free on the App Store</a>
+<footer style="background: #070b0d; padding: 48px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 17px; color: #c9cfcc">
+<span>© 2026 Roamulus · Less planning. More roaming.</span>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px"><a href="/support/">Help</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://www.instagram.com/roamulusapp/">Instagram</a></nav>
+</footer>
+</div>
+</body>
+</html>
