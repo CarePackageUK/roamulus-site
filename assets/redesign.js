@@ -338,74 +338,163 @@
   // ---- Trips ----
   var cards = $('trip-cards');
   if (!cards) return;
+  var XY = {"nc500":[[55.3,75.6],[16.7,77.7],[24.0,72.5],[32.5,56.5],[42.6,25.8],[83.3,22.3],[62.0,52.6]],"skye":[[82.2,78.6],[69.5,74.8],[54.5,65.5],[40.4,36.6],[37.6,21.4],[17.8,35.9],[66.5,46.4]],"northumberland":[[64.7,79.4],[57.3,69.7],[66.2,61.9],[61.4,46.8],[56.6,43.1],[50.0,34.7],[33.8,20.6]],"cornwall":[[77.6,18.6],[66.8,29.4],[35.9,59.0],[22.4,72.0],[51.5,81.4]],"wales":[[50.4,82.6],[57.1,71.8],[58.2,52.5],[33.2,47.3],[55.3,27.6],[66.8,17.4]],"causeway":[[76.8,74.0],[82.1,65.1],[75.7,46.4],[72.1,34.7],[59.6,26.1],[51.9,26.0],[49.1,28.3],[17.9,44.2]],"normandy":[[83.8,44.1],[72.7,37.8],[76.6,41.0],[59.0,62.2],[47.8,61.7],[16.2,55.7]],"picos":[[82.4,39.3],[67.7,44.2],[58.8,44.4],[36.0,42.1],[17.6,46.8],[24.7,52.2],[33.3,60.7],[42.5,60.0]]};
   var T = [
-    { region: 'Scottish Highlands', name: 'North Coast 500', days: '7–10 days', season: 'May–Sept', distance: 'About 516 miles', loop: true,
+    { slug: 'nc500', group: 'scotland', region: 'Scottish Highlands', name: 'North Coast 500', days: '7–10 days', season: 'May–Sept', distance: 'About 516 miles', loop: true,
       intro: 'A loop from Inverness round the far north of Scotland: mountains, white beaches and single-track roads with the sea beside you.',
       tip: 'Much of the west is single-track with passing places. Pull in to let traffic by, and never park in a passing place overnight.',
       stops: [
-        ['Inverness', 55.3, 75.6, 'Start and finish. Stock up here: big supermarkets get scarce once you head west.'],
-        ['Applecross', 16.7, 77.7, 'The Bealach na Bà pass climbs steeply with hairpins and is not advised for large motorhomes. Take the coast road round by Shieldaig instead.'],
-        ['Torridon', 24.0, 72.5, 'Some of the wildest mountains in Scotland, with Liathach and Beinn Eighe above the glen.'],
-        ['Ullapool', 32.5, 56.5, 'A harbour village that makes a good rest day.'],
-        ['Durness', 42.6, 25.8, 'Smoo Cave and white-sand beaches at the far north-west.'],
-        ['John o’ Groats', 83.3, 22.3, 'The north-east corner, with the sea stacks at Duncansby Head close by.'],
-        ['Dunrobin Castle', 62.0, 52.6, 'A fairy-tale castle by the sea near Golspie on the east coast.'] ] },
-    { region: 'South West England', name: 'Cornwall’s Atlantic coast', days: '5–7 days', season: 'Apr–Jun, Sept', distance: 'Lupa works it out',
+        ['Inverness', 'Start and finish. Stock up here: big supermarkets get scarce once you head west.'],
+        ['Applecross', 'The Bealach na Bà pass climbs steeply with hairpins and is not advised for large motorhomes. Take the coast road round by Shieldaig instead.'],
+        ['Torridon', 'Some of the wildest mountains in Scotland, with Liathach and Beinn Eighe above the glen.'],
+        ['Ullapool', 'A harbour village that makes a good rest day.'],
+        ['Durness', 'Smoo Cave and white-sand beaches at the far north-west.'],
+        ['John o’ Groats', 'The north-east corner, with the sea stacks at Duncansby Head close by.'],
+        ['Dunrobin Castle', 'A fairy-tale castle by the sea near Golspie on the east coast.'] ] },
+    { slug: 'skye', group: 'scotland', region: 'Scottish Highlands · Skye', name: 'Skye and the Road to the Isles', days: '6–9 days', season: 'May–Sept', distance: 'Lupa works it out', loop: true,
+      intro: 'Along the Road to the Isles from Fort William, over the sea to Skye by ferry, round its wild north and west, and back by Eilean Donan.',
+      tip: 'Book the Mallaig to Armadale ferry early for summer. Scotland’s right to wild camp covers people on foot, not vans parked overnight, so plan where you will stay each night.',
+      stops: [
+        ['Fort William', 'Start below Ben Nevis, the highest mountain in Britain. Stock up here.'],
+        ['Glenfinnan', 'The curving viaduct the steam train crosses, and the monument at the head of Loch Shiel.'],
+        ['Mallaig', 'Fishing port at the end of the Road to the Isles. The ferry to Armadale on Skye leaves from here.'],
+        ['Portree', 'Skye’s main town, with a harbour of painted houses.'],
+        ['The Quiraing', 'Pinnacles and cliffs on the Trotternish ridge. The road over it is steep and single-track.'],
+        ['Neist Point', 'A lighthouse on Skye’s most westerly cliffs. Watch for whales and dolphins in summer.'],
+        ['Eilean Donan', 'The castle on its small island where three lochs meet, just over the Skye Bridge.'] ] },
+    { slug: 'northumberland', group: 'england', region: 'North East England', name: 'Northumberland coast', days: '4–6 days', season: 'Apr–Oct', distance: 'Lupa works it out',
+      intro: 'Castles, empty beaches and fishing villages up England’s quietest coast to the Scottish border.',
+      tip: 'The causeway to Holy Island floods twice a day. Check the published safe crossing times before you drive over, and never try to beat the tide.',
+      stops: [
+        ['Warkworth', 'A small town below a ruined castle on a loop of the River Coquet.'],
+        ['Alnwick', 'Alnwick Castle and its gardens, and Barter Books in the old railway station.'],
+        ['Craster', 'Known for its kippers. Walk the coast path to the ruins of Dunstanburgh Castle.'],
+        ['Seahouses', 'Harbour for boat trips to the Farne Islands, with seals all year and puffins in early summer.'],
+        ['Bamburgh', 'A huge castle above one of the finest beaches in England.'],
+        ['Holy Island', 'Lindisfarne Priory and Castle, reached by a tidal causeway.'],
+        ['Berwick-upon-Tweed', 'A walled border town with three bridges over the Tweed.'] ] },
+    { slug: 'cornwall', group: 'england', region: 'South West England', name: 'Cornwall’s Atlantic coast', days: '5–7 days', season: 'Apr–Jun, Sept', distance: 'Lupa works it out',
       intro: 'Surf beaches, harbour towns and cliffs from Tintagel down to the very tip of Britain.',
       tip: 'Cornish lanes are narrow and high-hedged. Add your van’s width in Roamulus and book summer pitches early.',
       stops: [
-        ['Tintagel', 77.6, 18.6, 'Clifftop castle ruins tied to the legend of King Arthur.'],
-        ['Padstow', 66.8, 29.4, 'A busy fishing harbour on the Camel estuary.'],
-        ['St Ives', 35.9, 59.0, 'Bright beaches, galleries and that famous light.'],
-        ['Land’s End', 22.4, 72.0, 'The western tip of mainland England.'],
-        ['The Lizard', 51.5, 81.4, 'The most southerly point of mainland Britain.'] ] },
-    { region: 'Wales', name: 'Cardigan Bay to Eryri', days: '6–8 days', season: 'May–Sept', distance: 'Lupa works it out',
+        ['Tintagel', 'Clifftop castle ruins tied to the legend of King Arthur.'],
+        ['Padstow', 'A busy fishing harbour on the Camel estuary.'],
+        ['St Ives', 'Bright beaches, galleries and that famous light.'],
+        ['Land’s End', 'The western tip of mainland England.'],
+        ['The Lizard', 'The most southerly point of mainland Britain.'] ] },
+    { slug: 'wales', group: 'wales', region: 'Wales', name: 'Cardigan Bay to Eryri', days: '6–8 days', season: 'May–Sept', distance: 'Lupa works it out',
       intro: 'Up the Welsh coast from colourful Aberaeron to the Llŷn Peninsula and the mountains of Eryri.',
       tip: 'Some mountain passes in Eryri are steep and narrow. Roamulus warns you when a road does not suit your van.',
       stops: [
-        ['Aberaeron', 50.4, 82.6, 'A harbour town of painted Georgian houses.'],
-        ['Aberystwyth', 57.1, 71.8, 'Seafront, pier and a cliff railway.'],
-        ['Barmouth', 58.2, 52.5, 'Long sandy beach and a wooden bridge over the estuary.'],
-        ['Aberdaron', 33.2, 47.3, 'A fishing village at the end of the Llŷn Peninsula.'],
-        ['Llanberis', 55.3, 27.6, 'Base for Yr Wyddfa (Snowdon) and its mountain railway.'],
-        ['Conwy', 66.8, 17.4, 'A walled town with a medieval castle on the estuary.'] ] },
-    { region: 'France · by ferry', name: 'Normandy and Brittany', days: '8–12 days', season: 'May–Sept', distance: 'Lupa works it out',
+        ['Aberaeron', 'A harbour town of painted Georgian houses.'],
+        ['Aberystwyth', 'Seafront, pier and a cliff railway.'],
+        ['Barmouth', 'Long sandy beach and a wooden bridge over the estuary.'],
+        ['Aberdaron', 'A fishing village at the end of the Llŷn Peninsula.'],
+        ['Llanberis', 'Base for Yr Wyddfa (Snowdon) and its mountain railway.'],
+        ['Conwy', 'A walled town with a medieval castle on the estuary.'] ] },
+    { slug: 'causeway', group: 'ireland', region: 'Northern Ireland', name: 'Causeway Coastal Route', days: '4–6 days', season: 'May–Sept', distance: 'Lupa works it out',
+      intro: 'From Belfast up the Glens of Antrim and along the north coast to the walled city of Derry~Londonderry.',
+      tip: 'The Torr Head road is steep and very narrow with tight bends, so most vans are better on the main A2. Ferries from Cairnryan and Liverpool land in Belfast.',
+      stops: [
+        ['Belfast', 'Ferry port and the start. Give the Titanic Quarter a morning.'],
+        ['Carrickfergus', 'A Norman castle on the shore of Belfast Lough.'],
+        ['Glenarm', 'The first of the Glens of Antrim, with a castle and walled garden.'],
+        ['Cushendun', 'A seaside village of white cottages, with caves along the shore.'],
+        ['Carrick-a-Rede', 'A rope bridge to a tiny island high above the sea. Book a time slot ahead.'],
+        ['Giant’s Causeway', 'Tens of thousands of basalt columns stepping down into the sea.'],
+        ['Dunluce Castle', 'Ruins on the very edge of a sea cliff.'],
+        ['Derry~Londonderry', 'Walk the full circuit of the city walls, then cross the Peace Bridge.'] ] },
+    { slug: 'normandy', group: 'abroad', region: 'France · by ferry', name: 'Normandy and Brittany', days: '8–12 days', season: 'May–Sept', distance: 'Lupa works it out',
       intro: 'Over the Channel to the D-Day coast, Mont-Saint-Michel and the pink rocks of northern Brittany.',
       tip: 'France has aires for motorhomes all over. Check the Crit’Air rules before driving into big cities. Lupa works the ferry check-in into your day.',
       stops: [
-        ['Caen', 83.8, 44.1, 'Ferry port for crossings from Portsmouth, and a fine city to start.'],
-        ['D-Day beaches', 72.7, 37.8, 'The Normandy landing beaches and their memorials.'],
-        ['Bayeux', 76.6, 41.0, 'Home of the Bayeux Tapestry.'],
-        ['Mont-Saint-Michel', 59.0, 62.2, 'The abbey on its tidal island.'],
-        ['Saint-Malo', 47.8, 61.7, 'A walled port city on the Emerald Coast.'],
-        ['Pink Granite Coast', 16.2, 55.7, 'Rose-coloured rocks around Ploumanac’h.'] ] }
+        ['Caen', 'Ferry port for crossings from Portsmouth, and a fine city to start.'],
+        ['D-Day beaches', 'The Normandy landing beaches and their memorials.'],
+        ['Bayeux', 'Home of the Bayeux Tapestry.'],
+        ['Mont-Saint-Michel', 'The abbey on its tidal island.'],
+        ['Saint-Malo', 'A walled port city on the Emerald Coast.'],
+        ['Pink Granite Coast', 'Rose-coloured rocks around Ploumanac’h.'] ] },
+    { slug: 'picos', group: 'abroad', region: 'Spain · by ferry', name: 'Cantabria and the Picos de Europa', days: '7–10 days', season: 'May–Jun, Sept', distance: 'Lupa works it out', loop: true,
+      intro: 'Ferry to Santander, then medieval villages, a wild green coast and the limestone peaks of the Picos de Europa.',
+      tip: 'The road up to the Lakes of Covadonga closes to private vehicles at busy times. Park in Cangas de Onís and take the bus up.',
+      stops: [
+        ['Santander', 'Ferry port for sailings from Portsmouth and Plymouth, with city beaches to start.'],
+        ['Santillana del Mar', 'A cobbled medieval village close to the Altamira cave museum.'],
+        ['Comillas', 'A seaside town with El Capricho, an early villa by Gaudí.'],
+        ['Llanes', 'A fishing port with small coves and the painted Cubes of Memory on the harbour wall.'],
+        ['Cangas de Onís', 'Gateway to the Picos, with a tall medieval bridge over the river Sella.'],
+        ['Lakes of Covadonga', 'Two mountain lakes, Enol and Ercina, high above the shrine of Covadonga.'],
+        ['Fuente Dé', 'A cable car climbs about 750 metres straight up the cliff face.'],
+        ['Potes', 'A stone town where rivers meet, and a last stop before the coast.'] ] }
   ];
-  var roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
-  var slugs = ['nc500', 'cornwall', 'wales', 'normandy'];
-  var seas = [['Atlantic Ocean', 6, 12], ['Celtic Sea', 6, 10], ['Cardigan Bay', 22, 70], ['La Manche', 36, 20]];
-  var lands = null;
-  var paintLand = function () {
-    if (!lands) return;
-    var d = lands[slugs[state.trip]] || '';
-    $('land').setAttribute('d', d); $('land-glow').setAttribute('d', d);
-    var sea = seas[state.trip], txt = $('sea');
-    txt.textContent = sea[0]; txt.setAttribute('x', sea[1]); txt.setAttribute('y', sea[2]);
-  };
-  fetch((document.querySelector('link[rel=stylesheet][href*="redesign.css"]').getAttribute('href') || '').replace('redesign.css', 'trip-maps.json'))
-    .then(function (r) { return r.json(); }).then(function (j) { lands = j; paintLand(); }).catch(function () {});
+  T.forEach(function (t) { t.stops.forEach(function (s, i) { s.splice(1, 0, XY[t.slug][i][0], XY[t.slug][i][1]); }); });
+  var roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+  var slugs = T.map(function (t) { return t.slug; });
+  var maps = null, Z = 1, camX = 50, camY = 50;
   var fromHash = slugs.indexOf(location.hash.slice(1));
   var state = { trip: fromHash >= 0 ? fromHash : 0, stop: 0 };
   var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  var NS = 'http://www.w3.org/2000/svg';
+  var svgEl = function (tag, attrs) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; };
+  var map = $('trip-map'), cam = $('map-cam');
 
+  // filters
+  var groups = [['all', 'All trips'], ['scotland', 'Scotland'], ['england', 'England'], ['wales', 'Wales'], ['ireland', 'Ireland'], ['abroad', 'By ferry']];
+  var filt = $('trip-filter');
+  groups.forEach(function (g) {
+    var n = g[0] === 'all' ? T.length : T.filter(function (t) { return t.group === g[0]; }).length;
+    var b = el('button', 'fchip'); b.type = 'button'; b.setAttribute('aria-pressed', g[0] === 'all' ? 'true' : 'false');
+    b.appendChild(document.createTextNode(g[1] + ' ')); b.appendChild(el('span', 'n', String(n)));
+    b.addEventListener('click', function () {
+      Array.prototype.forEach.call(filt.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+      Array.prototype.forEach.call(cards.children, function (c, i) { c.hidden = !(g[0] === 'all' || T[i].group === g[0]); });
+    });
+    filt.appendChild(b);
+  });
+
+  // cards, each with a little map of its route
   T.forEach(function (t, i) {
     var b = el('button', 'trip-card card'); b.type = 'button';
+    var th = svgEl('svg', { 'class': 'thumb', viewBox: '0 0 100 100', 'aria-hidden': 'true', preserveAspectRatio: 'xMidYMid slice' });
+    th.appendChild(svgEl('path', { 'class': 'th-land', d: '' }));
+    th.appendChild(svgEl('path', { 'class': 'th-route', d: pathFor(t) }));
+    b.appendChild(th);
+    b.appendChild(el('span', 't-num', (i < 9 ? '0' : '') + (i + 1)));
     b.appendChild(el('span', 't-region', t.region));
     b.appendChild(el('span', 't-name', t.name));
-    b.appendChild(el('span', 't-sub', t.days + ' · ' + t.season));
-    b.addEventListener('click', function () { if (state.trip === i) return; state.trip = i; state.stop = 0; render(true); if (history.replaceState) history.replaceState(null, '', '#' + slugs[i]); });
+    b.appendChild(el('span', 't-sub', t.days + ' · ' + t.stops.length + ' stops'));
+    b.addEventListener('click', function () {
+      stopTour(); if (state.trip === i) return; state.trip = i; state.stop = 0; render(true);
+      if (history.replaceState) history.replaceState(null, '', '#' + slugs[i]);
+      if (map.getBoundingClientRect().top > window.innerHeight * 0.6) map.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
+    });
     b.addEventListener('pointermove', function (e) { var r = b.getBoundingClientRect(); b.style.setProperty('--mx', (e.clientX - r.left) + 'px'); b.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
     cards.appendChild(b);
   });
+
+  function paintMap() {
+    if (!maps) return;
+    var m = maps.trips[slugs[state.trip]];
+    $('land').setAttribute('d', m.d); $('land-glow').setAttribute('d', m.d);
+    var txt = $('sea'); txt.textContent = m.sea[0]; txt.setAttribute('x', m.sea[1]); txt.setAttribute('y', m.sea[2]);
+    var bx = maps.locator.box[slugs[state.trip]], r = $('loc-box');
+    r.setAttribute('x', bx[0]); r.setAttribute('y', bx[1]); r.setAttribute('width', bx[2]); r.setAttribute('height', bx[3]);
+    paintScale();
+  }
+  function paintScale() {
+    if (!maps) return;
+    var m = maps.trips[slugs[state.trip]];
+    var mi = Z > 1.5 ? ({ 1: 1, 2: 1, 5: 2, 10: 5, 20: 10, 25: 10, 50: 20, 100: 50 }[m.mi] || m.mi) : m.mi;
+    $('scale-bar').style.width = (m.w * mi / m.mi * Z).toFixed(1) + '%';
+    $('scale-lbl').textContent = mi + (mi === 1 ? ' mile' : ' miles');
+  }
+  fetch((document.querySelector('link[rel=stylesheet][href*="redesign.css"]').getAttribute('href') || '').replace('redesign.css', 'trip-maps.json'))
+    .then(function (r) { return r.json(); }).then(function (j) {
+      maps = j;
+      $('loc-land').setAttribute('d', j.locator.d);
+      Array.prototype.forEach.call(cards.children, function (c, i) { c.querySelector('.th-land').setAttribute('d', j.trips[slugs[i]].d); });
+      paintMap();
+    }).catch(function () {});
 
   function pathFor(t) {
     var pts = t.stops.map(function (s) { return [s[1], s[2]]; });
@@ -419,13 +508,50 @@
     return d;
   }
 
+  // the camera: zoom the map in on a point, or out to the whole route
+  function setCam(x, y, z, smooth) {
+    Z = z; camX = x; camY = y;
+    var w = map.clientWidth, h = map.clientHeight;
+    var tx = Math.min(0, Math.max(w * (1 - z), w * 0.5 - x / 100 * w * z));
+    var ty = Math.min(0, Math.max(h * (1 - z), h * 0.5 - y / 100 * h * z));
+    cam.classList.toggle('glide', !!smooth && !still);
+    cam.style.transform = 'translate3d(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px,0) scale(' + z + ')';
+    cam.style.setProperty('--z', z);
+    map.classList.toggle('zoomed', z > 1);
+    paintScale();
+    if (!smooth || still) declutter();
+  }
+  cam.addEventListener('transitionend', function (e) { if (e.target === cam) declutter(); });
+  window.addEventListener('resize', raf(function () { setCam(camX, camY, Z, false); }));
+
+  // keep stop names from sitting on top of each other
+  function declutter() {
+    var pins = Array.prototype.slice.call(document.querySelectorAll('#trip-pins .pin'));
+    var order = [state.stop].concat(pins.map(function (p, i) { return i; }).filter(function (i) { return i !== state.stop; }));
+    var placed = pins.map(function (p) { var r = p.querySelector('.dot').getBoundingClientRect(); return r; });
+    var box = map.getBoundingClientRect();
+    var hit = function (a, b) { return a.left < b.right + 2 && a.right > b.left - 2 && a.top < b.bottom + 2 && a.bottom > b.top - 2; };
+    order.forEach(function (i) {
+      var l = pins[i] && pins[i].querySelector('.lbl'); if (!l) return;
+      l.classList.remove('hide');
+      var s = pins[i]._side, sides = [s, s === 'r' ? 'l' : 'r'], ok = false;
+      for (var k = 0; k < 2 && !ok; k++) {
+        l.classList.remove('l', 'r'); l.classList.add(sides[k]);
+        var r = l.getBoundingClientRect();
+        ok = r.left >= box.left && r.right <= box.right && !placed.some(function (p) { return hit(r, p); });
+        if (ok) placed.push(r);
+      }
+      if (!ok) { l.classList.remove('l', 'r'); l.classList.add(s); if (i !== state.stop) l.classList.add('hide'); }
+    });
+  }
+
   function render(draw) {
     var t = T[state.trip];
     Array.prototype.forEach.call(cards.children, function (b, i) { b.setAttribute('aria-pressed', i === state.trip ? 'true' : 'false'); });
     var d = pathFor(t);
     var g = $('route-glow');
     g.setAttribute('d', d); $('route-line').setAttribute('d', d);
-    if (draw) { vanT = 0; paintLand(); }
+    if (draw) { vanT = 0; paintMap(); setCam(50, 50, 1, true); measure(); }
     if (draw && !still && g.getTotalLength) {
       var len = Math.ceil(g.getTotalLength());
       g.classList.remove('draw'); g.style.strokeDasharray = len; g.style.strokeDashoffset = len;
@@ -433,19 +559,21 @@
       g.classList.add('draw'); g.style.strokeDashoffset = 0;
     }
     ['region', 'name', 'intro', 'tip', 'days', 'season', 'distance'].forEach(function (k) { $('t-' + k).textContent = t[k]; });
+    $('t-count').textContent = 'Trip ' + (state.trip + 1) + ' of ' + T.length;
 
     var pins = $('trip-pins'), list = $('trip-stops');
     pins.textContent = ''; list.textContent = '';
     t.stops.forEach(function (s, i) {
       var on = i === state.stop;
-      var pick = function (e) { var kind = e.currentTarget.className.indexOf('pin') >= 0 ? 'pin' : 'stop'; state.stop = i; render(); var n = document.querySelectorAll(kind === 'pin' ? '#trip-pins .pin' : '#trip-stops .stop')[i]; if (n) n.focus({ preventScroll: true }); };
+      var pick = function (e) { stopTour(); var kind = e.currentTarget.className.indexOf('pin') >= 0 ? 'pin' : 'stop'; state.stop = i; render(); setCam(s[1], s[2], 1.9, true); var n = document.querySelectorAll(kind === 'pin' ? '#trip-pins .pin' : '#trip-stops .stop')[i]; if (n) n.focus({ preventScroll: true }); };
 
       var p = el('button', 'pin'); p.type = 'button';
       p.style.left = s[1] + '%'; p.style.top = s[2] + '%';
       p.setAttribute('aria-label', s[0]); p.setAttribute('aria-pressed', on ? 'true' : 'false');
       if (on) { var pu = el('span', 'pulse'); pu.setAttribute('aria-hidden', 'true'); p.appendChild(pu); }
       var dot = el('span', 'dot'); dot.setAttribute('aria-hidden', 'true'); p.appendChild(dot);
-      var lbl = el('span', 'lbl ' + (s[1] < 60 ? 'r' : 'l'), s[0]); lbl.setAttribute('aria-hidden', 'true'); p.appendChild(lbl);
+      p._side = s[1] < 60 ? 'r' : 'l';
+      var lbl = el('span', 'lbl ' + p._side, s[0]); lbl.setAttribute('aria-hidden', 'true'); p.appendChild(lbl);
       p.addEventListener('click', pick);
       pins.appendChild(p);
 
@@ -459,23 +587,88 @@
       row.addEventListener('click', pick);
       li.appendChild(row); list.appendChild(li);
     });
+    declutter();
   }
+
+  // where along the drawn road each stop sits, so the van can drive stop to stop
+  var stopLen = [], routeLen = 0;
+  function measure() {
+    var path = $('route-line'); stopLen = []; routeLen = path.getTotalLength ? path.getTotalLength() : 0;
+    if (!routeLen) return;
+    var N = 600, pts = [];
+    for (var k = 0; k <= N; k++) { var q = path.getPointAtLength(routeLen * k / N); pts.push([q.x, q.y]); }
+    var from = 0;
+    T[state.trip].stops.forEach(function (s) {
+      var best = from, bd = 1e9;
+      for (var k = from; k <= N; k++) { var d = Math.pow(pts[k][0] - s[1], 2) + Math.pow(pts[k][1] - s[2], 2); if (d < bd) { bd = d; best = k; } if (bd < 0.05 && d > 4) break; }
+      stopLen.push(routeLen * best / N); from = best;
+    });
+  }
+
+  // play the route: the camera follows the van from stop to stop
+  var tour = { on: false }, playBtn = $('t-play');
+  var ease = function (u) { return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+  function tourLeg(now) {
+    var to = tour.i < stopLen.length ? stopLen[tour.i] : routeLen;
+    tour.from = vanT; tour.to = Math.max(to, vanT); tour.t0 = now; tour.phase = 'drive';
+    tour.dur = Math.max(700, Math.min(3200, (tour.to - tour.from) * 38));
+  }
+  function startTour() {
+    if (still || !routeLen) { return; }
+    tour.on = true; tour.i = 0; vanT = 0; state.stop = 0; render();
+    playBtn.setAttribute('aria-pressed', 'true'); playBtn.lastChild.textContent = 'Stop'; playBtn.querySelector('path').setAttribute('d', 'M4 4h8v8H4z');
+    map.classList.add('touring');
+    tourLeg(performance.now()); tour.phase = 'hold'; tour.t0 = performance.now() - 1200;
+    var s = T[state.trip].stops[0]; setCam(s[1], s[2], 2.1, true);
+    if (!vanLive) requestAnimationFrame(drive);
+  }
+  function stopTour(zoomOut) {
+    if (!tour.on) return;
+    tour.on = false; map.classList.remove('touring');
+    playBtn.setAttribute('aria-pressed', 'false'); playBtn.lastChild.textContent = 'Play the route'; playBtn.querySelector('path').setAttribute('d', 'M4 2.5v11l9-5.5z');
+    if (zoomOut) setCam(50, 50, 1, true);
+  }
+  if (playBtn) {
+    if (still) playBtn.hidden = true;
+    playBtn.addEventListener('click', function () { if (tour.on) stopTour(true); else startTour(); });
+  }
+  $('t-whole').addEventListener('click', function () { stopTour(); setCam(50, 50, 1, true); });
+  $('t-share').addEventListener('click', function () {
+    var b = this, url = location.origin + location.pathname + '#' + slugs[state.trip];
+    var done = function () { b.lastChild.textContent = 'Link copied'; setTimeout(function () { b.lastChild.textContent = 'Copy link'; }, 2200); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { location.hash = slugs[state.trip]; });
+    else location.hash = slugs[state.trip];
+  });
+
   // a little van drives the route
   var van = $('van'), vanLive = true, vanT = 0, vanLast = 0;
   if (van && !still) {
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vanLive = es[0].isIntersecting; if (vanLive) requestAnimationFrame(drive); }).observe($('trip-map'));
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vanLive = es[0].isIntersecting; if (vanLive) requestAnimationFrame(drive); else stopTour(true); }).observe(map);
     var drive = function (now) {
       if (!vanLive || document.hidden) return;
       var path = $('route-line'), len = path.getTotalLength ? path.getTotalLength() : 0;
       if (len) {
         var dt = vanLast ? Math.min(64, now - vanLast) : 16; vanLast = now;
-        vanT = (vanT + dt * 0.012) % len;
+        if (tour.on) {
+          if (tour.phase === 'drive') {
+            var u = Math.min(1, (now - tour.t0) / tour.dur);
+            vanT = tour.from + (tour.to - tour.from) * ease(u);
+            if (u >= 1) {
+              if (tour.i >= stopLen.length) { vanT = 0; stopTour(true); }
+              else { state.stop = tour.i; render(); tour.phase = 'hold'; tour.t0 = now; }
+            }
+          } else if (now - tour.t0 > 2600) {
+            tour.i++;
+            if (tour.i >= stopLen.length && !T[state.trip].loop) { stopTour(true); }
+            else tourLeg(now);
+          }
+        } else vanT = (vanT + dt * 0.012) % len;
         var p = path.getPointAtLength(vanT), q = path.getPointAtLength(Math.min(len, vanT + 1.2));
         var dx = q.x - p.x, dy = q.y - p.y;
-        van.classList.toggle('left', dx < -0.05);
+        if (Math.abs(dx) > 0.05) van.classList.toggle('left', dx < 0);
         var tilt = Math.max(-18, Math.min(18, Math.atan2(dy, Math.abs(dx) + 0.001) * 57.3 * 0.5)) * (dx < 0 ? -1 : 1);
-        var box = $('trip-map');
-        van.style.transform = 'translate3d(' + (p.x / 100 * box.clientWidth).toFixed(1) + 'px,' + (p.y / 100 * box.clientHeight).toFixed(1) + 'px,0) rotate(' + tilt.toFixed(1) + 'deg)';
+        van.style.transform = 'translate3d(' + (p.x / 100 * map.clientWidth).toFixed(1) + 'px,' + (p.y / 100 * map.clientHeight).toFixed(1) + 'px,0) scale(' + (1 / Math.sqrt(Z)).toFixed(3) + ') rotate(' + tilt.toFixed(1) + 'deg)';
+        if (tour.on && tour.phase === 'drive') setCam(p.x, p.y, 2.1, false);
       }
       requestAnimationFrame(drive);
     };
@@ -487,13 +680,14 @@
   ['trip-stops', 'trip-pins'].forEach(function (id) {
     $(id).addEventListener('keydown', function (e) {
       var n = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
-      if (!n) return; e.preventDefault();
+      if (!n) return; e.preventDefault(); stopTour();
       var count = T[state.trip].stops.length;
       state.stop = (state.stop + n + count) % count; render();
+      var s = T[state.trip].stops[state.stop]; setCam(s[1], s[2], 1.9, true);
       var sel = id === 'trip-pins' ? '#trip-pins .pin' : '#trip-stops .stop';
       document.querySelectorAll(sel)[state.stop].focus({ preventScroll: true });
     });
   });
-  window.addEventListener('hashchange', function () { var i = slugs.indexOf(location.hash.slice(1)); if (i >= 0 && i !== state.trip) { state.trip = i; state.stop = 0; render(true); } });
+  window.addEventListener('hashchange', function () { var i = slugs.indexOf(location.hash.slice(1)); if (i >= 0 && i !== state.trip) { stopTour(); state.trip = i; state.stop = 0; render(true); } });
   render(true);
 })();
