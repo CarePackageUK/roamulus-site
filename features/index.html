@@ -23,12 +23,16 @@
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <div class="page">
-<header class="top">
+<header class="top" id="top">
 <a class="brand" href="/" aria-label="Roamulus home">
 <img class="mark" src="/assets/roamulus-logo-mark.svg" alt="" width="44" height="44">
 <img class="word" src="/assets/roamulus-wordmark-cream.svg" alt="Roamulus" height="30">
 </a>
-<nav class="nav" aria-label="Main">
+<div class="top-right">
+<a class="mini-cta gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get the app</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-lines" aria-hidden="true"></span><span class="menu-word">Menu</span></button>
+</div>
+<nav class="nav" id="nav" aria-label="Main">
 <a href="/features/" aria-current="page">Features</a>
 <a href="/trips/">Trips</a>
 <a href="/#pricing">Pricing</a>
@@ -37,20 +41,24 @@
 </nav>
 </header>
 <main id="main">
-<section aria-label="Page title" style="padding: clamp(80px, 10vw, 150px) clamp(20px, 4vw, 48px) 60px">
+<section aria-label="Page title" style="padding: clamp(150px, 14vw, 210px) clamp(20px, 4vw, 48px) 60px">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #f0b859">What it does</p>
 <h1 style="margin: 0; font-size: clamp(3rem, 8vw, 7.4rem); line-height: .95; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase">Everything for <span style="font-weight: 200; color: #f0b859">the road.</span></h1>
 <p style="margin: 0; max-width: 40em; font-size: clamp(1.15rem, 1.7vw, 1.35rem); line-height: 1.65; color: #c9cfcc">Five jobs Roamulus does so you don't have to, from the first idea to the last night before the ferry home. Pick one to jump to it.</p>
-<nav aria-label="Jump to a feature" style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 12px">
-<a href="#lupa" style="color: #f6f1e7; text-decoration: none; font-size: 17px; font-weight: 600; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1.5px solid rgba(246,241,231,.25); display: inline-flex; align-items: center; gap: 10px"><span style="color: #f0b859">I</span>Tell Lupa</a>
-<a href="#plan" style="color: #f6f1e7; text-decoration: none; font-size: 17px; font-weight: 600; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1.5px solid rgba(246,241,231,.25); display: inline-flex; align-items: center; gap: 10px"><span style="color: #f0b859">II</span>Days you can actually drive</a>
-<a href="#camp" style="color: #f6f1e7; text-decoration: none; font-size: 17px; font-weight: 600; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1.5px solid rgba(246,241,231,.25); display: inline-flex; align-items: center; gap: 10px"><span style="color: #f0b859">III</span>A proper pitch every night</a>
-<a href="#ferry" style="color: #f6f1e7; text-decoration: none; font-size: 17px; font-weight: 600; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1.5px solid rgba(246,241,231,.25); display: inline-flex; align-items: center; gap: 10px"><span style="color: #f0b859">IV</span>The crossing, sorted</a>
-<a href="#days" style="color: #f6f1e7; text-decoration: none; font-size: 17px; font-weight: 600; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1.5px solid rgba(246,241,231,.25); display: inline-flex; align-items: center; gap: 10px"><span style="color: #f0b859">V</span>Count your days, keep your dates</a>
-</nav>
+
 </div>
 </section>
+<div class="chipbar" id="chipbar">
+<nav class="chips" aria-label="Jump to a feature">
+<a href="#lupa"><span class="n">I</span>Tell Lupa</a>
+<a href="#plan"><span class="n">II</span>Days you can actually drive</a>
+<a href="#camp"><span class="n">III</span>A proper pitch every night</a>
+<a href="#ferry"><span class="n">IV</span>The crossing, sorted</a>
+<a href="#days"><span class="n">V</span>Count your days, keep your dates</a>
+</nav>
+</div>
+
 
 <div aria-hidden="true" style="padding: 20px 0 80px; white-space: nowrap">
 <div class="drift slow" style="display: flex; width: max-content; font-size: clamp(3rem, 8vw, 8rem); line-height: .92; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase; color: rgba(246,241,231,.1)">
@@ -187,6 +195,7 @@
 </section>
 </main>
 
+<a class="dock gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get Roamulus free on the App Store</a>
 <footer style="background: #070b0d; padding: 48px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 17px; color: #c9cfcc">
 <span>© 2026 Roamulus · Less planning. More roaming.</span>
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px"><a href="/support/">Help</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://www.instagram.com/roamulusapp/">Instagram</a></nav>

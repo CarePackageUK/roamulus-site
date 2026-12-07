@@ -26,12 +26,16 @@
 <a class="skip" href="#main">Skip to the page</a>
 <div class="page">
 
-<header class="top over">
+<header class="top" id="top">
 <a class="brand" href="/" aria-label="Roamulus home">
 <img class="mark" src="/assets/roamulus-logo-mark.svg" alt="" width="44" height="44">
 <img class="word" src="/assets/roamulus-wordmark-cream.svg" alt="Roamulus" height="30">
 </a>
-<nav class="nav" aria-label="Main">
+<div class="top-right">
+<a class="mini-cta gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get the app</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-lines" aria-hidden="true"></span><span class="menu-word">Menu</span></button>
+</div>
+<nav class="nav" id="nav" aria-label="Main">
 <a href="/features/">Features</a>
 <a href="/trips/">Trips</a>
 <a href="#pricing">Pricing</a>
@@ -42,13 +46,15 @@
 
 <main id="main">
 <section id="hero" aria-label="Opening" style="position: relative; min-height: min(900px, 100svh); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden">
+<div id="hero-media" style="position: absolute; inset: -6% 0 0; will-change: transform">
 <img id="sky-night" class="kb" src="/assets/photos/van-night.jpg" alt="A campervan with its awning lit, parked above a misty glen at night" width="1600" height="900" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.6s ease; opacity: 1">
 <img id="sky-dawn" class="kb" src="/assets/photos/van-dawn.jpg" alt="" width="1600" height="900" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.6s ease; opacity: 0">
+</div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,17,20,.78) 0%, rgba(11,17,20,.55) 40%, rgba(11,17,20,.1) 75%, rgba(11,17,20,0) 100%), linear-gradient(180deg, rgba(11,17,20,.35) 0%, rgba(11,17,20,0) 30%, rgba(11,17,20,.35) 55%, #0b1114 100%)"></div>
 <div id="glow" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(420px circle at 62% 58%, rgba(240,184,89,.18), transparent 70%)"></div>
 <div class="hero-in" style="position: relative; max-width: 1340px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 160px clamp(20px, 4vw, 48px) 72px; display: flex; flex-direction: column; gap: 28px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #f0b859">The van trip planner for iPhone</p>
-<h1 style="margin: 0; font-size: clamp(3.4rem, 9vw, 8.6rem); line-height: .92; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase">Less planning.<br><span style="font-weight: 300; color: #f0b859">More roaming.</span></h1>
+<h1 class="intro" style="margin: 0; font-size: clamp(3.4rem, 9vw, 8.6rem); line-height: .92; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase"><span class="ln"><span>Less planning.</span></span><span class="ln"><span style="font-weight: 300; color: #f0b859">More roaming.</span></span></h1>
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px">
 <p style="margin: 0; max-width: 34em; font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.55; color: #f6f1e7">Tell Lupa where you want to go. Roamulus plans the drive, finds a proper campsite for every night and works your days around the ferry.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
@@ -144,10 +150,18 @@
 <p style="margin: 0; color: #33413f">Explore campsites, water, showers and fuel. Your van with van-fit warnings, EU days left, emergency numbers and one trip at a time. No account, no ads.</p>
 </div>
 <div class="lift" style="background: #0e1a1d; color: #f6f1e7; border-radius: 28px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; display: flex; gap: 12px; align-items: center; font-size: 15px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #f0b859">Pro <span style="background: #f0b859; color: #012f38; font-size: 12.5px; letter-spacing: .06em; padding: 4px 10px; border-radius: 999px">7 days free</span></p>
-<p style="margin: 0; font-size: clamp(3.4rem, 6vw, 5rem); line-height: 1.05; font-weight: 700; letter-spacing: -.04em">£24.99<span style="font-size: 22px; font-weight: 400; color: #c9cfcc"> / year</span></p>
-<p style="margin: 0; color: #c9cfcc">Everything in Free, plus Plan it for me, CarPlay, unlimited trips, sharing with your partner and iCloud sync. Or £3.99 a month, or £59.99 once.</p>
-<p style="margin: 0; font-size: 15px; color: #8e9a97">UK prices. The free week comes with the yearly plan. Renews until cancelled in your Apple Account settings.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between">
+<p style="margin: 0; display: flex; gap: 12px; align-items: center; font-size: 15px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #f0b859">Pro <span id="pro-badge" style="background: #f0b859; color: #012f38; font-size: 12.5px; letter-spacing: .06em; padding: 4px 10px; border-radius: 999px">7 days free</span></p>
+<div class="seg" role="radiogroup" aria-label="How you pay for Pro">
+<button type="button" role="radio" aria-checked="true" data-price="£24.99" data-unit=" / year" data-badge="7 days free" data-note="About £2.08 a month. Try it free for 7 days, then £24.99 a year.">Yearly</button>
+<button type="button" role="radio" aria-checked="false" data-price="£3.99" data-unit=" / month" data-badge="" data-note="Pay as you go. Cancel any month in your Apple Account settings.">Monthly</button>
+<button type="button" role="radio" aria-checked="false" data-price="£59.99" data-unit=" once" data-badge="" data-note="Pay once and keep Pro for good. No renewals.">Lifetime</button>
+</div>
+</div>
+<p style="margin: 0; font-size: clamp(3.4rem, 6vw, 5rem); line-height: 1.05; font-weight: 700; letter-spacing: -.04em" aria-live="polite"><span id="pro-price">£24.99</span><span id="pro-unit" style="font-size: 22px; font-weight: 400; color: #c9cfcc"> / year</span></p>
+<p id="pro-note" style="margin: 0; color: #f0b859; font-size: 17px">About £2.08 a month. Try it free for 7 days, then £24.99 a year.</p>
+<p style="margin: 0; color: #c9cfcc">Everything in Free, plus Plan it for me, CarPlay, unlimited trips, sharing with your partner and iCloud sync.</p>
+<p style="margin: 0; font-size: 15px; color: #8e9a97">UK prices. Subscriptions renew until cancelled in your Apple Account settings.</p>
 </div>
 </div>
 </div>
@@ -161,6 +175,7 @@
 </section>
 </main>
 
+<a class="dock gbtn" href="https://apps.apple.com/gb/app/id6836801511">Get Roamulus free on the App Store</a>
 <footer style="background: #070b0d; padding: 48px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 17px; color: #c9cfcc">
 <span>© 2026 Roamulus · Less planning. More roaming.</span>
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px"><a href="/support/">Help</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://www.instagram.com/roamulusapp/">Instagram</a></nav>
