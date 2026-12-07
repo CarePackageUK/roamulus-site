@@ -85,3 +85,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0b859;outline-offset:4p
 .stop .s-note{display:block;padding:10px 0 4px 56px;font-size:17px;line-height:1.5;color:#c9cfcc;font-weight:400}
 @media (max-width:520px){.pin .lbl{font-size:12px;padding:3px 8px}.stats{grid-template-columns:1fr !important}}
 @media (max-width:720px){.hero-in{padding-top:240px !important}}
+/* opening: keep the words readable over the photo */
+.hero-in{text-shadow:0 2px 18px rgba(11,17,20,.65),0 1px 3px rgba(11,17,20,.5)}
+.hero-in a,.hero-in button{text-shadow:none}
