@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://roamulus.com/</loc></url>
+<url><loc>https://roamulus.com/features/</loc></url>
+<url><loc>https://roamulus.com/trips/</loc></url>
 <url><loc>https://roamulus.com/support/</loc></url>
 <url><loc>https://roamulus.com/privacy/</loc></url>
 <url><loc>https://roamulus.com/terms/</loc></url>

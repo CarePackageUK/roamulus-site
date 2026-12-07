@@ -1,0 +1,87 @@
+/* roamulus.com redesign (Dec 2026), copied from the Claude Design canvas "Roamulus website redesign" */
+@font-face{font-family:Outfit;src:url(/assets/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0b1114;-webkit-text-size-adjust:100%}
+img{max-width:100%}
+a{color:#f0b859}a:hover{color:#f6c876}
+a:focus-visible,button:focus-visible{outline:3px solid #f0b859;outline-offset:4px;border-radius:8px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:20;background:#f0b859;color:#012f38;padding:12px 18px;border-radius:999px;font-weight:600}
+.skip:focus{left:12px}
+.page{font-family:Outfit,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#f6f1e7;background:#0b1114;font-size:19px;line-height:1.55;overflow:hidden}
+
+/* header */
+.top{z-index:5;padding:22px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.top.over{position:absolute;left:0;right:0;top:0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:44px;height:44px;border-radius:12px}
+.brand .word{height:30px;width:auto}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(11,17,20,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(246,241,231,.12)}
+.nav a{color:#f6f1e7;text-decoration:none;font-size:17px;padding:12px 18px;border-radius:999px}
+.nav a[aria-current="page"]{color:#f0b859;background:rgba(240,184,89,.12)}
+.nav a.gbtn{background:#f0b859;color:#012f38;font-weight:600;height:48px;padding:0 22px;display:inline-flex;align-items:center}
+@media (max-width:720px){
+  .top{justify-content:center}
+  .nav{justify-content:center}
+  .nav a{padding:10px 12px;font-size:16px}
+  .nav a.gbtn{height:44px;padding:0 16px}
+}
+
+/* motion */
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes driftR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translateY(-1.5%)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes march{to{stroke-dashoffset:-48}}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+.drift{animation:drift 48s linear infinite}.driftR{animation:driftR 56s linear infinite}
+.drift.slow{animation-duration:60s}
+.kb{animation:kb 22s ease-in-out infinite alternate}
+.twinkle{animation:twinkle 2.4s ease-in-out infinite}
+.march{animation:march 1.6s linear infinite}.pulse{animation:pulse 1.8s ease-out infinite}
+.lift{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}.lift:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(14,26,29,.18)}
+.tilt{transition:transform .7s cubic-bezier(.2,.8,.2,1)}.tilt:hover{transform:rotate(0deg) translateY(-10px) !important}
+.card{transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s}.card:hover{transform:translateY(-6px)}
+.gbtn{transition:background .2s,transform .2s}.gbtn:hover{background:#f6c876 !important;color:#012f38 !important;transform:translateY(-2px)}
+@supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .drift,.driftR,.kb,.rv,.twinkle,.march,.pulse{animation:none !important}
+  .tilt,.lift,.card{transition:none}
+}
+
+/* small screens: the van screenshot card */
+@media (max-width:520px){.van-shot{width:170px !important;bottom:-150px !important;right:-50px !important;opacity:.5}}
+
+/* home: the five milestones */
+.step{width:100%;text-align:left;display:flex;gap:20px;align-items:center;padding:18px 22px;border-radius:22px;cursor:pointer;font-family:inherit;color:#f6f1e7;transition:background .4s,border-color .4s;border:1.5px solid rgba(246,241,231,.12);background:transparent}
+.step[aria-pressed="true"]{border-color:rgba(240,184,89,.7);background:rgba(240,184,89,.1)}
+.step-num{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:17px;border:1.5px solid rgba(246,241,231,.3);color:#f6f1e7;box-sizing:border-box}
+.step[aria-pressed="true"] .step-num{background:#f0b859;color:#012f38;border-color:#f0b859}
+
+/* features: questions */
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;background:none;border:0;cursor:pointer;text-align:left;font:600 22px Outfit,sans-serif;color:#0e1a1d}
+.faq-sign{flex:none;width:44px;height:44px;border-radius:50%;background:#0e1a1d;color:#f0b859;display:grid;place-items:center;font-size:24px;font-weight:400}
+.faq-a{margin:0 0 28px;max-width:40em;color:#33413f}
+
+/* trips */
+.trip-card{text-align:left;display:flex;flex-direction:column;gap:8px;padding:26px;border-radius:28px;cursor:pointer;font-family:inherit;min-height:170px;justify-content:flex-end;background:#0e1a1d;color:#f6f1e7;border:1.5px solid #2f3b3e}
+.trip-card .t-region{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#f0b859}
+.trip-card .t-name{font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.trip-card .t-sub{font-size:17px;color:#c9cfcc}
+.trip-card[aria-pressed="true"]{background:#f0b859;color:#012f38;border-color:#f0b859}
+.trip-card[aria-pressed="true"] .t-region,.trip-card[aria-pressed="true"] .t-sub{color:#012f38}
+.pin{position:absolute;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center;font-family:inherit;transform:translate(-50%,-50%)}
+.pin .dot{position:relative;width:12px;height:12px;border-radius:50%;background:#0e1a1d;border:2.5px solid #f0b859;transition:all .3s}
+.pin .lbl{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:15px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(11,17,20,.8);color:#f6f1e7}
+.pin .lbl.r{left:44px}.pin .lbl.l{right:44px}
+.pin[aria-pressed="true"] .dot{width:18px;height:18px;background:#f0b859}
+.pin[aria-pressed="true"] .lbl{background:#f0b859;color:#012f38}
+.pin .pulse{position:absolute;inset:14px;border-radius:50%;background:#f0b859}
+.stop{width:100%;text-align:left;padding:14px 18px;border-radius:22px;cursor:pointer;font-family:inherit;color:#f6f1e7;transition:background .3s,border-color .3s;border:1.5px solid rgba(246,241,231,.1);background:transparent}
+.stop[aria-expanded="true"]{border-color:rgba(240,184,89,.6);background:rgba(240,184,89,.08)}
+.stop .s-num{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:700;border:1.5px solid rgba(246,241,231,.3);box-sizing:border-box}
+.stop[aria-expanded="true"] .s-num{background:#f0b859;color:#012f38;border-color:#f0b859}
+.stop .s-note{display:block;padding:10px 0 4px 56px;font-size:17px;line-height:1.5;color:#c9cfcc;font-weight:400}
+@media (max-width:520px){.pin .lbl{font-size:12px;padding:3px 8px}.stats{grid-template-columns:1fr !important}}
+@media (max-width:720px){.hero-in{padding-top:240px !important}}
