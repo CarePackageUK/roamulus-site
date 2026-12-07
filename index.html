@@ -47,9 +47,10 @@
 <main id="main">
 <section id="hero" aria-label="Opening" style="position: relative; min-height: min(900px, 100svh); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden">
 <div id="hero-media" style="position: absolute; inset: -6% 0 0; will-change: transform">
-<img id="sky-night" class="kb" src="/assets/photos/van-night.jpg" alt="A campervan with its awning lit, parked above a misty glen at night" width="1600" height="900" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.6s ease; opacity: 1">
-<img id="sky-dawn" class="kb" src="/assets/photos/van-dawn.jpg" alt="" width="1600" height="900" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.6s ease; opacity: 0">
+<img id="sky-night" class="kb" src="/assets/photos/van-night.jpg" alt="A campervan with its awning lit, parked above a misty glen at night" width="1600" height="900" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .7s ease; opacity: 1">
+<img id="sky-dawn" class="kb" src="/assets/photos/van-dawn.jpg" alt="" width="1600" height="900" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .7s ease; opacity: 0">
 </div>
+<canvas id="sky" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"></canvas>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,17,20,.78) 0%, rgba(11,17,20,.55) 40%, rgba(11,17,20,.1) 75%, rgba(11,17,20,0) 100%), linear-gradient(180deg, rgba(11,17,20,.35) 0%, rgba(11,17,20,0) 30%, rgba(11,17,20,.35) 55%, #0b1114 100%)"></div>
 <div id="glow" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(420px circle at 62% 58%, rgba(240,184,89,.18), transparent 70%)"></div>
 <div class="hero-in" style="position: relative; max-width: 1340px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 160px clamp(20px, 4vw, 48px) 72px; display: flex; flex-direction: column; gap: 28px">
@@ -78,11 +79,11 @@
 </div>
 </section>
 
-<section id="manifesto" aria-label="Manifesto" style="background: #e9e3d6; color: #0e1a1d; padding: clamp(100px, 12vw, 180px) clamp(20px, 4vw, 48px)">
+<section id="manifesto" aria-label="Manifesto" data-scrub style="background: #e9e3d6; color: #0e1a1d; padding: clamp(100px, 12vw, 180px) clamp(20px, 4vw, 48px)">
 <div class="rv" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: end">
 <h2 style="margin: 0; font-size: clamp(3rem, 7.4vw, 7.4rem); line-height: .92; letter-spacing: -.045em; font-weight: 800; text-transform: uppercase">Every night, the legions <span style="font-weight: 200; color: #8f5d06">made camp.</span></h2>
 <div style="display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: 1.5">Roman soldiers never slept rough. Neither should you. Roamulus books nothing behind your back and sells nothing to anyone. It just lines up a sensible day's drive and a real pitch at the end of it, with hook-up, Elsan and showers where you need them.</p>
+<p class="scrub" style="margin: 0; font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: 1.5">Roman soldiers never slept rough. Neither should you. Roamulus books nothing behind your back and sells nothing to anyone. It just lines up a sensible day's drive and a real pitch at the end of it, with hook-up, Elsan and showers where you need them.</p>
 <p style="margin: 0; font-size: 17px; color: #33413f">Built in the UK for motorhomes, campervans and caravans · Works across Europe</p>
 </div>
 </div>
