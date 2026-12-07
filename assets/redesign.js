@@ -343,45 +343,56 @@
       intro: 'A loop from Inverness round the far north of Scotland: mountains, white beaches and single-track roads with the sea beside you.',
       tip: 'Much of the west is single-track with passing places. Pull in to let traffic by, and never park in a passing place overnight.',
       stops: [
-        ['Inverness', 62, 80, 'Start and finish. Stock up here: big supermarkets get scarce once you head west.'],
-        ['Applecross', 18, 64, 'The Bealach na Bà pass climbs steeply with hairpins and is not advised for large motorhomes. Take the coast road round by Shieldaig instead.'],
-        ['Torridon', 26, 50, 'Some of the wildest mountains in Scotland, with Liathach and Beinn Eighe above the glen.'],
-        ['Ullapool', 30, 34, 'A harbour village that makes a good rest day.'],
-        ['Durness', 38, 10, 'Smoo Cave and white-sand beaches at the far north-west.'],
-        ['John o’ Groats', 86, 10, 'The north-east corner, with the sea stacks at Duncansby Head close by.'],
-        ['Dunrobin Castle', 68, 52, 'A fairy-tale castle by the sea near Golspie on the east coast.'] ] },
+        ['Inverness', 55.3, 75.6, 'Start and finish. Stock up here: big supermarkets get scarce once you head west.'],
+        ['Applecross', 16.7, 77.7, 'The Bealach na Bà pass climbs steeply with hairpins and is not advised for large motorhomes. Take the coast road round by Shieldaig instead.'],
+        ['Torridon', 24.0, 72.5, 'Some of the wildest mountains in Scotland, with Liathach and Beinn Eighe above the glen.'],
+        ['Ullapool', 32.5, 56.5, 'A harbour village that makes a good rest day.'],
+        ['Durness', 42.6, 25.8, 'Smoo Cave and white-sand beaches at the far north-west.'],
+        ['John o’ Groats', 83.3, 22.3, 'The north-east corner, with the sea stacks at Duncansby Head close by.'],
+        ['Dunrobin Castle', 62.0, 52.6, 'A fairy-tale castle by the sea near Golspie on the east coast.'] ] },
     { region: 'South West England', name: 'Cornwall’s Atlantic coast', days: '5–7 days', season: 'Apr–Jun, Sept', distance: 'Lupa works it out',
       intro: 'Surf beaches, harbour towns and cliffs from Tintagel down to the very tip of Britain.',
       tip: 'Cornish lanes are narrow and high-hedged. Add your van’s width in Roamulus and book summer pitches early.',
       stops: [
-        ['Tintagel', 76, 18, 'Clifftop castle ruins tied to the legend of King Arthur.'],
-        ['Padstow', 60, 32, 'A busy fishing harbour on the Camel estuary.'],
-        ['St Ives', 30, 56, 'Bright beaches, galleries and that famous light.'],
-        ['Land’s End', 10, 70, 'The western tip of mainland England.'],
-        ['The Lizard', 40, 88, 'The most southerly point of mainland Britain.'] ] },
+        ['Tintagel', 77.6, 18.6, 'Clifftop castle ruins tied to the legend of King Arthur.'],
+        ['Padstow', 66.8, 29.4, 'A busy fishing harbour on the Camel estuary.'],
+        ['St Ives', 35.9, 59.0, 'Bright beaches, galleries and that famous light.'],
+        ['Land’s End', 22.4, 72.0, 'The western tip of mainland England.'],
+        ['The Lizard', 51.5, 81.4, 'The most southerly point of mainland Britain.'] ] },
     { region: 'Wales', name: 'Cardigan Bay to Eryri', days: '6–8 days', season: 'May–Sept', distance: 'Lupa works it out',
       intro: 'Up the Welsh coast from colourful Aberaeron to the Llŷn Peninsula and the mountains of Eryri.',
       tip: 'Some mountain passes in Eryri are steep and narrow. Roamulus warns you when a road does not suit your van.',
       stops: [
-        ['Aberaeron', 52, 88, 'A harbour town of painted Georgian houses.'],
-        ['Aberystwyth', 54, 72, 'Seafront, pier and a cliff railway.'],
-        ['Barmouth', 46, 52, 'Long sandy beach and a wooden bridge over the estuary.'],
-        ['Aberdaron', 12, 40, 'A fishing village at the end of the Llŷn Peninsula.'],
-        ['Llanberis', 46, 26, 'Base for Yr Wyddfa (Snowdon) and its mountain railway.'],
-        ['Conwy', 66, 12, 'A walled town with a medieval castle on the estuary.'] ] },
+        ['Aberaeron', 50.4, 82.6, 'A harbour town of painted Georgian houses.'],
+        ['Aberystwyth', 57.1, 71.8, 'Seafront, pier and a cliff railway.'],
+        ['Barmouth', 58.2, 52.5, 'Long sandy beach and a wooden bridge over the estuary.'],
+        ['Aberdaron', 33.2, 47.3, 'A fishing village at the end of the Llŷn Peninsula.'],
+        ['Llanberis', 55.3, 27.6, 'Base for Yr Wyddfa (Snowdon) and its mountain railway.'],
+        ['Conwy', 66.8, 17.4, 'A walled town with a medieval castle on the estuary.'] ] },
     { region: 'France · by ferry', name: 'Normandy and Brittany', days: '8–12 days', season: 'May–Sept', distance: 'Lupa works it out',
       intro: 'Over the Channel to the D-Day coast, Mont-Saint-Michel and the pink rocks of northern Brittany.',
       tip: 'France has aires for motorhomes all over. Check the Crit’Air rules before driving into big cities. Lupa works the ferry check-in into your day.',
       stops: [
-        ['Caen', 88, 30, 'Ferry port for crossings from Portsmouth, and a fine city to start.'],
-        ['D-Day beaches', 76, 16, 'The Normandy landing beaches and their memorials.'],
-        ['Bayeux', 68, 26, 'Home of the Bayeux Tapestry.'],
-        ['Mont-Saint-Michel', 56, 58, 'The abbey on its tidal island.'],
-        ['Saint-Malo', 42, 50, 'A walled port city on the Emerald Coast.'],
-        ['Pink Granite Coast', 14, 36, 'Rose-coloured rocks around Ploumanac’h.'] ] }
+        ['Caen', 83.8, 44.1, 'Ferry port for crossings from Portsmouth, and a fine city to start.'],
+        ['D-Day beaches', 72.7, 37.8, 'The Normandy landing beaches and their memorials.'],
+        ['Bayeux', 76.6, 41.0, 'Home of the Bayeux Tapestry.'],
+        ['Mont-Saint-Michel', 59.0, 62.2, 'The abbey on its tidal island.'],
+        ['Saint-Malo', 47.8, 61.7, 'A walled port city on the Emerald Coast.'],
+        ['Pink Granite Coast', 16.2, 55.7, 'Rose-coloured rocks around Ploumanac’h.'] ] }
   ];
   var roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
   var slugs = ['nc500', 'cornwall', 'wales', 'normandy'];
+  var seas = [['Atlantic Ocean', 6, 12], ['Celtic Sea', 6, 10], ['Cardigan Bay', 22, 70], ['La Manche', 36, 20]];
+  var lands = null;
+  var paintLand = function () {
+    if (!lands) return;
+    var d = lands[slugs[state.trip]] || '';
+    $('land').setAttribute('d', d); $('land-glow').setAttribute('d', d);
+    var sea = seas[state.trip], txt = $('sea');
+    txt.textContent = sea[0]; txt.setAttribute('x', sea[1]); txt.setAttribute('y', sea[2]);
+  };
+  fetch((document.querySelector('link[rel=stylesheet][href*="redesign.css"]').getAttribute('href') || '').replace('redesign.css', 'trip-maps.json'))
+    .then(function (r) { return r.json(); }).then(function (j) { lands = j; paintLand(); }).catch(function () {});
   var fromHash = slugs.indexOf(location.hash.slice(1));
   var state = { trip: fromHash >= 0 ? fromHash : 0, stop: 0 };
   var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -414,7 +425,7 @@
     var d = pathFor(t);
     var g = $('route-glow');
     g.setAttribute('d', d); $('route-line').setAttribute('d', d);
-    if (draw) vanT = 0;
+    if (draw) { vanT = 0; paintLand(); }
     if (draw && !still && g.getTotalLength) {
       var len = Math.ceil(g.getTotalLength());
       g.classList.remove('draw'); g.style.strokeDasharray = len; g.style.strokeDashoffset = len;

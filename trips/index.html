@@ -60,13 +60,17 @@
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <div id="trip-map" style="position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 34px; background: #0e1a1d; box-shadow: inset 0 0 0 1px #2f3b3e, 0 40px 80px rgba(0,0,0,.45); overflow: hidden">
 <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%">
-<g fill="none" stroke="#f6f1e7" stroke-opacity=".05" stroke-width=".3"><circle cx="30" cy="40" r="10"></circle><circle cx="30" cy="40" r="18"></circle><circle cx="30" cy="40" r="26"></circle><circle cx="72" cy="70" r="8"></circle><circle cx="72" cy="70" r="16"></circle><circle cx="72" cy="70" r="24"></circle><circle cx="72" cy="70" r="32"></circle></g>
+<defs><pattern id="hatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="1.6" stroke="#f6f1e7" stroke-opacity=".035" stroke-width=".5"></line></pattern><radialGradient id="landlight" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#1d2e33"></stop><stop offset="1" stop-color="#15242a"></stop></radialGradient></defs>
+<rect width="100" height="100" fill="url(#hatch)"></rect>
+<path id="land-glow" d="" fill="none" stroke="#f0b859" stroke-opacity=".08" stroke-width="1.6" stroke-linejoin="round"></path>
+<path id="land" d="" fill="url(#landlight)" stroke="#f0b859" stroke-opacity=".35" stroke-width=".25" stroke-linejoin="round"></path>
+<text id="sea" x="0" y="0" fill="#8e9a97" fill-opacity=".7" font-size="2.6" font-style="italic" letter-spacing=".4" font-family="Outfit, sans-serif"></text>
 <path id="route-glow" d="" fill="none" stroke="#f0b859" stroke-opacity=".22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
 <path id="route-line" class="march" d="" fill="none" stroke="#f0b859" stroke-width=".8" stroke-dasharray="3 3" stroke-linecap="round"></path>
 </svg>
 <div id="trip-pins"></div>
 <div id="van" aria-hidden="true"><svg viewBox="0 0 64 36" width="46" height="26"><ellipse cx="32" cy="33" rx="26" ry="2.6" fill="#000" opacity=".35"/><path d="M6 27V11c0-3 2-5 5-5h30c3 0 5 1 7 4l7 9c1 1 2 3 2 5v3c0 1-1 2-2 2H8c-1 0-2-1-2-2z" fill="#f6f1e7"/><path d="M6 20h51v7c0 1-1 2-2 2H8c-1 0-2-1-2-2z" fill="#1f5a5c"/><path d="M43 9h-5v9h14z" fill="#9fc3c8"/><rect x="12" y="10" width="9" height="6" rx="1.5" fill="#f0b859"/><rect x="24" y="10" width="9" height="6" rx="1.5" fill="#f0b859"/><circle cx="17" cy="29" r="5" fill="#0b1114"/><circle cx="17" cy="29" r="2" fill="#c9cfcc"/><circle cx="47" cy="29" r="5" fill="#0b1114"/><circle cx="47" cy="29" r="2" fill="#c9cfcc"/><circle cx="57" cy="23" r="1.6" fill="#f6c876"/></svg></div>
-<p style="position: absolute; left: 24px; bottom: 18px; margin: 0; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8e9a97">Not to scale · Route shown for planning ideas</p>
+<p style="position: absolute; left: 24px; bottom: 18px; margin: 0; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8e9a97">Route is a rough guide · Map data: Natural Earth</p>
 </div>
 <div class="stats" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
 <div style="border: 1px solid #2f3b3e; border-radius: 22px; padding: 18px 20px"><p style="margin: 0; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8e9a97">Distance</p><p id="t-distance" style="margin: 4px 0 0; font-size: 22px; font-weight: 600"></p></div>
