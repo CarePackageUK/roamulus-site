@@ -3,7 +3,7 @@
     <div class="wrap">
       <h1>Privacy policy</h1>
       <p class="lead">Lewis Gale is the controller for personal information Roamulus handles when you use the iPhone app and roamulus.com. For privacy requests or complaints, email <a href="mailto:hello@roamulus.com">hello@roamulus.com</a>.</p>
-      <p>Updated 11 December 2026</p>
+      <p>Updated 12 December 2026</p>
     </div>
   </section>
   <div class="wrap doc-grid">
@@ -14,6 +14,7 @@
       <a href="#speech">Microphone and speech</a>
       <a href="#campsites">Places and overnight spots</a>
       <a href="#ratings">Star ratings and place photos</a>
+      <a href="#votes">Thumbs up and down</a>
       <a href="#wallet">Wallet and Read a sign</a>
       <a href="#photos">Photos and iCloud</a>
       <a href="#icons">Links and exports</a>
@@ -63,6 +64,12 @@
         <p><strong>Header and trip cover photos.</strong> From version 1.4, the app shows photos from Unsplash at the top of its pages and on trip covers. To find them it sends search words to our service at relay.roamulus.com, which asks Unsplash. The words are either a fixed theme, like “campervan sunset”, or the region and country your trip passes through, worked out on your phone from the stops’ positions. The app never sends your trip’s name, notes or anything you wrote. If you search for a cover photo yourself, the words you type are sent. Unsplash sees our service’s connection for searches, not yours. Loading a photo connects your phone to Unsplash’s image service, which receives your IP address. See <a href="https://unsplash.com/privacy">Unsplash’s privacy policy</a>.</p>
       </section>
 
+      <section id="votes">
+        <h2>Thumbs up and down, and Lupa’s country guides</h2>
+        <p><strong>Thumbs up and down.</strong> From version 2.0, you can give a thumb up or down to a place on a trip you’ve been on. Your phone remembers your choice. It sends our service at relay.roamulus.com only the place’s public ID (from OpenStreetMap or Wikidata) and the change, such as “up” or “taken back”. It doesn’t send your name, trip, location, a device ID or anything else about you. We keep only the running totals of thumbs up and down for each place, and we may show them to other travellers. To stop one phone voting again and again, the service makes a one-way code from your IP address that changes every day, counts that day’s votes against it, and deletes it the next day. We never store your IP address.</p>
+        <p><strong>Country guides.</strong> From version 2.0, Lupa uses guides to sights, attractions, campsites and water stops in a country, built by us from OpenStreetMap, Wikidata and Wikipedia. The guides for the UK and Ireland come with the app and are read on your iPhone. Using them sends nothing.</p>
+      </section>
+
       <section id="wallet">
         <h2>Wallet, Read a sign and the spirit level</h2>
         <p><strong>Wallet.</strong> From version 1.4.1, the Wallet on Today keeps cards you add, such as club or camping cards, breakdown cover, insurance, ferry or tunnel bookings, a GHIC or EHIC and a health card. It stores what you type, photos you take or choose, and booking codes. When you add a photo, a PDF or a ticket shared from an email, your iPhone reads any QR code or barcode in it. That happens on your iPhone, and Roamulus doesn’t receive the card or the file.</p>
@@ -105,6 +112,7 @@
       <section id="registration">
         <h2>UK registration lookup</h2>
         <p>If you enter a registration and request a lookup, Roamulus sends that registration to its Cloudflare Worker. The Worker queries the DVSA MOT history service and selects vehicle details, including make, model, manufacture year, engine size, fuel type, colour, current MOT expiry and the latest available MOT mileage, date and unit. You choose what to apply to your van record and can enter details manually instead.</p>
+        <p><strong>We don’t store your registration.</strong> It’s sent only to carry out the lookup you asked for, and neither the registration nor the vehicle details are kept by our service once the answer is sent back to your phone.</p>
         <p>Cloudflare processes the connection and the service uses the client IP address to limit repeated requests. The lookup code processes DVSA’s response in memory and does not maintain a search history. Infrastructure providers may also process technical data for security. Details saved to a van follow your private sync and backup choices.</p>
       </section>
 
@@ -134,7 +142,7 @@
 
       <section id="retention">
         <h2>How long records are kept</h2>
-        <p>Local trip records, private cloud copies and exported files remain under the controls described above. The lookup service processes a registration for the lookup. Provider security logs have separate retention arrangements.</p>
+        <p>Local trip records, private cloud copies and exported files remain under the controls described above. The lookup service uses a registration only for the lookup and doesn’t keep it. The thumbs service keeps vote totals for each place, never who voted, and deletes its daily anti-abuse codes the next day. Provider security logs have separate retention arrangements.</p>
         <p>For support and complaints, the relevant factors are whether the issue is open, whether follow-up is needed, and whether particular records are needed for a dispute or legal obligation. For community records, a listing can remain useful while the place is current. Submissions and reports have no automatic expiry in the app. Taking down a public listing does not by itself erase the original moderation record. Email us to request review or deletion of either.</p>
       </section>
 
