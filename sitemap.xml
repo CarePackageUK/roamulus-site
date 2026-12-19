@@ -1,1 +1,11 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://roamulus.com/</loc></url><url><loc>https://roamulus.com/privacy/</loc></url><url><loc>https://roamulus.com/terms/</loc></url><url><loc>https://roamulus.com/support/</loc></url><url><loc>https://roamulus.com/legal/</loc></url><url><loc>https://roamulus.com/links/</loc></url><url><loc>https://roamulus.com/features/</loc></url><url><loc>https://roamulus.com/trips/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://roamulus.com/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/features/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/trips/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/support/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/privacy/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/terms/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/legal/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://roamulus.com/links/</loc><lastmod>2026-12-19</lastmod></url>
+</urlset>
