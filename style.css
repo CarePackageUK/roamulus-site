@@ -601,3 +601,15 @@ footer,.inner header{background:#091724}
 .guide .doc ul{padding-left:1.2em}.guide .doc li{margin-bottom:10px}.guide .topics h2{font-size:22px}
 .cta-btn{display:inline-flex;padding:14px 24px;border-radius:999px;background:#f0b859;color:#17181b!important;font-weight:700;text-decoration:none}.cta-btn:hover{background:#ffca76}
 .photo-credit{font-size:13px;opacity:.75;margin:18px 0 0}
+
+/* Privacy: summary box and "who receives what" table */
+.glance{background:#fff9;border:1px solid #dacfbf;border-left:5px solid var(--gold);border-radius:24px;padding:8px 28px 6px;margin:0 0 24px}
+.glance ul{padding-left:1.1em}.glance li{margin:14px 0}
+.table-scroll{overflow-x:auto;margin:20px 0;border:1px solid #dacfbf;border-radius:24px;background:#fff9}
+.legal-doc table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.45;min-width:620px}
+.legal-doc th,.legal-doc td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--line)}
+.legal-doc thead th{color:var(--gold);font-weight:600}
+.legal-doc tbody th{font-weight:600;width:28%}
+.legal-doc tbody tr:last-child th,.legal-doc tbody tr:last-child td{border-bottom:none}
+.legal-doc ul{padding-left:1.2em}.legal-doc li{margin-bottom:8px}
+@media (max-width:700px){.legal-doc table{min-width:0}.legal-doc thead{display:none}.legal-doc table,.legal-doc tbody,.legal-doc tr,.legal-doc th,.legal-doc td{display:block;width:auto}.legal-doc tbody tr{padding:14px 18px;border-bottom:1px solid var(--line)}.legal-doc tbody tr:last-child{border-bottom:none}.legal-doc tbody th,.legal-doc td{padding:2px 0;border:none}.legal-doc tbody th{width:auto;font-size:18px;margin-bottom:6px}.legal-doc td::before{content:attr(data-label);display:block;font-size:14px;font-weight:600;color:var(--gold);margin-top:6px}}
