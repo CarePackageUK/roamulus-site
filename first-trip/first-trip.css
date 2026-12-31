@@ -4,7 +4,15 @@
 .ft-card h2{font-size:32px;margin:0 0 14px}.first-trip .page-head .ft-card p{color:#49473f;margin:0 0 18px}
 .first-trip .page-head .ft-card p:last-child{margin:18px 0 0}
 .ft-small,.first-trip .page-head .ft-card .ft-small{font-size:16px;line-height:1.45}
-.first-trip .page-head .ft-soon{padding:16px 18px;border:1px solid #d2cabc;border-radius:14px}
+.ft-eo{min-height:190px}.ft-eo label{display:block;font-weight:600}
+.ft-eo .emailoctopus-form-wrapper{margin-top:10px!important}
+.ft-eo .emailoctopus-form .emailoctopus-form-row{padding:0!important;margin:0!important}
+.ft-eo .emailoctopus-form .main-form{display:grid!important;gap:12px}
+.ft-eo .emailoctopus-form .form-control{font:inherit!important;height:56px!important;min-height:56px!important;padding:0 16px!important;border:1.5px solid #77715f!important;border-radius:14px!important;background:#fff!important;color:#17181b!important;width:100%!important}
+.ft-eo .emailoctopus-form .form-control::placeholder{color:transparent!important}
+.ft-eo .emailoctopus-form .form-control:focus-visible,.ft-eo .emailoctopus-form .btn:focus-visible{outline:3px solid #805206!important;outline-offset:3px}
+.ft-eo .emailoctopus-form .btn{font:inherit!important;font-weight:700!important;height:auto!important;min-height:56px!important;border:0!important;border-radius:40px!important;width:100%!important;margin:0!important}
+.ft-eo .emailoctopus-form .btn:hover{background:#ffca76!important}
 .ft-form{display:grid;gap:10px}.ft-form label{font-weight:600}
 .ft-form input{font:inherit;min-height:56px;padding:0 16px;border:1.5px solid #77715f;border-radius:14px;background:#fff;color:#17181b;width:100%}
 .ft-form button{font-weight:700;min-height:56px;border-radius:40px;background:#f0b859;color:#17181b;margin-top:6px}.ft-form button:hover{background:#ffca76}
