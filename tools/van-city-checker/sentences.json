@@ -1,0 +1,1241 @@
+{
+ "A Euro 3 diesel with a particulate filter may get the green sticker.": {
+  "fr": "Un diesel Euro 3 avec filtre à particules peut obtenir la vignette verte.",
+  "de": "Ein Euro-3-Diesel mit Partikelfilter kann die grüne Plakette bekommen.",
+  "nl": "Een Euro 3-diesel met roetfilter kan de groene sticker krijgen.",
+  "es": "Un diésel Euro 3 con filtro de partículas puede conseguir la pegatina verde.",
+  "it": "Un diesel Euro 3 con filtro antiparticolato può ottenere il bollino verde."
+ },
+ "Area C in the centre is a separate zone with its own daily charge.": {
+  "fr": "La zone C (Area C), au centre, est une zone à part avec son propre tarif journalier.",
+  "de": "Area C im Zentrum ist eine eigene Zone mit eigener Tagesgebühr.",
+  "nl": "Area C in het centrum is een aparte zone met een eigen dagtarief.",
+  "es": "El Area C, en el centro, es una zona aparte con su propia tarifa diaria.",
+  "it": "L’Area C, in centro, è una zona a parte con una propria tariffa giornaliera."
+ },
+ "Ask a sticker office before you travel.": {
+  "fr": "Renseignez-vous auprès d’un point de vente des vignettes avant de partir.",
+  "de": "Frag vor der Reise bei einer Ausgabestelle nach.",
+  "nl": "Vraag het voor je vertrek na bij een verkooppunt van de sticker.",
+  "es": "Pregunta en un punto de venta de pegatinas antes de viajar.",
+  "it": "Chiedi a un punto vendita dei bollini prima di partire."
+ },
+ "Ask before you go.": {
+  "fr": "Renseignez-vous avant de partir.",
+  "de": "Frag vor der Fahrt nach.",
+  "nl": "Vraag het na voor je vertrekt.",
+  "es": "Pregunta antes de ir.",
+  "it": "Chiedi prima di partire."
+ },
+ "Ask the city before you go.": {
+  "fr": "Renseignez-vous auprès de la ville avant de partir.",
+  "de": "Frag vor der Fahrt bei der Stadt nach.",
+  "nl": "Vraag het na bij de stad voor je vertrekt.",
+  "es": "Pregunta al ayuntamiento antes de ir.",
+  "it": "Chiedi al Comune prima di partire."
+ },
+ "Buy a green sticker before you go and put it on the windscreen.": {
+  "fr": "Achetez une vignette verte avant de partir et collez-la sur le pare-brise.",
+  "de": "Kauf vor der Fahrt eine grüne Plakette und kleb sie an die Windschutzscheibe.",
+  "nl": "Koop voor je vertrek een groene sticker en plak die op de voorruit.",
+  "es": "Compra una pegatina verde antes de ir y ponla en el parabrisas.",
+  "it": "Compra un bollino verde prima di partire e mettilo sul parabrezza."
+ },
+ "Campervans listed as vans are charged.": {
+  "fr": "Les vans enregistrés comme utilitaires paient.",
+  "de": "Camper, die als Transporter eingetragen sind, kosten Gebühr.",
+  "nl": "Campers die als bestelauto geregistreerd staan, moeten betalen.",
+  "es": "Las camper registradas como furgonetas pagan.",
+  "it": "I van registrati come furgoni pagano."
+ },
+ "Cars this old are banned across the city unless they belong to residents.": {
+  "fr": "Les voitures de cet âge sont interdites dans toute la ville, sauf si elles appartiennent à des résidents.",
+  "de": "So alte Pkw sind in der ganzen Stadt verboten, außer sie gehören Anwohnern.",
+  "nl": "Personenauto’s van deze leeftijd zijn in de hele stad verboten, behalve als ze van bewoners zijn.",
+  "es": "Los turismos tan antiguos están prohibidos en toda la ciudad, salvo los de residentes.",
+  "it": "Le auto così vecchie sono vietate in tutta la città, tranne quelle dei residenti."
+ },
+ "Cars this old are banned.": {
+  "fr": "Les voitures de cet âge sont interdites.",
+  "de": "So alte Pkw sind verboten.",
+  "nl": "Personenauto’s van deze leeftijd zijn verboten.",
+  "es": "Los turismos tan antiguos están prohibidos.",
+  "it": "Le auto così vecchie sono vietate."
+ },
+ "Check before you go.": {
+  "fr": "Vérifiez avant de partir.",
+  "de": "Prüf das vor der Fahrt.",
+  "nl": "Controleer dit voor je vertrekt.",
+  "es": "Compruébalo antes de ir.",
+  "it": "Verifica prima di partire."
+ },
+ "Check that yours is on the list.": {
+  "fr": "Vérifiez que le vôtre est sur la liste.",
+  "de": "Prüf, ob deines auf der Liste steht.",
+  "nl": "Controleer of die van jou op de lijst staat.",
+  "es": "Comprueba que la tuya está en la lista.",
+  "it": "Verifica che il tuo sia nell’elenco."
+ },
+ "Check with Transport for London before you go.": {
+  "fr": "Vérifiez auprès de Transport for London avant de partir.",
+  "de": "Frag vor der Fahrt bei Transport for London nach.",
+  "nl": "Vraag het voor je vertrek na bij Transport for London.",
+  "es": "Consulta a Transport for London antes de ir.",
+  "it": "Verifica con Transport for London prima di partire."
+ },
+ "Check your number plate with the city first.": {
+  "fr": "Vérifiez d’abord votre plaque d’immatriculation auprès de la ville.",
+  "de": "Prüf zuerst dein Kennzeichen bei der Stadt.",
+  "nl": "Controleer eerst je kenteken bij de stad.",
+  "es": "Comprueba antes tu matrícula con el ayuntamiento.",
+  "it": "Verifica prima la tua targa con il Comune."
+ },
+ "Diesels need to be Euro 5 or have a particulate filter.": {
+  "fr": "Les diesels doivent être Euro 5 ou avoir un filtre à particules.",
+  "de": "Diesel brauchen Euro 5 oder einen Partikelfilter.",
+  "nl": "Diesels moeten Euro 5 zijn of een roetfilter hebben.",
+  "es": "Los diésel deben ser Euro 5 o tener filtro de partículas.",
+  "it": "I diesel devono essere Euro 5 o avere un filtro antiparticolato."
+ },
+ "Diesels up to Euro 4 are banned across the whole city.": {
+  "fr": "Les diesels jusqu’à Euro 4 sont interdits dans toute la ville.",
+  "de": "Diesel bis Euro 4 sind in der ganzen Stadt verboten.",
+  "nl": "Diesels tot en met Euro 4 zijn in de hele stad verboten.",
+  "es": "Los diésel hasta Euro 4 están prohibidos en toda la ciudad.",
+  "it": "I diesel fino a Euro 4 sono vietati in tutta la città."
+ },
+ "Diesels up to Euro 4 are banned on the Mittlerer Ring and everywhere inside it, even with a green sticker.": {
+  "fr": "Les diesels jusqu’à Euro 4 sont interdits sur le Mittlerer Ring et partout à l’intérieur, même avec une vignette verte.",
+  "de": "Diesel bis Euro 4 sind auf dem Mittleren Ring und überall innerhalb verboten, auch mit grüner Plakette.",
+  "nl": "Diesels tot en met Euro 4 zijn verboten op de Mittlerer Ring en overal daarbinnen, ook met een groene sticker.",
+  "es": "Los diésel hasta Euro 4 están prohibidos en el Mittlerer Ring y en todo su interior, incluso con pegatina verde.",
+  "it": "I diesel fino a Euro 4 sono vietati sul Mittlerer Ring e in tutta l’area interna, anche con il bollino verde."
+ },
+ "Electric vans can drive in.": {
+  "fr": "Les véhicules électriques peuvent entrer.",
+  "de": "Elektrofahrzeuge dürfen hinein.",
+  "nl": "Elektrische voertuigen mogen erin.",
+  "es": "Los vehículos eléctricos pueden entrar.",
+  "it": "I veicoli elettrici possono entrare."
+ },
+ "Electric vans need a German E-plate, a recognised E-sticker or the green sticker.": {
+  "fr": "Les véhicules électriques ont besoin d’une plaque allemande E, d’une vignette E reconnue ou de la vignette verte.",
+  "de": "Elektrofahrzeuge brauchen ein deutsches E-Kennzeichen, eine anerkannte E-Plakette oder die grüne Plakette.",
+  "nl": "Elektrische voertuigen hebben een Duits E-kenteken, een erkende E-sticker of de groene sticker nodig.",
+  "es": "Los vehículos eléctricos necesitan una matrícula E alemana, una pegatina E reconocida o la pegatina verde.",
+  "it": "I veicoli elettrici devono avere una targa E tedesca, un bollino E riconosciuto o il bollino verde."
+ },
+ "Euro 2 diesel cars are banned but motorhomes are not.": {
+  "fr": "Les voitures diesel Euro 2 sont interdites, mais pas les camping-cars.",
+  "de": "Diesel-Pkw mit Euro 2 sind verboten, Wohnmobile aber nicht.",
+  "nl": "Dieselpersonenauto’s met Euro 2 zijn verboten, maar campers niet.",
+  "es": "Los turismos diésel Euro 2 están prohibidos, pero las autocaravanas no.",
+  "it": "Le auto diesel Euro 2 sono vietate, ma i camper no."
+ },
+ "Euro 2 diesel cars are banned, day and night.": {
+  "fr": "Les voitures diesel Euro 2 sont interdites, jour et nuit.",
+  "de": "Diesel-Pkw mit Euro 2 sind verboten, Tag und Nacht.",
+  "nl": "Dieselpersonenauto’s met Euro 2 zijn verboten, dag en nacht.",
+  "es": "Los turismos diésel Euro 2 están prohibidos, día y noche.",
+  "it": "Le auto diesel Euro 2 sono vietate, giorno e notte."
+ },
+ "Euro 5 diesels are banned in the centre, Bad Cannstatt, Feuerbach and Zuffenhausen.": {
+  "fr": "Les diesels Euro 5 sont interdits dans le centre, à Bad Cannstatt, à Feuerbach et à Zuffenhausen.",
+  "de": "Euro-5-Diesel sind im Zentrum, in Bad Cannstatt, Feuerbach und Zuffenhausen verboten.",
+  "nl": "Euro 5-diesels zijn verboten in het centrum, Bad Cannstatt, Feuerbach en Zuffenhausen.",
+  "es": "Los diésel Euro 5 están prohibidos en el centro, Bad Cannstatt, Feuerbach y Zuffenhausen.",
+  "it": "I diesel Euro 5 sono vietati in centro, a Bad Cannstatt, Feuerbach e Zuffenhausen."
+ },
+ "Get a Crit’Air sticker and check with the city.": {
+  "fr": "Procurez-vous une vignette Crit’Air et vérifiez auprès de la ville.",
+  "de": "Besorg dir eine Crit’Air-Plakette und frag bei der Stadt nach.",
+  "nl": "Regel een Crit’Air-sticker en vraag de regels na bij de stad.",
+  "es": "Consigue una pegatina Crit’Air y consulta al ayuntamiento.",
+  "it": "Procurati un bollino Crit’Air e verifica con il Comune."
+ },
+ "Get one before you go.": {
+  "fr": "Procurez-vous l’une des trois avant de partir.",
+  "de": "Besorg dir eines davon vor der Fahrt.",
+  "nl": "Regel er een voor je vertrekt.",
+  "es": "Consigue una de las tres antes de ir.",
+  "it": "Procurati uno dei tre prima di partire."
+ },
+ "If it is N1 the charge is £9 a day.": {
+  "fr": "S’il est N1, le tarif est de 9 £ par jour.",
+  "de": "Bei N1 beträgt die Gebühr 9 £ pro Tag.",
+  "nl": "Is het N1, dan is het tarief £ 9 per dag.",
+  "es": "Si es N1, la tarifa es de 9 £ al día.",
+  "it": "Se è N1, la tariffa è di 9 £ al giorno."
+ },
+ "If it is category M1 you pay nothing.": {
+  "fr": "S’il est de catégorie M1, vous ne payez rien.",
+  "de": "Bei Klasse M1 zahlst du nichts.",
+  "nl": "Is het categorie M1, dan betaal je niets.",
+  "es": "Si es de categoría M1, no pagas nada.",
+  "it": "Se è di categoria M1, non paghi nulla."
+ },
+ "If your papers say category N (a goods vehicle), check the zero-emission zone first.": {
+  "fr": "Si vos papiers indiquent la catégorie N (transport de marchandises), vérifiez d’abord la zone zéro émission.",
+  "de": "Steht in deinen Papieren Klasse N (Güterfahrzeug), prüf zuerst die Null-Emissions-Zone.",
+  "nl": "Staat er categorie N (goederenvervoer) in je papieren, controleer dan eerst de zero-emissiezone.",
+  "es": "Si tus papeles dicen categoría N (transporte de mercancías), comprueba antes la zona de cero emisiones.",
+  "it": "Se i documenti indicano la categoria N (trasporto merci), verifica prima la zona a zero emissioni."
+ },
+ "It covers Lyon and nearby towns inside the ring road.": {
+  "fr": "La zone couvre Lyon et les communes voisines à l’intérieur du périphérique.",
+  "de": "Sie umfasst Lyon und Nachbarorte innerhalb der Ringstraße.",
+  "nl": "De zone omvat Lyon en omliggende gemeenten binnen de ringweg.",
+  "es": "Abarca Lyon y los municipios cercanos dentro de la circunvalación.",
+  "it": "Comprende Lione e i comuni vicini all’interno della tangenziale."
+ },
+ "It is free and lasts five years.": {
+  "fr": "C’est gratuit et valable cinq ans.",
+  "de": "Das ist kostenlos und gilt fünf Jahre.",
+  "nl": "Het is gratis en vijf jaar geldig.",
+  "es": "Es gratis y dura cinco años.",
+  "it": "È gratis e vale cinque anni."
+ },
+ "It is free, and the last chance is the day after you drive in.": {
+  "fr": "C’est gratuit, au plus tard le lendemain de votre entrée.",
+  "de": "Das ist kostenlos und geht spätestens am Tag nach der Einfahrt.",
+  "nl": "Het is gratis en kan tot uiterlijk de dag nadat je de stad in rijdt.",
+  "es": "Es gratis y puedes hacerlo como muy tarde el día después de entrar.",
+  "it": "È gratis e puoi farlo al più tardi il giorno dopo l’ingresso."
+ },
+ "It lasts five years.": {
+  "fr": "C’est valable cinq ans.",
+  "de": "Das gilt fünf Jahre.",
+  "nl": "Het is vijf jaar geldig.",
+  "es": "Dura cinco años.",
+  "it": "Vale cinque anni."
+ },
+ "Look at “Vehicle category” (box J) on your V5C.": {
+  "fr": "Regardez la catégorie du véhicule (case J) sur votre carte grise.",
+  "de": "Schau in deinen Fahrzeugpapieren bei „Fahrzeugklasse“ (Feld J) nach.",
+  "nl": "Kijk bij ‘voertuigcategorie’ (vak J) in je kentekenpapieren.",
+  "es": "Mira la categoría del vehículo (casilla J) en tu permiso de circulación.",
+  "it": "Guarda la categoria del veicolo (campo J) sulla carta di circolazione."
+ },
+ "Look it up before you go.": {
+  "fr": "Vérifiez le montant avant de partir.",
+  "de": "Schau vor der Fahrt nach, wie hoch sie ist.",
+  "nl": "Zoek het bedrag op voor je vertrekt.",
+  "es": "Consulta el importe antes de ir.",
+  "it": "Controlla l’importo prima di partire."
+ },
+ "Look up your van before you go.": {
+  "fr": "Vérifiez votre véhicule avant de partir.",
+  "de": "Prüf dein Fahrzeug vor der Fahrt.",
+  "nl": "Zoek je voertuig op voor je vertrekt.",
+  "es": "Comprueba tu vehículo antes de ir.",
+  "it": "Controlla il tuo veicolo prima di partire."
+ },
+ "Look yours up before you go.": {
+  "fr": "Vérifiez le vôtre avant de partir.",
+  "de": "Prüf deines vor der Fahrt.",
+  "nl": "Zoek die van jou op voor je vertrekt.",
+  "es": "Comprueba la tuya antes de ir.",
+  "it": "Controlla il tuo prima di partire."
+ },
+ "Lorries over 3.5 tonnes pay £50 a day.": {
+  "fr": "Les poids lourds de plus de 3,5 tonnes paient 50 £ par jour.",
+  "de": "Lkw über 3,5 Tonnen zahlen 50 £ pro Tag.",
+  "nl": "Vrachtwagens boven 3,5 ton betalen £ 50 per dag.",
+  "es": "Los camiones de más de 3,5 toneladas pagan 50 £ al día.",
+  "it": "I camion oltre 3,5 tonnellate pagano 50 £ al giorno."
+ },
+ "Milan lists exceptions for some special vehicles, but does not clearly say motorhomes count.": {
+  "fr": "Milan prévoit des exceptions pour certains véhicules spéciaux, mais ne dit pas clairement si les camping-cars en font partie.",
+  "de": "Mailand nennt Ausnahmen für manche Sonderfahrzeuge, sagt aber nicht klar, ob Wohnmobile dazugehören.",
+  "nl": "Milaan noemt uitzonderingen voor sommige speciale voertuigen, maar zegt niet duidelijk of campers daaronder vallen.",
+  "es": "Milán prevé excepciones para algunos vehículos especiales, pero no deja claro si las autocaravanas cuentan.",
+  "it": "Milano prevede eccezioni per alcuni veicoli speciali, ma non dice chiaramente se i camper ne fanno parte."
+ },
+ "Motor caravans in category M1 pay nothing.": {
+  "fr": "Les camping-cars de catégorie M1 ne paient rien.",
+  "de": "Wohnmobile der Klasse M1 zahlen nichts.",
+  "nl": "Campers van categorie M1 betalen niets.",
+  "es": "Las autocaravanas de categoría M1 no pagan nada.",
+  "it": "I camper di categoria M1 non pagano nulla."
+ },
+ "Motorhome owners can apply for an exemption before they go.": {
+  "fr": "Les propriétaires de camping-car peuvent demander une exemption avant de partir.",
+  "de": "Wohnmobilbesitzer können vor der Fahrt eine Ausnahme beantragen.",
+  "nl": "Campereigenaren kunnen voor vertrek een vrijstelling aanvragen.",
+  "es": "Los dueños de autocaravanas pueden solicitar una exención antes de ir.",
+  "it": "Chi ha un camper può chiedere un’esenzione prima di partire."
+ },
+ "Motorhomes can apply for an exemption before they go.": {
+  "fr": "Les camping-cars peuvent demander une dérogation avant de partir.",
+  "de": "Für Wohnmobile kann man vor der Fahrt eine Ausnahme beantragen.",
+  "nl": "Voor campers kun je voor vertrek een ontheffing aanvragen.",
+  "es": "Las autocaravanas pueden solicitar una exención antes de ir.",
+  "it": "Per i camper si può chiedere una deroga prima di partire."
+ },
+ "Motorhomes registered as special vehicles are exempt, but only once you have reported yours online.": {
+  "fr": "Les camping-cars immatriculés comme véhicules spéciaux sont exemptés, mais seulement une fois le vôtre déclaré en ligne.",
+  "de": "Wohnmobile, die als Sonderfahrzeug zugelassen sind, sind ausgenommen, aber erst, wenn du deines online gemeldet hast.",
+  "nl": "Campers die als speciaal voertuig geregistreerd staan, zijn vrijgesteld, maar pas als je die van jou online hebt aangemeld.",
+  "es": "Las autocaravanas registradas como vehículos especiales están exentas, pero solo cuando hayas declarado la tuya por internet.",
+  "it": "I camper registrati come veicoli speciali sono esenti, ma solo dopo che hai segnalato il tuo online."
+ },
+ "One sticker works in every German zone.": {
+  "fr": "Une seule vignette est valable dans toutes les zones allemandes.",
+  "de": "Eine Plakette gilt in allen deutschen Zonen.",
+  "nl": "Eén sticker geldt in alle Duitse zones.",
+  "es": "Una sola pegatina vale en todas las zonas alemanas.",
+  "it": "Un solo bollino vale in tutte le zone tedesche."
+ },
+ "Only diesels are limited here.": {
+  "fr": "Seuls les diesels sont limités ici.",
+  "de": "Hier sind nur Diesel eingeschränkt.",
+  "nl": "Hier gelden alleen beperkingen voor diesels.",
+  "es": "Aquí solo hay límites para los diésel.",
+  "it": "Qui i limiti riguardano solo i diesel."
+ },
+ "Order the sticker first to find out.": {
+  "fr": "Commandez d’abord la vignette pour le savoir.",
+  "de": "Bestell zuerst die Plakette, um es herauszufinden.",
+  "nl": "Bestel eerst de sticker om erachter te komen.",
+  "es": "Pide antes la pegatina para saberlo.",
+  "it": "Ordina prima il bollino per scoprirlo."
+ },
+ "Order your Crit’Air sticker before you go and put it on the windscreen.": {
+  "fr": "Commandez votre vignette Crit’Air avant de partir et collez-la sur le pare-brise.",
+  "de": "Bestell vor der Fahrt deine Crit’Air-Plakette und kleb sie an die Windschutzscheibe.",
+  "nl": "Bestel voor je vertrek je Crit’Air-sticker en plak die op de voorruit.",
+  "es": "Pide tu pegatina Crit’Air antes de ir y ponla en el parabrisas.",
+  "it": "Ordina il bollino Crit’Air prima di partire e mettilo sul parabrezza."
+ },
+ "Others may be charged.": {
+  "fr": "Les autres peuvent devoir payer.",
+  "de": "Für andere kann eine Gebühr anfallen.",
+  "nl": "Andere campers moeten mogelijk betalen.",
+  "es": "Es posible que las demás paguen.",
+  "it": "Gli altri potrebbero pagare."
+ },
+ "Over 3.5 tonnes you pay the Low Emission Zone charge, which is much higher than the usual one.": {
+  "fr": "Au-delà de 3,5 tonnes, vous payez le tarif de la Low Emission Zone, bien plus élevé que le tarif habituel.",
+  "de": "Über 3,5 Tonnen zahlst du die Gebühr der Low Emission Zone, die viel höher ist als die übliche.",
+  "nl": "Boven 3,5 ton betaal je het tarief van de Low Emission Zone, dat veel hoger is dan het gewone tarief.",
+  "es": "Con más de 3,5 toneladas pagas la tarifa de la Low Emission Zone, mucho más alta que la habitual.",
+  "it": "Oltre 3,5 tonnellate paghi la tariffa della Low Emission Zone, molto più alta di quella normale."
+ },
+ "Over 3.5 tonnes, the lorry rules may apply to you.": {
+  "fr": "Au-delà de 3,5 tonnes, les règles des poids lourds peuvent s’appliquer à vous.",
+  "de": "Über 3,5 Tonnen können die Lkw-Regeln für dich gelten.",
+  "nl": "Boven 3,5 ton kunnen de regels voor vrachtwagens voor je gelden.",
+  "es": "Con más de 3,5 toneladas se te pueden aplicar las normas de los camiones.",
+  "it": "Oltre 3,5 tonnellate potrebbero valere per te le regole dei camion."
+ },
+ "Petrol vans from before Euro 1 cannot get the green sticker.": {
+  "fr": "Les véhicules à essence antérieurs à Euro 1 ne peuvent pas obtenir la vignette verte.",
+  "de": "Benziner aus der Zeit vor Euro 1 bekommen keine grüne Plakette.",
+  "nl": "Benzinevoertuigen van vóór Euro 1 krijgen geen groene sticker.",
+  "es": "Los vehículos de gasolina anteriores a Euro 1 no pueden conseguir la pegatina verde.",
+  "it": "I veicoli a benzina precedenti a Euro 1 non possono avere il bollino verde."
+ },
+ "Polish rules also look at the year it was built, so check with the city if yours is close.": {
+  "fr": "Les règles polonaises tiennent aussi compte de l’année de fabrication : si le vôtre est proche de la limite, vérifiez auprès de la ville.",
+  "de": "In Polen zählt auch das Baujahr. Wenn deines knapp an der Grenze liegt, frag bei der Stadt nach.",
+  "nl": "In Polen telt ook het bouwjaar mee, dus vraag het na bij de stad als jouw voertuig op het randje zit.",
+  "es": "Las normas polacas también miran el año de fabricación, así que consulta al ayuntamiento si el tuyo está cerca del límite.",
+  "it": "Le regole polacche guardano anche l’anno di costruzione: se il tuo è vicino al limite, verifica con il Comune."
+ },
+ "Private cars are not charged, whatever their age.": {
+  "fr": "Les voitures particulières ne paient pas, quel que soit leur âge.",
+  "de": "Private Pkw zahlen nichts, egal wie alt sie sind.",
+  "nl": "Particuliere auto’s betalen niets, hoe oud ze ook zijn.",
+  "es": "Los turismos particulares no pagan, tengan los años que tengan.",
+  "it": "Le auto private non pagano, qualunque età abbiano."
+ },
+ "Private cars, vans and small motorhomes are not charged, whatever their age.": {
+  "fr": "Les voitures particulières, les fourgons et les petits camping-cars ne paient pas, quel que soit leur âge.",
+  "de": "Private Pkw, Transporter und kleine Wohnmobile zahlen nichts, egal wie alt sie sind.",
+  "nl": "Particuliere auto’s, bestelauto’s en kleine campers betalen niets, hoe oud ze ook zijn.",
+  "es": "Los turismos particulares, las furgonetas y las autocaravanas pequeñas no pagan, tengan los años que tengan.",
+  "it": "Le auto private, i furgoni e i camper piccoli non pagano, qualunque età abbiano."
+ },
+ "Put your details into the city’s own checker before you go.": {
+  "fr": "Entrez vos informations dans l’outil officiel de la ville avant de partir.",
+  "de": "Gib deine Daten vor der Fahrt in die offizielle Abfrage der Stadt ein.",
+  "nl": "Vul je gegevens voor vertrek in op de officiële controlepagina van de stad.",
+  "es": "Introduce tus datos en el comprobador oficial de la ciudad antes de ir.",
+  "it": "Inserisci i tuoi dati nella verifica ufficiale della città prima di partire."
+ },
+ "Register a motorhome with the council before you go and it drops to £9.": {
+  "fr": "Inscrivez votre camping-car auprès de la ville avant de partir et le tarif passe à 9 £.",
+  "de": "Melde ein Wohnmobil vor der Fahrt bei der Stadt an, dann sinkt sie auf 9 £.",
+  "nl": "Meld je camper voor vertrek aan bij de gemeente en het wordt £ 9.",
+  "es": "Registra tu autocaravana en el ayuntamiento antes de ir y baja a 9 £.",
+  "it": "Registra il camper presso il Comune prima di partire e scende a 9 £."
+ },
+ "Some motorhomes may be exempt, so ask the city first.": {
+  "fr": "Certains camping-cars peuvent être exemptés : renseignez-vous d’abord auprès de la ville.",
+  "de": "Manche Wohnmobile können ausgenommen sein, frag also zuerst bei der Stadt nach.",
+  "nl": "Sommige campers zijn misschien vrijgesteld, dus vraag het eerst na bij de stad.",
+  "es": "Algunas autocaravanas pueden estar exentas, así que pregunta antes al ayuntamiento.",
+  "it": "Alcuni camper potrebbero essere esenti: chiedi prima al Comune."
+ },
+ "Some motorhomes over 3.5 tonnes pay £50 a day.": {
+  "fr": "Certains camping-cars de plus de 3,5 tonnes paient 50 £ par jour.",
+  "de": "Manche Wohnmobile über 3,5 Tonnen zahlen 50 £ pro Tag.",
+  "nl": "Sommige campers boven 3,5 ton betalen £ 50 per dag.",
+  "es": "Algunas autocaravanas de más de 3,5 toneladas pagan 50 £ al día.",
+  "it": "Alcuni camper oltre 3,5 tonnellate pagano 50 £ al giorno."
+ },
+ "Some with fixed living equipment are not, but you must send the council proof first.": {
+  "fr": "Certains, avec un équipement de vie fixe, ne paient pas, mais vous devez d’abord envoyer les preuves à la ville.",
+  "de": "Manche mit fest eingebauter Wohnausstattung zahlen nichts, aber du musst der Stadt zuerst Nachweise schicken.",
+  "nl": "Sommige met een vaste wooninrichting niet, maar dan moet je de gemeente eerst bewijs sturen.",
+  "es": "Algunas con equipamiento de vivienda fijo no pagan, pero antes debes enviar pruebas al ayuntamiento.",
+  "it": "Alcuni, con arredi abitativi fissi, non pagano, ma prima devi inviare le prove al Comune."
+ },
+ "Special vehicles are exempt, but it is not clear that a motorhome counts.": {
+  "fr": "Les véhicules spéciaux sont exemptés, mais il n’est pas clair qu’un camping-car en fasse partie.",
+  "de": "Sonderfahrzeuge sind ausgenommen, aber es ist nicht klar, ob ein Wohnmobil dazuzählt.",
+  "nl": "Speciale voertuigen zijn vrijgesteld, maar het is niet duidelijk of een camper meetelt.",
+  "es": "Los vehículos especiales están exentos, pero no está claro que una autocaravana cuente.",
+  "it": "I veicoli speciali sono esenti, ma non è chiaro se un camper ne faccia parte."
+ },
+ "The Congestion Charge in the centre is separate, and you still pay it.": {
+  "fr": "La Congestion Charge du centre est distincte et reste à payer.",
+  "de": "Die Congestion Charge im Zentrum ist davon getrennt und kommt noch dazu.",
+  "nl": "De Congestion Charge in het centrum staat hier los van en moet je ook betalen.",
+  "es": "La Congestion Charge del centro es aparte y también tienes que pagarla.",
+  "it": "La Congestion Charge del centro è separata e va pagata comunque."
+ },
+ "The ban runs Monday to Friday, 7am to 7pm.": {
+  "fr": "L’interdiction s’applique du lundi au vendredi, de 7 h à 19 h.",
+  "de": "Das Verbot gilt Montag bis Freitag von 7 bis 19 Uhr.",
+  "nl": "Het verbod geldt van maandag tot en met vrijdag, van 7.00 tot 19.00 uur.",
+  "es": "La prohibición se aplica de lunes a viernes, de 7:00 a 19:00.",
+  "it": "Il divieto vale dal lunedì al venerdì, dalle 7 alle 19."
+ },
+ "The ban runs Monday to Friday, 8am to 8pm (every day over 3.5 tonnes).": {
+  "fr": "L’interdiction s’applique du lundi au vendredi, de 8 h à 20 h (tous les jours au-delà de 3,5 tonnes).",
+  "de": "Das Verbot gilt Montag bis Freitag von 8 bis 20 Uhr (über 3,5 Tonnen jeden Tag).",
+  "nl": "Het verbod geldt van maandag tot en met vrijdag, van 8.00 tot 20.00 uur (boven 3,5 ton elke dag).",
+  "es": "La prohibición se aplica de lunes a viernes, de 8:00 a 20:00 (todos los días con más de 3,5 toneladas).",
+  "it": "Il divieto vale dal lunedì al venerdì, dalle 8 alle 20 (tutti i giorni oltre 3,5 tonnellate)."
+ },
+ "The ban runs day and night.": {
+  "fr": "L’interdiction s’applique jour et nuit.",
+  "de": "Das Verbot gilt Tag und Nacht.",
+  "nl": "Het verbod geldt dag en nacht.",
+  "es": "La prohibición se aplica día y noche.",
+  "it": "Il divieto vale giorno e notte."
+ },
+ "The charge is £12.50 a day, and a van this old may pay the Low Emission Zone charge too.": {
+  "fr": "Le tarif est de 12,50 £ par jour, et un véhicule aussi ancien peut aussi devoir payer le tarif de la Low Emission Zone.",
+  "de": "Die Gebühr beträgt 12,50 £ pro Tag, und für ein so altes Fahrzeug kann auch die Gebühr der Low Emission Zone anfallen.",
+  "nl": "Het tarief is £ 12,50 per dag, en voor een voertuig van deze leeftijd betaal je misschien ook het tarief van de Low Emission Zone.",
+  "es": "La tarifa es de 12,50 £ al día, y un vehículo tan antiguo puede pagar también la tarifa de la Low Emission Zone.",
+  "it": "La tariffa è di 12,50 £ al giorno, e un veicolo così vecchio potrebbe pagare anche la tariffa della Low Emission Zone."
+ },
+ "The charge is £12.50 a day.": {
+  "fr": "Le tarif est de 12,50 £ par jour.",
+  "de": "Die Gebühr beträgt 12,50 £ pro Tag.",
+  "nl": "Het tarief is £ 12,50 per dag.",
+  "es": "La tarifa es de 12,50 £ al día.",
+  "it": "La tariffa è di 12,50 £ al giorno."
+ },
+ "The charge is £50 a day, or £10 if you apply to the council before you go.": {
+  "fr": "Le tarif est de 50 £ par jour, ou de 10 £ si vous en faites la demande à la ville avant de partir.",
+  "de": "Die Gebühr beträgt 50 £ pro Tag, oder 10 £, wenn du das vor der Fahrt bei der Stadt beantragst.",
+  "nl": "Het tarief is £ 50 per dag, of £ 10 als je dat voor vertrek aanvraagt bij de gemeente.",
+  "es": "La tarifa es de 50 £ al día, o de 10 £ si lo solicitas al ayuntamiento antes de ir.",
+  "it": "La tariffa è di 50 £ al giorno, o di 10 £ se fai richiesta al Comune prima di partire."
+ },
+ "The charge is £50 a day.": {
+  "fr": "Le tarif est de 50 £ par jour.",
+  "de": "Die Gebühr beträgt 50 £ pro Tag.",
+  "nl": "Het tarief is £ 50 per dag.",
+  "es": "La tarifa es de 50 £ al día.",
+  "it": "La tariffa è di 50 £ al giorno."
+ },
+ "The fine is DKK 1,500.": {
+  "fr": "L’amende est de 1 500 couronnes danoises.",
+  "de": "Das Bußgeld beträgt 1.500 dänische Kronen.",
+  "nl": "De boete is 1.500 Deense kroon.",
+  "es": "La multa es de 1.500 coronas danesas.",
+  "it": "La multa è di 1.500 corone danesi."
+ },
+ "The fine is €100 if you do not.": {
+  "fr": "Sinon, l’amende est de 100 €.",
+  "de": "Sonst beträgt das Bußgeld 100 €.",
+  "nl": "Doe je dat niet, dan is de boete € 100.",
+  "es": "Si no lo haces, la multa es de 100 €.",
+  "it": "Se non lo fai, la multa è di 100 €."
+ },
+ "The fine is €200.": {
+  "fr": "L’amende est de 200 €.",
+  "de": "Das Bußgeld beträgt 200 €.",
+  "nl": "De boete is € 200.",
+  "es": "La multa es de 200 €.",
+  "it": "La multa è di 200 €."
+ },
+ "The first fine is £60 and it doubles each time you are caught.": {
+  "fr": "La première amende est de 60 £ et elle double à chaque nouvelle infraction.",
+  "de": "Das erste Bußgeld beträgt 60 £ und verdoppelt sich bei jedem weiteren Verstoß.",
+  "nl": "De eerste boete is £ 60 en die verdubbelt elke keer dat je wordt betrapt.",
+  "es": "La primera multa es de 60 £ y se duplica cada vez que te pillan.",
+  "it": "La prima multa è di 60 £ e raddoppia ogni volta che ti fermano."
+ },
+ "The historic centre is separate: you need a permit whatever you drive.": {
+  "fr": "Le centre historique est à part : il faut une autorisation, quel que soit votre véhicule.",
+  "de": "Das historische Zentrum ist eine eigene Zone: Du brauchst eine Genehmigung, egal was du fährst.",
+  "nl": "Het historische centrum is een aparte zone: je hebt een vergunning nodig, waar je ook in rijdt.",
+  "es": "El centro histórico es aparte: necesitas un permiso, conduzcas lo que conduzcas.",
+  "it": "Il centro storico è a parte: serve un permesso, qualunque veicolo guidi."
+ },
+ "The old town is separate: you need a permit whatever you drive.": {
+  "fr": "La vieille ville est à part : il faut une autorisation, quel que soit votre véhicule.",
+  "de": "Die Altstadt ist eine eigene Zone: Du brauchst eine Genehmigung, egal was du fährst.",
+  "nl": "De oude stad is een aparte zone: je hebt een vergunning nodig, waar je ook in rijdt.",
+  "es": "El casco antiguo es aparte: necesitas un permiso, conduzcas lo que conduzcas.",
+  "it": "La città vecchia è a parte: serve un permesso, qualunque veicolo guidi."
+ },
+ "The rest of the city is open with a green sticker.": {
+  "fr": "Le reste de la ville est ouvert avec une vignette verte.",
+  "de": "Der Rest der Stadt ist mit grüner Plakette frei.",
+  "nl": "De rest van de stad is open met een groene sticker.",
+  "es": "El resto de la ciudad está abierto con la pegatina verde.",
+  "it": "Il resto della città è aperto con il bollino verde."
+ },
+ "There is a charge.": {
+  "fr": "L’entrée est payante.",
+  "de": "Es fällt eine Gebühr an.",
+  "nl": "Je moet betalen.",
+  "es": "Hay que pagar.",
+  "it": "L’ingresso è a pagamento."
+ },
+ "There is no low emission zone for cars and motorhomes here.": {
+  "fr": "Il n’y a pas de zone à faibles émissions pour les voitures et les camping-cars ici.",
+  "de": "Hier gibt es keine Umweltzone für Pkw und Wohnmobile.",
+  "nl": "Hier is geen milieuzone voor personenauto’s en campers.",
+  "es": "Aquí no hay zona de bajas emisiones para turismos y autocaravanas.",
+  "it": "Qui non c’è una zona a basse emissioni per auto e camper."
+ },
+ "These cities have their own zones and we have not confirmed the rules.": {
+  "fr": "Ces villes ont leurs propres zones et nous n’avons pas confirmé les règles.",
+  "de": "Diese Städte haben eigene Zonen, und wir haben die Regeln nicht bestätigt.",
+  "nl": "Deze steden hebben hun eigen zones en we hebben de regels niet bevestigd.",
+  "es": "Estas ciudades tienen sus propias zonas y no hemos confirmado las normas.",
+  "it": "Queste città hanno le proprie zone e non abbiamo confermato le regole."
+ },
+ "This applies to cars, vans and motorhomes.": {
+  "fr": "Cela concerne les voitures, les fourgons et les camping-cars.",
+  "de": "Das gilt für Pkw, Transporter und Wohnmobile.",
+  "nl": "Dit geldt voor personenauto’s, bestelauto’s en campers.",
+  "es": "Esto se aplica a turismos, furgonetas y autocaravanas.",
+  "it": "Vale per auto, furgoni e camper."
+ },
+ "Two areas are stricter: stay out of the Centro district and Plaza Elíptica unless the city has given you permission.": {
+  "fr": "Deux secteurs sont plus stricts : n’entrez pas dans le district Centro ni à Plaza Elíptica, sauf si la ville vous y a autorisé.",
+  "de": "Zwei Gebiete sind strenger: Fahr nicht in den Bezirk Centro und zur Plaza Elíptica, außer die Stadt hat es dir erlaubt.",
+  "nl": "Twee gebieden zijn strenger: rijd het district Centro en Plaza Elíptica niet in, tenzij de stad je toestemming heeft gegeven.",
+  "es": "Hay dos áreas más estrictas: no entres en el distrito Centro ni en Plaza Elíptica salvo que el ayuntamiento te haya dado permiso.",
+  "it": "Due aree sono più severe: non entrare nel distretto Centro né a Plaza Elíptica, a meno che il Comune non ti abbia dato il permesso."
+ },
+ "Use the city’s own checker before you go.": {
+  "fr": "Utilisez l’outil officiel de la ville avant de partir.",
+  "de": "Nutz vor der Fahrt die offizielle Abfrage der Stadt.",
+  "nl": "Gebruik voor vertrek de officiële controlepagina van de stad.",
+  "es": "Usa el comprobador oficial de la ciudad antes de ir.",
+  "it": "Usa la verifica ufficiale della città prima di partire."
+ },
+ "Vans also have their own zero-emission zone in the centre.": {
+  "fr": "Les fourgons ont aussi leur propre zone zéro émission dans le centre.",
+  "de": "Für Transporter gibt es im Zentrum außerdem eine eigene Null-Emissions-Zone.",
+  "nl": "Voor bestelauto’s geldt in het centrum ook een eigen zero-emissiezone.",
+  "es": "Las furgonetas también tienen su propia zona de cero emisiones en el centro.",
+  "it": "Anche i furgoni hanno una propria zona a zero emissioni in centro."
+ },
+ "Vans have been let in outside the centre for now, but the city does not say which rule a motorhome follows.": {
+  "fr": "Les fourgons sont tolérés hors du centre pour le moment, mais la ville ne dit pas quelle règle s’applique aux camping-cars.",
+  "de": "Transporter dürfen vorerst außerhalb des Zentrums fahren, aber die Stadt sagt nicht, welche Regel für Wohnmobile gilt.",
+  "nl": "Bestelauto’s mogen voorlopig buiten het centrum rijden, maar de stad zegt niet welke regel voor campers geldt.",
+  "es": "Por ahora se permite el paso a las furgonetas fuera del centro, pero el ayuntamiento no dice qué norma siguen las autocaravanas.",
+  "it": "Per ora i furgoni possono circolare fuori dal centro, ma il Comune non dice quale regola valga per i camper."
+ },
+ "Vans over 3.5 tonnes can have a different standard.": {
+  "fr": "Les véhicules de plus de 3,5 tonnes peuvent relever d’une autre norme.",
+  "de": "Für Fahrzeuge über 3,5 Tonnen kann eine andere Norm gelten.",
+  "nl": "Voor voertuigen boven 3,5 ton kan een andere norm gelden.",
+  "es": "Los vehículos de más de 3,5 toneladas pueden tener otra norma.",
+  "it": "Per i veicoli oltre 3,5 tonnellate può valere uno standard diverso."
+ },
+ "Vans registered in Norway must register online before they drive in.": {
+  "fr": "Les véhicules immatriculés en Norvège doivent être enregistrés en ligne avant d’entrer.",
+  "de": "In Norwegen zugelassene Fahrzeuge müssen vor der Einfahrt online registriert werden.",
+  "nl": "Voertuigen met een Noors kenteken moeten online worden geregistreerd voor ze de zone in rijden.",
+  "es": "Los vehículos matriculados en Noruega deben registrarse por internet antes de entrar.",
+  "it": "I veicoli immatricolati in Norvegia devono essere registrati online prima di entrare."
+ },
+ "Vehicles over 3.5 tonnes pay £100 a day.": {
+  "fr": "Les véhicules de plus de 3,5 tonnes paient 100 £ par jour.",
+  "de": "Fahrzeuge über 3,5 Tonnen zahlen 100 £ pro Tag.",
+  "nl": "Voertuigen boven 3,5 ton betalen £ 100 per dag.",
+  "es": "Los vehículos de más de 3,5 toneladas pagan 100 £ al día.",
+  "it": "I veicoli oltre 3,5 tonnellate pagano 100 £ al giorno."
+ },
+ "Wait for a yes before you drive in: it can take over two months.": {
+  "fr": "Attendez une réponse positive avant d’entrer : cela peut prendre plus de deux mois.",
+  "de": "Warte auf eine Zusage, bevor du hineinfährst: Das kann über zwei Monate dauern.",
+  "nl": "Wacht op een ja voor je de stad in rijdt: dat kan meer dan twee maanden duren.",
+  "es": "Espera a tener un sí antes de entrar: puede tardar más de dos meses.",
+  "it": "Aspetta un sì prima di entrare: possono volerci più di due mesi."
+ },
+ "We cannot tell yet.": {
+  "fr": "Nous ne pouvons pas encore vous le dire.",
+  "de": "Das können wir noch nicht sagen.",
+  "nl": "We kunnen het nog niet zeggen.",
+  "es": "Todavía no podemos decírtelo.",
+  "it": "Non possiamo ancora dirlo."
+ },
+ "You can buy a day pass, up to 12 days a year.": {
+  "fr": "Vous pouvez acheter un pass journalier, jusqu’à 12 jours par an.",
+  "de": "Du kannst einen Tagespass kaufen, für höchstens 12 Tage im Jahr.",
+  "nl": "Je kunt een dagpas kopen, voor maximaal 12 dagen per jaar.",
+  "es": "Puedes comprar un pase diario, hasta 12 días al año.",
+  "it": "Puoi comprare un pass giornaliero, fino a 12 giorni all’anno."
+ },
+ "You can buy a day pass, up to 24 days a year.": {
+  "fr": "Vous pouvez acheter un pass journalier, jusqu’à 24 jours par an.",
+  "de": "Du kannst einen Tagespass kaufen, für höchstens 24 Tage im Jahr.",
+  "nl": "Je kunt een dagpas kopen, voor maximaal 24 dagen per jaar.",
+  "es": "Puedes comprar un pase diario, hasta 24 días al año.",
+  "it": "Puoi comprare un pass giornaliero, fino a 24 giorni all’anno."
+ },
+ "You can pay to go in until the end of 2028.": {
+  "fr": "Vous pouvez payer pour entrer jusqu’à la fin de 2028.",
+  "de": "Bis Ende 2028 kannst du für die Einfahrt bezahlen.",
+  "nl": "Tot eind 2028 kun je betalen om erin te rijden.",
+  "es": "Puedes pagar para entrar hasta finales de 2028.",
+  "it": "Puoi pagare per entrare fino alla fine del 2028."
+ },
+ "You do not need a sticker.": {
+  "fr": "Vous n’avez pas besoin de vignette.",
+  "de": "Du brauchst keine Plakette.",
+  "nl": "Je hebt geen sticker nodig.",
+  "es": "No necesitas pegatina.",
+  "it": "Non serve alcun bollino."
+ },
+ "You must register first.": {
+  "fr": "Vous devez d’abord vous enregistrer.",
+  "de": "Du musst es zuerst registrieren.",
+  "nl": "Je moet het eerst registreren.",
+  "es": "Antes debes registrarte.",
+  "it": "Prima devi registrarlo."
+ },
+ "You must register it too.": {
+  "fr": "Vous devez aussi l’enregistrer.",
+  "de": "Du musst es außerdem registrieren.",
+  "nl": "Je moet het ook registreren.",
+  "es": "También debes registrarlo.",
+  "it": "Devi anche registrarlo."
+ },
+ "You must report it online first.": {
+  "fr": "Vous devez d’abord le déclarer en ligne.",
+  "de": "Du musst es zuerst online melden.",
+  "nl": "Je moet het eerst online aanmelden.",
+  "es": "Antes debes declararlo por internet.",
+  "it": "Prima devi segnalarlo online."
+ },
+ "Your diesel is below the standard for the low emission zone, and vans also have their own zero-emission zone in the centre.": {
+  "fr": "Votre diesel est en dessous de la norme de la zone à faibles émissions, et les fourgons ont aussi leur propre zone zéro émission dans le centre.",
+  "de": "Dein Diesel erfüllt die Norm der Umweltzone nicht, und für Transporter gibt es im Zentrum außerdem eine eigene Null-Emissions-Zone.",
+  "nl": "Je diesel voldoet niet aan de norm van de milieuzone, en voor bestelauto’s geldt in het centrum ook een eigen zero-emissiezone.",
+  "es": "Tu diésel no cumple la norma de la zona de bajas emisiones, y las furgonetas también tienen su propia zona de cero emisiones en el centro.",
+  "it": "Il tuo diesel non rispetta lo standard della zona a basse emissioni, e anche i furgoni hanno una propria zona a zero emissioni in centro."
+ },
+ "Your diesel is below the standard that starts on 1 January 2027.": {
+  "fr": "Votre diesel est en dessous de la norme qui entre en vigueur le 1er janvier 2027.",
+  "de": "Dein Diesel erfüllt die Norm nicht, die ab dem 1. Januar 2027 gilt.",
+  "nl": "Je diesel voldoet niet aan de norm die op 1 januari 2027 ingaat.",
+  "es": "Tu diésel no cumple la norma que empieza el 1 de enero de 2027.",
+  "it": "Il tuo diesel non rispetta lo standard in vigore dal 1° gennaio 2027."
+ },
+ "Your diesel is too old for the green sticker, so it cannot drive in.": {
+  "fr": "Votre diesel est trop ancien pour la vignette verte et ne peut donc pas entrer.",
+  "de": "Dein Diesel ist zu alt für die grüne Plakette und darf deshalb nicht hinein.",
+  "nl": "Je diesel is te oud voor de groene sticker en mag er dus niet in.",
+  "es": "Tu diésel es demasiado antiguo para la pegatina verde, así que no puede entrar.",
+  "it": "Il tuo diesel è troppo vecchio per il bollino verde, quindi non può entrare."
+ },
+ "Your diesel is too old for the low emission zone.": {
+  "fr": "Votre diesel est trop ancien pour la zone à faibles émissions.",
+  "de": "Dein Diesel ist zu alt für die Umweltzone.",
+  "nl": "Je diesel is te oud voor de milieuzone.",
+  "es": "Tu diésel es demasiado antiguo para la zona de bajas emisiones.",
+  "it": "Il tuo diesel è troppo vecchio per la zona a basse emissioni."
+ },
+ "Your diesel meets the standard.": {
+  "fr": "Votre diesel respecte la norme.",
+  "de": "Dein Diesel erfüllt die Norm.",
+  "nl": "Je diesel voldoet aan de norm.",
+  "es": "Tu diésel cumple la norma.",
+  "it": "Il tuo diesel rispetta lo standard."
+ },
+ "Your van can drive in, but diesels of this age must register online first, by the day you drive in.": {
+  "fr": "Votre véhicule peut entrer, mais les diesels de cet âge doivent d’abord être enregistrés en ligne, au plus tard le jour de l’entrée.",
+  "de": "Dein Fahrzeug darf hinein, aber so alte Diesel müssen zuerst online registriert werden, spätestens am Tag der Einfahrt.",
+  "nl": "Je voertuig mag erin, maar diesels van deze leeftijd moeten eerst online worden geregistreerd, uiterlijk op de dag dat je erin rijdt.",
+  "es": "Tu vehículo puede entrar, pero los diésel de esta edad deben registrarse antes por internet, como muy tarde el día en que entras.",
+  "it": "Il tuo veicolo può entrare, ma i diesel di questa età devono prima essere registrati online, al più tardi il giorno dell’ingresso."
+ },
+ "Your van can drive in, but you need a sticker or a registration first.": {
+  "fr": "Votre véhicule peut entrer, mais il vous faut d’abord une vignette ou un enregistrement.",
+  "de": "Dein Fahrzeug darf hinein, aber du brauchst zuerst eine Plakette oder eine Registrierung.",
+  "nl": "Je voertuig mag erin, maar je hebt eerst een sticker of registratie nodig.",
+  "es": "Tu vehículo puede entrar, pero antes necesitas una pegatina o un registro.",
+  "it": "Il tuo veicolo può entrare, ma prima serve un bollino o una registrazione."
+ },
+ "Your van can use Area B, which covers most of the city.": {
+  "fr": "Votre véhicule peut circuler dans la zone B (Area B), qui couvre la plus grande partie de la ville.",
+  "de": "Dein Fahrzeug darf in die Area B, die den größten Teil der Stadt umfasst.",
+  "nl": "Je voertuig mag in Area B, die het grootste deel van de stad omvat.",
+  "es": "Tu vehículo puede circular por el Area B, que abarca la mayor parte de la ciudad.",
+  "it": "Il tuo veicolo può circolare nell’Area B, che copre gran parte della città."
+ },
+ "Your van can use the green zone (Fascia Verde).": {
+  "fr": "Votre véhicule peut circuler dans la zone verte (Fascia Verde).",
+  "de": "Dein Fahrzeug darf in die grüne Zone (Fascia Verde).",
+  "nl": "Je voertuig mag in de groene zone (Fascia Verde).",
+  "es": "Tu vehículo puede circular por la zona verde (Fascia Verde).",
+  "it": "Il tuo veicolo può circolare nella zona verde (Fascia Verde)."
+ },
+ "Your van can use the green zone (Scudo Verde).": {
+  "fr": "Votre véhicule peut circuler dans la zone verte (Scudo Verde).",
+  "de": "Dein Fahrzeug darf in die grüne Zone (Scudo Verde).",
+  "nl": "Je voertuig mag in de groene zone (Scudo Verde).",
+  "es": "Tu vehículo puede circular por la zona verde (Scudo Verde).",
+  "it": "Il tuo veicolo può circolare nella zona verde (Scudo Verde)."
+ },
+ "Your van is below the standard, and you cannot pay to go in.": {
+  "fr": "Votre véhicule est en dessous de la norme, et vous ne pouvez pas payer pour entrer.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, und du kannst dich nicht freikaufen.",
+  "nl": "Je voertuig voldoet niet aan de norm, en je kunt niet betalen om erin te rijden.",
+  "es": "Tu vehículo no cumple la norma y no puedes pagar para entrar.",
+  "it": "Il tuo veicolo non rispetta lo standard e non puoi pagare per entrare."
+ },
+ "Your van is below the standard, but motorhomes can apply for an exemption.": {
+  "fr": "Votre véhicule est en dessous de la norme, mais les camping-cars peuvent demander une exemption.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, aber für Wohnmobile kann man eine Ausnahme beantragen.",
+  "nl": "Je voertuig voldoet niet aan de norm, maar voor campers kun je een vrijstelling aanvragen.",
+  "es": "Tu vehículo no cumple la norma, pero las autocaravanas pueden solicitar una exención.",
+  "it": "Il tuo veicolo non rispetta lo standard, ma per i camper si può chiedere un’esenzione."
+ },
+ "Your van is below the standard, but motorhomes registered in Belgium can be exempt.": {
+  "fr": "Votre véhicule est en dessous de la norme, mais les camping-cars immatriculés en Belgique peuvent être exemptés.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, aber in Belgien zugelassene Wohnmobile können ausgenommen sein.",
+  "nl": "Je voertuig voldoet niet aan de norm, maar campers met een Belgisch kenteken kunnen vrijgesteld zijn.",
+  "es": "Tu vehículo no cumple la norma, pero las autocaravanas matriculadas en Bélgica pueden estar exentas.",
+  "it": "Il tuo veicolo non rispetta lo standard, ma i camper immatricolati in Belgio possono essere esenti."
+ },
+ "Your van is below the standard, so expect a daily charge.": {
+  "fr": "Votre véhicule est en dessous de la norme : attendez-vous à un tarif journalier.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, rechne also mit einer Tagesgebühr.",
+  "nl": "Je voertuig voldoet niet aan de norm, dus reken op een dagtarief.",
+  "es": "Tu vehículo no cumple la norma, así que cuenta con pagar una tarifa diaria.",
+  "it": "Il tuo veicolo non rispetta lo standard, quindi aspettati una tariffa giornaliera."
+ },
+ "Your van is below the standard, so on weekdays from 7am to 8pm it needs a day permit.": {
+  "fr": "Votre véhicule est en dessous de la norme : en semaine, de 7 h à 20 h, il lui faut une autorisation journalière.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht und braucht deshalb werktags von 7 bis 20 Uhr eine Tagesgenehmigung.",
+  "nl": "Je voertuig voldoet niet aan de norm, dus op werkdagen van 7.00 tot 20.00 uur heb je een dagvergunning nodig.",
+  "es": "Tu vehículo no cumple la norma, así que los días laborables de 7:00 a 20:00 necesita un permiso diario.",
+  "it": "Il tuo veicolo non rispetta lo standard, quindi nei giorni feriali dalle 7 alle 20 serve un permesso giornaliero."
+ },
+ "Your van is below the standard, so the charge is £100 a day.": {
+  "fr": "Votre véhicule est en dessous de la norme : le tarif est de 100 £ par jour.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, deshalb beträgt die Gebühr 100 £ pro Tag.",
+  "nl": "Je voertuig voldoet niet aan de norm, dus het tarief is £ 100 per dag.",
+  "es": "Tu vehículo no cumple la norma, así que la tarifa es de 100 £ al día.",
+  "it": "Il tuo veicolo non rispetta lo standard, quindi la tariffa è di 100 £ al giorno."
+ },
+ "Your van is below the standard, so the charge is £9 a day.": {
+  "fr": "Votre véhicule est en dessous de la norme : le tarif est de 9 £ par jour.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, deshalb beträgt die Gebühr 9 £ pro Tag.",
+  "nl": "Je voertuig voldoet niet aan de norm, dus het tarief is £ 9 per dag.",
+  "es": "Tu vehículo no cumple la norma, así que la tarifa es de 9 £ al día.",
+  "it": "Il tuo veicolo non rispetta lo standard, quindi la tariffa è di 9 £ al giorno."
+ },
+ "Your van is below the standard, so you pay a daily charge.": {
+  "fr": "Votre véhicule est en dessous de la norme : vous payez un tarif journalier.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, deshalb zahlst du eine Tagesgebühr.",
+  "nl": "Je voertuig voldoet niet aan de norm, dus je betaalt een dagtarief.",
+  "es": "Tu vehículo no cumple la norma, así que pagas una tarifa diaria.",
+  "it": "Il tuo veicolo non rispetta lo standard, quindi paghi una tariffa giornaliera."
+ },
+ "Your van is below the standard, whichever way you answer.": {
+  "fr": "Votre véhicule est en dessous de la norme, quelle que soit votre réponse.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht, egal welche Antwort stimmt.",
+  "nl": "Je voertuig voldoet niet aan de norm, welk antwoord ook klopt.",
+  "es": "Tu vehículo no cumple la norma, sea cual sea tu respuesta.",
+  "it": "Il tuo veicolo non rispetta lo standard, qualunque sia la risposta."
+ },
+ "Your van is below the standard.": {
+  "fr": "Votre véhicule est en dessous de la norme.",
+  "de": "Dein Fahrzeug erfüllt die Norm nicht.",
+  "nl": "Je voertuig voldoet niet aan de norm.",
+  "es": "Tu vehículo no cumple la norma.",
+  "it": "Il tuo veicolo non rispetta lo standard."
+ },
+ "Your van is too old for Area B, which covers most of the city, on weekdays from 7:30am to 7:30pm.": {
+  "fr": "Votre véhicule est trop ancien pour la zone B (Area B), qui couvre la plus grande partie de la ville, en semaine de 7 h 30 à 19 h 30.",
+  "de": "Dein Fahrzeug ist zu alt für die Area B, die den größten Teil der Stadt umfasst, werktags von 7:30 bis 19:30 Uhr.",
+  "nl": "Je voertuig is te oud voor Area B, die het grootste deel van de stad omvat, op werkdagen van 7.30 tot 19.30 uur.",
+  "es": "Tu vehículo es demasiado antiguo para el Area B, que abarca la mayor parte de la ciudad, los días laborables de 7:30 a 19:30.",
+  "it": "Il tuo veicolo è troppo vecchio per l’Area B, che copre gran parte della città, nei giorni feriali dalle 7:30 alle 19:30."
+ },
+ "Your van is too old for the green zone (Fascia Verde), Monday to Saturday, day and night.": {
+  "fr": "Votre véhicule est trop ancien pour la zone verte (Fascia Verde), du lundi au samedi, jour et nuit.",
+  "de": "Dein Fahrzeug ist zu alt für die grüne Zone (Fascia Verde), Montag bis Samstag, Tag und Nacht.",
+  "nl": "Je voertuig is te oud voor de groene zone (Fascia Verde), van maandag tot en met zaterdag, dag en nacht.",
+  "es": "Tu vehículo es demasiado antiguo para la zona verde (Fascia Verde), de lunes a sábado, día y noche.",
+  "it": "Il tuo veicolo è troppo vecchio per la zona verde (Fascia Verde), dal lunedì al sabato, giorno e notte."
+ },
+ "Your van is too old for the green zone (Scudo Verde), day and night.": {
+  "fr": "Votre véhicule est trop ancien pour la zone verte (Scudo Verde), jour et nuit.",
+  "de": "Dein Fahrzeug ist zu alt für die grüne Zone (Scudo Verde), Tag und Nacht.",
+  "nl": "Je voertuig is te oud voor de groene zone (Scudo Verde), dag en nacht.",
+  "es": "Tu vehículo es demasiado antiguo para la zona verde (Scudo Verde), día y noche.",
+  "it": "Il tuo veicolo è troppo vecchio per la zona verde (Scudo Verde), giorno e notte."
+ },
+ "Your van meets the citywide standard.": {
+  "fr": "Votre véhicule respecte la norme valable dans toute la ville.",
+  "de": "Dein Fahrzeug erfüllt die Norm, die in der ganzen Stadt gilt.",
+  "nl": "Je voertuig voldoet aan de norm die in de hele stad geldt.",
+  "es": "Tu vehículo cumple la norma que se aplica en toda la ciudad.",
+  "it": "Il tuo veicolo rispetta lo standard valido in tutta la città."
+ },
+ "Your van meets the emissions standard, so there is no clean air charge.": {
+  "fr": "Votre véhicule respecte la norme d’émissions : vous n’avez rien à payer pour la zone d’air pur.",
+  "de": "Dein Fahrzeug erfüllt die Abgasnorm, deshalb fällt keine Umweltgebühr an.",
+  "nl": "Je voertuig voldoet aan de emissienorm, dus je betaalt geen milieuheffing.",
+  "es": "Tu vehículo cumple la norma de emisiones, así que no pagas la tarifa de aire limpio.",
+  "it": "Il tuo veicolo rispetta lo standard sulle emissioni, quindi non paghi la tariffa per l’aria pulita."
+ },
+ "Your van meets the emissions standard.": {
+  "fr": "Votre véhicule respecte la norme d’émissions.",
+  "de": "Dein Fahrzeug erfüllt die Abgasnorm.",
+  "nl": "Je voertuig voldoet aan de emissienorm.",
+  "es": "Tu vehículo cumple la norma de emisiones.",
+  "it": "Il tuo veicolo rispetta lo standard sulle emissioni."
+ },
+ "Your van meets the rule.": {
+  "fr": "Votre véhicule respecte la règle.",
+  "de": "Dein Fahrzeug erfüllt die Regel.",
+  "nl": "Je voertuig voldoet aan de regel.",
+  "es": "Tu vehículo cumple la norma local.",
+  "it": "Il tuo veicolo rispetta la regola."
+ },
+ "Your van meets the standard, and Belgian and Dutch plates do not need to register.": {
+  "fr": "Votre véhicule respecte la norme, et les plaques belges et néerlandaises n’ont pas besoin d’enregistrement.",
+  "de": "Dein Fahrzeug erfüllt die Norm, und belgische und niederländische Kennzeichen müssen nicht registriert werden.",
+  "nl": "Je voertuig voldoet aan de norm, en voertuigen met een Belgisch of Nederlands kenteken hoeven niet geregistreerd te worden.",
+  "es": "Tu vehículo cumple la norma, y las matrículas belgas y neerlandesas no necesitan registrarse.",
+  "it": "Il tuo veicolo rispetta lo standard, e le targhe belghe e olandesi non devono essere registrate."
+ },
+ "Your van meets the standard, but every foreign vehicle must be reported online before it first drives in.": {
+  "fr": "Votre véhicule respecte la norme, mais tout véhicule étranger doit être déclaré en ligne avant sa première entrée.",
+  "de": "Dein Fahrzeug erfüllt die Norm, aber jedes ausländische Fahrzeug muss vor der ersten Einfahrt online gemeldet werden.",
+  "nl": "Je voertuig voldoet aan de norm, maar elk buitenlands voertuig moet online worden aangemeld voor het er voor het eerst in rijdt.",
+  "es": "Tu vehículo cumple la norma, pero todo vehículo extranjero debe declararse por internet antes de entrar por primera vez.",
+  "it": "Il tuo veicolo rispetta lo standard, ma ogni veicolo straniero va segnalato online prima del primo ingresso."
+ },
+ "Your van meets the standard, but you must register it before you drive in.": {
+  "fr": "Votre véhicule respecte la norme, mais vous devez l’enregistrer avant d’entrer.",
+  "de": "Dein Fahrzeug erfüllt die Norm, aber du musst es vor der Einfahrt registrieren.",
+  "nl": "Je voertuig voldoet aan de norm, maar je moet het registreren voor je erin rijdt.",
+  "es": "Tu vehículo cumple la norma, pero debes registrarlo antes de entrar.",
+  "it": "Il tuo veicolo rispetta lo standard, ma devi registrarlo prima di entrare."
+ },
+ "Your van meets the standard, but you must register it.": {
+  "fr": "Votre véhicule respecte la norme, mais vous devez l’enregistrer.",
+  "de": "Dein Fahrzeug erfüllt die Norm, aber du musst es registrieren.",
+  "nl": "Je voertuig voldoet aan de norm, maar je moet het registreren.",
+  "es": "Tu vehículo cumple la norma, pero debes registrarlo.",
+  "it": "Il tuo veicolo rispetta lo standard, ma devi registrarlo."
+ },
+ "Your van meets the standard.": {
+  "fr": "Votre véhicule respecte la norme.",
+  "de": "Dein Fahrzeug erfüllt die Norm.",
+  "nl": "Je voertuig voldoet aan de norm.",
+  "es": "Tu vehículo cumple la norma.",
+  "it": "Il tuo veicolo rispetta lo standard."
+ },
+ "Your van should meet the standard, but you may need to register a foreign plate.": {
+  "fr": "Votre véhicule devrait respecter la norme, mais vous devrez peut-être enregistrer une plaque étrangère.",
+  "de": "Dein Fahrzeug sollte die Norm erfüllen, aber vielleicht musst du ein ausländisches Kennzeichen registrieren.",
+  "nl": "Je voertuig zou aan de norm moeten voldoen, maar misschien moet je een buitenlands kenteken registreren.",
+  "es": "Tu vehículo debería cumplir la norma, pero quizá tengas que registrar una matrícula extranjera.",
+  "it": "Il tuo veicolo dovrebbe rispettare lo standard, ma potresti dover registrare una targa straniera."
+ },
+ "Petrol needs Euro 4 and diesel needs Euro 6, or there is a daily charge.": {
+  "fr": "Il faut Euro 4 en essence et Euro 6 en diesel, sinon vous payez un tarif journalier.",
+  "de": "Benziner brauchen Euro 4 und Diesel Euro 6, sonst fällt eine Tagesgebühr an.",
+  "nl": "Benzine moet Euro 4 zijn en diesel Euro 6, anders betaal je een dagtarief.",
+  "es": "La gasolina necesita Euro 4 y el diésel Euro 6; si no, hay una tarifa diaria.",
+  "it": "La benzina deve essere Euro 4 e il diesel Euro 6, altrimenti c’è una tariffa giornaliera."
+ },
+ "Private cars and M1 campervans are not charged.": {
+  "fr": "Les voitures particulières et les vans aménagés de catégorie M1 ne paient pas.",
+  "de": "Private Pkw und Camper der Klasse M1 zahlen nichts.",
+  "nl": "Particuliere auto’s en buscampers van categorie M1 betalen niets.",
+  "es": "Los turismos particulares y las camper de categoría M1 no pagan.",
+  "it": "Le auto private e i van camperizzati di categoria M1 non pagano."
+ },
+ "Cars are charged too.": {
+  "fr": "Les voitures paient aussi.",
+  "de": "Auch Pkw zahlen.",
+  "nl": "Ook personenauto’s betalen.",
+  "es": "Los turismos también pagan.",
+  "it": "Pagano anche le auto."
+ },
+ "Private cars and M1 motor caravans are not charged.": {
+  "fr": "Les voitures particulières et les camping-cars de catégorie M1 ne paient pas.",
+  "de": "Private Pkw und Wohnmobile der Klasse M1 zahlen nichts.",
+  "nl": "Particuliere auto’s en campers van categorie M1 betalen niets.",
+  "es": "Los turismos particulares y las autocaravanas de categoría M1 no pagan.",
+  "it": "Le auto private e i camper di categoria M1 non pagano."
+ },
+ "The zone covers almost all of London.": {
+  "fr": "La zone couvre presque tout Londres.",
+  "de": "Die Zone umfasst fast ganz London.",
+  "nl": "De zone omvat bijna heel Londen.",
+  "es": "La zona abarca casi todo Londres.",
+  "it": "La zona copre quasi tutta Londra."
+ },
+ "Private cars are not charged, but motorhomes are.": {
+  "fr": "Les voitures particulières ne paient pas, mais les camping-cars oui.",
+  "de": "Private Pkw zahlen nichts, Wohnmobile schon.",
+  "nl": "Particuliere auto’s betalen niets, maar campers wel.",
+  "es": "Los turismos particulares no pagan, pero las autocaravanas sí.",
+  "it": "Le auto private non pagano, ma i camper sì."
+ },
+ "Private cars and vans are not charged.": {
+  "fr": "Les voitures particulières et les fourgons ne paient pas.",
+  "de": "Private Pkw und Transporter zahlen nichts.",
+  "nl": "Particuliere auto’s en bestelauto’s betalen niets.",
+  "es": "Los turismos particulares y las furgonetas no pagan.",
+  "it": "Le auto private e i furgoni non pagano."
+ },
+ "Some large motorhomes are.": {
+  "fr": "Certains grands camping-cars paient.",
+  "de": "Manche großen Wohnmobile zahlen.",
+  "nl": "Sommige grote campers wel.",
+  "es": "Algunas autocaravanas grandes sí.",
+  "it": "Alcuni camper grandi pagano."
+ },
+ "Private cars are not charged.": {
+  "fr": "Les voitures particulières ne paient pas.",
+  "de": "Private Pkw zahlen nichts.",
+  "nl": "Particuliere auto’s betalen niets.",
+  "es": "Los turismos particulares no pagan.",
+  "it": "Le auto private non pagano."
+ },
+ "Petrol needs Euro 4 and diesel needs Euro 6.": {
+  "fr": "Il faut Euro 4 en essence et Euro 6 en diesel.",
+  "de": "Benziner brauchen Euro 4 und Diesel Euro 6.",
+  "nl": "Benzine moet Euro 4 zijn en diesel Euro 6.",
+  "es": "La gasolina necesita Euro 4 y el diésel Euro 6.",
+  "it": "La benzina deve essere Euro 4 e il diesel Euro 6."
+ },
+ "Older vans are banned, day and night.": {
+  "fr": "Les véhicules plus anciens sont interdits, jour et nuit.",
+  "de": "Ältere Fahrzeuge sind verboten, Tag und Nacht.",
+  "nl": "Oudere voertuigen zijn verboten, dag en nacht.",
+  "es": "Los vehículos más antiguos están prohibidos, día y noche.",
+  "it": "I veicoli più vecchi sono vietati, giorno e notte."
+ },
+ "Petrol needs Euro 2 and diesel needs Euro 5.": {
+  "fr": "Il faut Euro 2 en essence et Euro 5 en diesel.",
+  "de": "Benziner brauchen Euro 2 und Diesel Euro 5.",
+  "nl": "Benzine moet Euro 2 zijn en diesel Euro 5.",
+  "es": "La gasolina necesita Euro 2 y el diésel Euro 5.",
+  "it": "La benzina deve essere Euro 2 e il diesel Euro 5."
+ },
+ "Most foreign vans must register.": {
+  "fr": "La plupart des véhicules étrangers doivent être enregistrés.",
+  "de": "Die meisten ausländischen Fahrzeuge müssen registriert werden.",
+  "nl": "De meeste buitenlandse voertuigen moeten worden geregistreerd.",
+  "es": "La mayoría de los vehículos extranjeros deben registrarse.",
+  "it": "La maggior parte dei veicoli stranieri va registrata."
+ },
+ "Petrol needs Euro 3 and diesel needs Euro 6, across the whole region.": {
+  "fr": "Il faut Euro 3 en essence et Euro 6 en diesel, dans toute la région.",
+  "de": "Benziner brauchen Euro 3 und Diesel Euro 6, in der ganzen Region.",
+  "nl": "Benzine moet Euro 3 zijn en diesel Euro 6, in het hele gewest.",
+  "es": "La gasolina necesita Euro 3 y el diésel Euro 6, en toda la región.",
+  "it": "La benzina deve essere Euro 3 e il diesel Euro 6, in tutta la regione."
+ },
+ "The same rules as Antwerp.": {
+  "fr": "Les règles sont les mêmes qu’à Anvers.",
+  "de": "Es gelten dieselben Regeln wie in Antwerpen.",
+  "nl": "Dezelfde regels als in Antwerpen.",
+  "es": "Las mismas normas que en Amberes.",
+  "it": "Le stesse regole di Anversa."
+ },
+ "If you have registered there, it counts here too.": {
+  "fr": "Si vous êtes déjà enregistré là-bas, c’est valable ici aussi.",
+  "de": "Wenn du dort registriert bist, gilt das auch hier.",
+  "nl": "Ben je daar geregistreerd, dan geldt dat hier ook.",
+  "es": "Si te has registrado allí, también vale aquí.",
+  "it": "Se ti sei registrato lì, vale anche qui."
+ },
+ "Diesels need Euro 5 or a particulate filter.": {
+  "fr": "Les diesels doivent être Euro 5 ou avoir un filtre à particules.",
+  "de": "Diesel brauchen Euro 5 oder einen Partikelfilter.",
+  "nl": "Diesels moeten Euro 5 zijn of een roetfilter hebben.",
+  "es": "Los diésel necesitan Euro 5 o un filtro de partículas.",
+  "it": "I diesel devono essere Euro 5 o avere un filtro antiparticolato."
+ },
+ "Older foreign diesels must register online first.": {
+  "fr": "Les diesels étrangers plus anciens doivent d’abord être enregistrés en ligne.",
+  "de": "Ältere ausländische Diesel müssen zuerst online registriert werden.",
+  "nl": "Oudere buitenlandse diesels moeten eerst online worden geregistreerd.",
+  "es": "Los diésel extranjeros más antiguos deben registrarse antes por internet.",
+  "it": "I diesel stranieri più vecchi vanno prima registrati online."
+ },
+ "You need a Crit’Air sticker.": {
+  "fr": "Il faut une vignette Crit’Air.",
+  "de": "Du brauchst eine Crit’Air-Plakette.",
+  "nl": "Je hebt een Crit’Air-sticker nodig.",
+  "es": "Necesitas una pegatina Crit’Air.",
+  "it": "Serve un bollino Crit’Air."
+ },
+ "Vans too old for one are banned, day and night.": {
+  "fr": "Les véhicules trop anciens pour en avoir une sont interdits, jour et nuit.",
+  "de": "Fahrzeuge, die zu alt dafür sind, sind verboten, Tag und Nacht.",
+  "nl": "Voertuigen die daar te oud voor zijn, zijn verboten, dag en nacht.",
+  "es": "Los vehículos demasiado antiguos para tenerla están prohibidos, día y noche.",
+  "it": "I veicoli troppo vecchi per averlo sono vietati, giorno e notte."
+ },
+ "You need a Crit’Air 0, 1 or 2 sticker, Monday to Friday, 7am to 7pm.": {
+  "fr": "Il faut une vignette Crit’Air 0, 1 ou 2, du lundi au vendredi, de 7 h à 19 h.",
+  "de": "Du brauchst eine Crit’Air-Plakette 0, 1 oder 2, Montag bis Freitag von 7 bis 19 Uhr.",
+  "nl": "Je hebt een Crit’Air-sticker 0, 1 of 2 nodig, van maandag tot en met vrijdag, van 7.00 tot 19.00 uur.",
+  "es": "Necesitas una pegatina Crit’Air 0, 1 o 2, de lunes a viernes, de 7:00 a 19:00.",
+  "it": "Serve un bollino Crit’Air 0, 1 o 2, dal lunedì al venerdì, dalle 7 alle 19."
+ },
+ "You need a Crit’Air 0, 1 or 2 sticker.": {
+  "fr": "Il faut une vignette Crit’Air 0, 1 ou 2.",
+  "de": "Du brauchst eine Crit’Air-Plakette 0, 1 oder 2.",
+  "nl": "Je hebt een Crit’Air-sticker 0, 1 of 2 nodig.",
+  "es": "Necesitas una pegatina Crit’Air 0, 1 o 2.",
+  "it": "Serve un bollino Crit’Air 0, 1 o 2."
+ },
+ "You need a Crit’Air 0, 1 or 2 sticker, Monday to Friday, 8am to 8pm.": {
+  "fr": "Il faut une vignette Crit’Air 0, 1 ou 2, du lundi au vendredi, de 8 h à 20 h.",
+  "de": "Du brauchst eine Crit’Air-Plakette 0, 1 oder 2, Montag bis Freitag von 8 bis 20 Uhr.",
+  "nl": "Je hebt een Crit’Air-sticker 0, 1 of 2 nodig, van maandag tot en met vrijdag, van 8.00 tot 20.00 uur.",
+  "es": "Necesitas una pegatina Crit’Air 0, 1 o 2, de lunes a viernes, de 8:00 a 20:00.",
+  "it": "Serve un bollino Crit’Air 0, 1 o 2, dal lunedì al venerdì, dalle 8 alle 20."
+ },
+ "The zone also covers many towns around Paris.": {
+  "fr": "La zone couvre aussi de nombreuses communes autour de Paris.",
+  "de": "Die Zone umfasst auch viele Orte rund um Paris.",
+  "nl": "De zone omvat ook veel gemeenten rond Parijs.",
+  "es": "La zona también abarca muchos municipios de los alrededores de París.",
+  "it": "La zona copre anche molti comuni intorno a Parigi."
+ },
+ "You need a Crit’Air 0, 1, 2 or 3 sticker.": {
+  "fr": "Il faut une vignette Crit’Air 0, 1, 2 ou 3.",
+  "de": "Du brauchst eine Crit’Air-Plakette 0, 1, 2 oder 3.",
+  "nl": "Je hebt een Crit’Air-sticker 0, 1, 2 of 3 nodig.",
+  "es": "Necesitas una pegatina Crit’Air 0, 1, 2 o 3.",
+  "it": "Serve un bollino Crit’Air 0, 1, 2 o 3."
+ },
+ "Other big French cities have zones too, and each one sets its own limit.": {
+  "fr": "D’autres grandes villes françaises ont aussi leur zone, et chacune fixe sa propre limite.",
+  "de": "Auch andere große französische Städte haben Zonen, und jede legt ihre eigene Grenze fest.",
+  "nl": "Andere grote Franse steden hebben ook zones, en elke stad bepaalt zijn eigen grens.",
+  "es": "Otras grandes ciudades francesas también tienen zonas, y cada una fija su propio límite.",
+  "it": "Anche altre grandi città francesi hanno delle zone, e ognuna fissa il proprio limite."
+ },
+ "You need the green sticker.": {
+  "fr": "Il faut la vignette verte.",
+  "de": "Du brauchst die grüne Plakette.",
+  "nl": "Je hebt de groene sticker nodig.",
+  "es": "Necesitas la pegatina verde.",
+  "it": "Serve il bollino verde."
+ },
+ "That means Euro 4 for diesel, or Euro 1 for petrol.": {
+  "fr": "Cela veut dire Euro 4 en diesel ou Euro 1 en essence.",
+  "de": "Das heißt Euro 4 für Diesel oder Euro 1 für Benziner.",
+  "nl": "Dat betekent Euro 4 voor diesel of Euro 1 voor benzine.",
+  "es": "Eso significa Euro 4 para diésel o Euro 1 para gasolina.",
+  "it": "Significa Euro 4 per il diesel o Euro 1 per la benzina."
+ },
+ "It covers the centre, inside the S-Bahn ring.": {
+  "fr": "La zone couvre le centre, à l’intérieur de l’anneau du S-Bahn.",
+  "de": "Die Zone umfasst das Zentrum innerhalb des S-Bahn-Rings.",
+  "nl": "De zone omvat het centrum, binnen de ring van de S-Bahn.",
+  "es": "Abarca el centro, dentro del anillo del S-Bahn.",
+  "it": "Copre il centro, all’interno dell’anello della S-Bahn."
+ },
+ "You need the green sticker, and diesels need Euro 5.": {
+  "fr": "Il faut la vignette verte, et les diesels doivent être Euro 5.",
+  "de": "Du brauchst die grüne Plakette, und Diesel brauchen Euro 5.",
+  "nl": "Je hebt de groene sticker nodig, en diesels moeten Euro 5 zijn.",
+  "es": "Necesitas la pegatina verde, y los diésel necesitan Euro 5.",
+  "it": "Serve il bollino verde, e i diesel devono essere Euro 5."
+ },
+ "Diesels need Euro 5, or Euro 6 in the centre.": {
+  "fr": "Les diesels doivent être Euro 5, ou Euro 6 dans le centre.",
+  "de": "Diesel brauchen Euro 5, im Zentrum Euro 6.",
+  "nl": "Diesels moeten Euro 5 zijn, of Euro 6 in het centrum.",
+  "es": "Los diésel necesitan Euro 5, o Euro 6 en el centro.",
+  "it": "I diesel devono essere Euro 5, o Euro 6 in centro."
+ },
+ "These are Aachen, Augsburg, Bonn, Bremen, Darmstadt, Dinslaken, Düsseldorf, Eschweiler, Hagen, Halle, Krefeld, Langenfeld, Limburg, Ludwigsburg, Magdeburg, Marburg, Mönchengladbach, Münster, Neuss, Offenbach, Osnabrück, Overath, Pforzheim, Regensburg, Remscheid, the Ruhr area, Siegen, Wiesbaden and Wuppertal.": {
+  "fr": "Il s’agit d’Aix-la-Chapelle (Aachen), Augsbourg, Bonn, Brême, Darmstadt, Dinslaken, Düsseldorf, Eschweiler, Hagen, Halle, Krefeld, Langenfeld, Limburg, Ludwigsburg, Magdebourg, Marbourg, Mönchengladbach, Münster, Neuss, Offenbach, Osnabrück, Overath, Pforzheim, Ratisbonne (Regensburg), Remscheid, la Ruhr, Siegen, Wiesbaden et Wuppertal.",
+  "de": "Das sind Aachen, Augsburg, Bonn, Bremen, Darmstadt, Dinslaken, Düsseldorf, Eschweiler, Hagen, Halle, Krefeld, Langenfeld, Limburg, Ludwigsburg, Magdeburg, Marburg, Mönchengladbach, Münster, Neuss, Offenbach, Osnabrück, Overath, Pforzheim, Regensburg, Remscheid, das Ruhrgebiet, Siegen, Wiesbaden und Wuppertal.",
+  "nl": "Dat zijn Aken (Aachen), Augsburg, Bonn, Bremen, Darmstadt, Dinslaken, Düsseldorf, Eschweiler, Hagen, Halle, Krefeld, Langenfeld, Limburg, Ludwigsburg, Maagdenburg (Magdeburg), Marburg, Mönchengladbach, Münster, Neuss, Offenbach, Osnabrück, Overath, Pforzheim, Regensburg, Remscheid, het Ruhrgebied, Siegen, Wiesbaden en Wuppertal.",
+  "es": "Son Aquisgrán (Aachen), Augsburgo, Bonn, Bremen, Darmstadt, Dinslaken, Düsseldorf, Eschweiler, Hagen, Halle, Krefeld, Langenfeld, Limburg, Ludwigsburg, Magdeburgo, Marburgo, Mönchengladbach, Münster, Neuss, Offenbach, Osnabrück, Overath, Pforzheim, Ratisbona (Regensburg), Remscheid, la cuenca del Ruhr, Siegen, Wiesbaden y Wuppertal.",
+  "it": "Sono Aquisgrana (Aachen), Augusta (Augsburg), Bonn, Brema, Darmstadt, Dinslaken, Düsseldorf, Eschweiler, Hagen, Halle, Krefeld, Langenfeld, Limburg, Ludwigsburg, Magdeburgo, Marburgo, Mönchengladbach, Münster, Neuss, Offenbach, Osnabrück, Overath, Pforzheim, Ratisbona (Regensburg), Remscheid, la zona della Ruhr, Siegen, Wiesbaden e Wuppertal."
+ },
+ "Two streets in Darmstadt, Heinrichstraße and Hügelstraße, also ban Euro 5 diesels.": {
+  "fr": "À Darmstadt, deux rues (Heinrichstraße et Hügelstraße) sont aussi interdites aux diesels Euro 5.",
+  "de": "In Darmstadt sind zwei Straßen, die Heinrichstraße und die Hügelstraße, auch für Euro-5-Diesel gesperrt.",
+  "nl": "In Darmstadt zijn twee straten, de Heinrichstraße en de Hügelstraße, ook verboden voor Euro 5-diesels.",
+  "es": "En Darmstadt, dos calles (Heinrichstraße y Hügelstraße) también prohíben los diésel Euro 5.",
+  "it": "A Darmstadt due strade, Heinrichstraße e Hügelstraße, sono vietate anche ai diesel Euro 5."
+ },
+ "Petrol needs Euro 2.": {
+  "fr": "Il faut Euro 2 en essence.",
+  "de": "Benziner brauchen Euro 2.",
+  "nl": "Benzine moet Euro 2 zijn.",
+  "es": "La gasolina necesita Euro 2.",
+  "it": "La benzina deve essere Euro 2."
+ },
+ "Diesel cars need Euro 3 and diesel motorhomes need Euro 2.": {
+  "fr": "Il faut Euro 3 pour les voitures diesel et Euro 2 pour les camping-cars diesel.",
+  "de": "Diesel-Pkw brauchen Euro 3 und Diesel-Wohnmobile Euro 2.",
+  "nl": "Dieselpersonenauto’s moeten Euro 3 zijn en dieselcampers Euro 2.",
+  "es": "Los turismos diésel necesitan Euro 3 y las autocaravanas diésel Euro 2.",
+  "it": "Le auto diesel devono essere Euro 3 e i camper diesel Euro 2."
+ },
+ "The old town needs a permit.": {
+  "fr": "La vieille ville exige une autorisation.",
+  "de": "Für die Altstadt brauchst du eine Genehmigung.",
+  "nl": "Voor de oude stad heb je een vergunning nodig.",
+  "es": "Para el casco antiguo hace falta un permiso.",
+  "it": "Per la città vecchia serve un permesso."
+ },
+ "In Area B, petrol needs Euro 4 and diesel needs Euro 6.": {
+  "fr": "Dans la zone B (Area B), il faut Euro 4 en essence et Euro 6 en diesel.",
+  "de": "In der Area B brauchen Benziner Euro 4 und Diesel Euro 6.",
+  "nl": "In Area B moet benzine Euro 4 zijn en diesel Euro 6.",
+  "es": "En el Area B, la gasolina necesita Euro 4 y el diésel Euro 6.",
+  "it": "Nell’Area B la benzina deve essere Euro 4 e il diesel Euro 6."
+ },
+ "The centre (Area C) has a separate charge.": {
+  "fr": "Le centre (Area C) a son propre tarif.",
+  "de": "Das Zentrum (Area C) hat eine eigene Gebühr.",
+  "nl": "Het centrum (Area C) heeft een apart tarief.",
+  "es": "El centro (Area C) tiene una tarifa aparte.",
+  "it": "Il centro (Area C) ha una tariffa a parte."
+ },
+ "In the green zone, petrol needs Euro 3 and diesel needs Euro 4.": {
+  "fr": "Dans la zone verte, il faut Euro 3 en essence et Euro 4 en diesel.",
+  "de": "In der grünen Zone brauchen Benziner Euro 3 und Diesel Euro 4.",
+  "nl": "In de groene zone moet benzine Euro 3 zijn en diesel Euro 4.",
+  "es": "En la zona verde, la gasolina necesita Euro 3 y el diésel Euro 4.",
+  "it": "Nella zona verde la benzina deve essere Euro 3 e il diesel Euro 4."
+ },
+ "On some Sundays nobody can drive there.": {
+  "fr": "Certains dimanches, personne ne peut y circuler.",
+  "de": "An manchen Sonntagen darf dort niemand fahren.",
+  "nl": "Op sommige zondagen mag niemand er rijden.",
+  "es": "Algunos domingos nadie puede circular por ella.",
+  "it": "In alcune domeniche non può circolare nessuno."
+ },
+ "The historic centre needs a permit.": {
+  "fr": "Le centre historique exige une autorisation.",
+  "de": "Für das historische Zentrum brauchst du eine Genehmigung.",
+  "nl": "Voor het historische centrum heb je een vergunning nodig.",
+  "es": "Para el centro histórico hace falta un permiso.",
+  "it": "Per il centro storico serve un permesso."
+ },
+ "Diesels need Euro 5.": {
+  "fr": "Les diesels doivent être Euro 5.",
+  "de": "Diesel brauchen Euro 5.",
+  "nl": "Diesels moeten Euro 5 zijn.",
+  "es": "Los diésel necesitan Euro 5.",
+  "it": "I diesel devono essere Euro 5."
+ },
+ "Vans have their own zero-emission zone.": {
+  "fr": "Les fourgons ont leur propre zone zéro émission.",
+  "de": "Für Transporter gibt es eine eigene Null-Emissions-Zone.",
+  "nl": "Voor bestelauto’s geldt een eigen zero-emissiezone.",
+  "es": "Las furgonetas tienen su propia zona de cero emisiones.",
+  "it": "I furgoni hanno una propria zona a zero emissioni."
+ },
+ "Diesels need Euro 5 from 1 January 2027.": {
+  "fr": "Les diesels doivent être Euro 5 à partir du 1er janvier 2027.",
+  "de": "Diesel brauchen ab dem 1. Januar 2027 Euro 5.",
+  "nl": "Diesels moeten vanaf 1 januari 2027 Euro 5 zijn.",
+  "es": "Los diésel necesitan Euro 5 desde el 1 de enero de 2027.",
+  "it": "I diesel devono essere Euro 5 dal 1° gennaio 2027."
+ },
+ "No low emission zone for cars and motorhomes.": {
+  "fr": "Pas de zone à faibles émissions pour les voitures et les camping-cars.",
+  "de": "Keine Umweltzone für Pkw und Wohnmobile.",
+  "nl": "Geen milieuzone voor personenauto’s en campers.",
+  "es": "No hay zona de bajas emisiones para turismos y autocaravanas.",
+  "it": "Nessuna zona a basse emissioni per auto e camper."
+ },
+ "Diesels need Euro 4.": {
+  "fr": "Les diesels doivent être Euro 4.",
+  "de": "Diesel brauchen Euro 4.",
+  "nl": "Diesels moeten Euro 4 zijn.",
+  "es": "Los diésel necesitan Euro 4.",
+  "it": "I diesel devono essere Euro 4."
+ },
+ "Every foreign vehicle must be reported online first.": {
+  "fr": "Tout véhicule étranger doit d’abord être déclaré en ligne.",
+  "de": "Jedes ausländische Fahrzeug muss zuerst online gemeldet werden.",
+  "nl": "Elk buitenlands voertuig moet eerst online worden aangemeld.",
+  "es": "Todo vehículo extranjero debe declararse antes por internet.",
+  "it": "Ogni veicolo straniero va prima segnalato online."
+ },
+ "Petrol needs Euro 3 and diesel needs Euro 5 in the central zone.": {
+  "fr": "Il faut Euro 3 en essence et Euro 5 en diesel dans la zone centrale.",
+  "de": "In der zentralen Zone brauchen Benziner Euro 3 und Diesel Euro 5.",
+  "nl": "In de centrale zone moet benzine Euro 3 zijn en diesel Euro 5.",
+  "es": "En la zona central, la gasolina necesita Euro 3 y el diésel Euro 5.",
+  "it": "Nella zona centrale la benzina deve essere Euro 3 e il diesel Euro 5."
+ },
+ "Petrol needs Euro 3 and diesel needs Euro 4, on weekdays from 7am to 8pm.": {
+  "fr": "Il faut Euro 3 en essence et Euro 4 en diesel, en semaine de 7 h à 20 h.",
+  "de": "Benziner brauchen Euro 3 und Diesel Euro 4, werktags von 7 bis 20 Uhr.",
+  "nl": "Benzine moet Euro 3 zijn en diesel Euro 4, op werkdagen van 7.00 tot 20.00 uur.",
+  "es": "La gasolina necesita Euro 3 y el diésel Euro 4, los días laborables de 7:00 a 20:00.",
+  "it": "La benzina deve essere Euro 3 e il diesel Euro 4, nei giorni feriali dalle 7 alle 20."
+ },
+ "Foreign vans must register.": {
+  "fr": "Les véhicules étrangers doivent être enregistrés.",
+  "de": "Ausländische Fahrzeuge müssen registriert werden.",
+  "nl": "Buitenlandse voertuigen moeten worden geregistreerd.",
+  "es": "Los vehículos extranjeros deben registrarse.",
+  "it": "I veicoli stranieri devono essere registrati."
+ },
+ "Petrol needs Euro 3 and diesel needs Euro 4.": {
+  "fr": "Il faut Euro 3 en essence et Euro 4 en diesel.",
+  "de": "Benziner brauchen Euro 3 und Diesel Euro 4.",
+  "nl": "Benzine moet Euro 3 zijn en diesel Euro 4.",
+  "es": "La gasolina necesita Euro 3 y el diésel Euro 4.",
+  "it": "La benzina deve essere Euro 3 e il diesel Euro 4."
+ },
+ "The centre is stricter and needs permission.": {
+  "fr": "Le centre est plus strict et exige une autorisation.",
+  "de": "Das Zentrum ist strenger, dort brauchst du eine Genehmigung.",
+  "nl": "Het centrum is strenger en daar heb je toestemming nodig.",
+  "es": "El centro es más estricto y necesitas permiso.",
+  "it": "Il centro è più severo e serve un’autorizzazione."
+ }
+}
