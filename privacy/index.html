@@ -2,8 +2,8 @@
   <section class="page-head">
     <div class="wrap">
       <h1>Privacy policy</h1>
-      <p class="lead">Lewis Gale is the controller for personal information Roamulus handles when you use the iPhone app and roamulus.com. For privacy requests or complaints, email <a href="mailto:hello@roamulus.com">hello@roamulus.com</a>.</p>
-      <p>Updated 15 December 2026</p>
+      <p class="lead">Lewis Gale is the controller for personal information Roamulus handles when you use the iPhone and Android apps and roamulus.com. For privacy requests or complaints, email <a href="mailto:hello@roamulus.com">hello@roamulus.com</a>.</p>
+      <p>Updated 31 December 2026</p>
     </div>
   </section>
   <div class="wrap doc-grid">
@@ -20,6 +20,7 @@
       <a href="#icons">Links and exports</a>
       <a href="#partners">Partner links</a>
       <a href="#registration">Vehicle lookup</a>
+      <a href="#android">On Android</a>
       <a href="#purchases">Purchases and support</a>
       <a href="#website">Website and providers</a>
       <a href="#basis">Reasons and retention</a>
@@ -114,6 +115,18 @@
         <p>If you enter a registration and request a lookup, Roamulus sends that registration to its Cloudflare Worker. The Worker queries the DVSA MOT history service and selects vehicle details, including make, model, manufacture year, engine size, fuel type, colour, current MOT expiry and the latest available MOT mileage, date and unit. You choose what to apply to your van record and can enter details manually instead.</p>
         <p><strong>We don’t store your registration.</strong> It’s sent only to carry out the lookup you asked for, and neither the registration nor the vehicle details are kept by our service once the answer is sent back to your phone.</p>
         <p>Cloudflare processes the connection and the service uses the client IP address to limit repeated requests. The lookup code processes DVSA’s response in memory and does not maintain a search history. Infrastructure providers may also process technical data for security. Details saved to a van follow your private sync and backup choices.</p>
+      </section>
+
+      <section id="android">
+        <h2>On Android</h2>
+        <p>The Android app works like the iPhone app, with these differences. The sections on star ratings, place photos, thumbs up and down, country guides, partner links and the UK registration lookup also apply to Android.</p>
+        <p><strong>Your trips.</strong> Records stay on your phone unless you turn on sync or share a trip. Android has no iCloud, so synced and shared trips go through the Roamulus service on Cloudflare. They are encrypted on your phone first, and we can’t read them. Anyone you give the code to can open and change what you shared. <strong>Stop sharing</strong> or <strong>Delete synced copy</strong> removes them.</p>
+        <p><strong>Maps, places and routes.</strong> Maps come from OpenFreeMap. Place searches use OpenStreetMap’s Overpass servers, Photon (run by komoot) or the Roamulus service. Drive times come from a public Valhalla route service run for OpenStreetMap. It receives the start and end of each drive, which can be your current position if you start from there. These services also receive your IP address. To keep your position private, type a starting town instead.</p>
+        <p><strong>Weather</strong> comes from MET Norway, which receives a rounded position and your IP address.</p>
+        <p><strong>Telling Lupa and speech.</strong> When you tap the microphone, your phone’s own speech service turns your words into text. We ask it to work offline, but some phones may use the internet, under that provider’s privacy policy. On phones that have it, Google’s on-device AI model reads your request on the phone.</p>
+        <p><strong>Google’s on-device tools.</strong> Reading signs, translating them, scanning tickets and checking photos happen on your phone, using Google’s ML Kit. ML Kit sends Google technical information, such as phone model, app version, an installation ID, timings and errors. It doesn’t send your photos or words. See Google’s <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</p>
+        <p><strong>Suggesting an overnight spot.</strong> The app sends us the spot’s position and the details you enter. No account is needed. We check each one before other travellers can see it. To stop floods of suggestions, we count them each day against a scrambled form of your connection’s address, and delete that count the next day.</p>
+        <p><strong>Purchases.</strong> Google Play handles payments, renewals and refunds. We don’t receive your card details.</p>
       </section>
 
       <section id="purchases">
